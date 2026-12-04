@@ -1,0 +1,352 @@
+[
+  {
+    "record_id": "R01301",
+    "arxiv_id": "2603.24943",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Financial tool-use accuracy benchmark, no recovery or security eval"
+  },
+  {
+    "record_id": "R01302",
+    "arxiv_id": "2603.25056",
+    "decision": "include",
+    "code": null,
+    "reason": "Security evaluation of LLM email agents against phishing attacks"
+  },
+  {
+    "record_id": "R01303",
+    "arxiv_id": "2603.25097",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Trustworthy memory runtime; protection mechanism unclear from abstract"
+  },
+  {
+    "record_id": "R01304",
+    "arxiv_id": "2603.25100",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Separation-of-powers paradigm proposal; intervention evaluation unclear"
+  },
+  {
+    "record_id": "R01305",
+    "arxiv_id": "2603.25111",
+    "decision": "include",
+    "code": null,
+    "reason": "Formally verified synthesis of agent programs with safety specifications"
+  },
+  {
+    "record_id": "R01306",
+    "arxiv_id": "2603.25768",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Hardware functional verification task; no runtime recovery or security gate"
+  },
+  {
+    "record_id": "R01307",
+    "arxiv_id": "2603.25928",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Continuous software development orchestration, no recovery/security intervention"
+  },
+  {
+    "record_id": "R01308",
+    "arxiv_id": "2603.25930",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Agent authors security detections; domain task, not agent security eval"
+  },
+  {
+    "record_id": "R01309",
+    "arxiv_id": "2603.26034",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Dynamic model coordination for efficiency, no recovery/security intervention"
+  },
+  {
+    "record_id": "R01310",
+    "arxiv_id": "2603.26221",
+    "decision": "include",
+    "code": null,
+    "reason": "Security analysis of open agentic systems; probabilistic attack surface"
+  },
+  {
+    "record_id": "R01311",
+    "arxiv_id": "2603.26270",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Agent detects smart contract vulns; domain application, not agent security"
+  },
+  {
+    "record_id": "R01312",
+    "arxiv_id": "2603.26648",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Web-dev benchmark; verification is for evaluation, not runtime gate"
+  },
+  {
+    "record_id": "R01313",
+    "arxiv_id": "2603.26718",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Discussion of scientific benchmarking challenges, no intervention or outcomes"
+  },
+  {
+    "record_id": "R01314",
+    "arxiv_id": "2603.26845",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Geospatial analysis agent system, no recovery or security intervention"
+  },
+  {
+    "record_id": "R01315",
+    "arxiv_id": "2603.26996",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Formal proof benchmark; verification is task domain, not runtime gate"
+  },
+  {
+    "record_id": "R01316",
+    "arxiv_id": "2603.27076",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Logic tutoring feedback quality study, no recovery/security intervention"
+  },
+  {
+    "record_id": "R01317",
+    "arxiv_id": "2603.27094",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Content attribution protocol, no recovery/security/verification intervention"
+  },
+  {
+    "record_id": "R01318",
+    "arxiv_id": "2603.27127",
+    "decision": "include",
+    "code": null,
+    "reason": "Agentic penetration testing with reflective payload verification"
+  },
+  {
+    "record_id": "R01319",
+    "arxiv_id": "2603.27277",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Codebase knowledge graph via MCP, efficiency focus, no recovery/security"
+  },
+  {
+    "record_id": "R01320",
+    "arxiv_id": "2603.27517",
+    "decision": "include",
+    "code": null,
+    "reason": "Systematic security taxonomy of 470 advisories against agent runtime"
+  },
+  {
+    "record_id": "R01321",
+    "arxiv_id": "2603.27539",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Survey/taxonomy of financial multi-agent evaluation, not original intervention"
+  },
+  {
+    "record_id": "R01322",
+    "arxiv_id": "2603.28013",
+    "decision": "include",
+    "code": null,
+    "reason": "Prompt injection kill-chain evaluation across attack surfaces and defenses"
+  },
+  {
+    "record_id": "R01323",
+    "arxiv_id": "2603.28166",
+    "decision": "include",
+    "code": null,
+    "reason": "GrantBox sandbox evaluates agent privilege usage with real-world tools"
+  },
+  {
+    "record_id": "R01324",
+    "arxiv_id": "2603.28376",
+    "decision": "include",
+    "code": null,
+    "reason": "Verification-centric deep research agent with inference-time verification"
+  },
+  {
+    "record_id": "R01325",
+    "arxiv_id": "2603.28488",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Claim fact-checking debate framework, not agent recovery/security"
+  },
+  {
+    "record_id": "R01326",
+    "arxiv_id": "2603.28807",
+    "decision": "include",
+    "code": null,
+    "reason": "Real-time safety enforcement and authorization for personal agent assistants"
+  },
+  {
+    "record_id": "R01327",
+    "arxiv_id": "2603.28986",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Evolving scientific workflow synthesis, no recovery/security intervention"
+  },
+  {
+    "record_id": "R01328",
+    "arxiv_id": "2603.28998",
+    "decision": "include",
+    "code": null,
+    "reason": "Benchmark construction for blue-team SOC capabilities of agent systems"
+  },
+  {
+    "record_id": "R01329",
+    "arxiv_id": "2603.29142",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Educational feedback system, no recovery/security intervention"
+  },
+  {
+    "record_id": "R01330",
+    "arxiv_id": "2603.29399",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Benchmark re-evaluation; auditor-corrector targets eval quality, not recovery"
+  },
+  {
+    "record_id": "R01331",
+    "arxiv_id": "2603.29665",
+    "decision": "include",
+    "code": null,
+    "reason": "Detects latent policy failures bypassing runtime policy checks in traces"
+  },
+  {
+    "record_id": "R01332",
+    "arxiv_id": "2603.30016",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Position paper on prompt injection defenses, vision only, no evaluation"
+  },
+  {
+    "record_id": "R01333",
+    "arxiv_id": "2604.00073",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Terminal agent enterprise automation argument, no recovery/security"
+  },
+  {
+    "record_id": "R01334",
+    "arxiv_id": "2604.00356",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Trajectory triage signals for review, not recovery/security/verification gate"
+  },
+  {
+    "record_id": "R01335",
+    "arxiv_id": "2604.00392",
+    "decision": "include",
+    "code": null,
+    "reason": "Conformance verification of agent-synthesized tools exposes silent failures"
+  },
+  {
+    "record_id": "R01336",
+    "arxiv_id": "2604.00550",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Mentions fragile tool-calling and sandboxes; isolation evaluation unclear"
+  },
+  {
+    "record_id": "R01337",
+    "arxiv_id": "2604.00717",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "MARL gradient realignment, not LLM tool-calling agents"
+  },
+  {
+    "record_id": "R01338",
+    "arxiv_id": "2604.01194",
+    "decision": "include",
+    "code": null,
+    "reason": "Rule-based prompt injection monitor for agent contexts"
+  },
+  {
+    "record_id": "R01339",
+    "arxiv_id": "2604.01212",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Long-horizon startup management benchmark, no recovery/security"
+  },
+  {
+    "record_id": "R01340",
+    "arxiv_id": "2604.01221",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Personal file management benchmark, no recovery/security intervention"
+  },
+  {
+    "record_id": "R01341",
+    "arxiv_id": "2604.01235",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Structured routing burden allocation, correctness/latency only"
+  },
+  {
+    "record_id": "R01342",
+    "arxiv_id": "2604.01483",
+    "decision": "include",
+    "code": null,
+    "reason": "Lean 4 formal guardrails deterministically verify agent compliance"
+  },
+  {
+    "record_id": "R01343",
+    "arxiv_id": "2604.01508",
+    "decision": "include",
+    "code": null,
+    "reason": "Tool misuse and recovery benchmark with replayable fault injection"
+  },
+  {
+    "record_id": "R01344",
+    "arxiv_id": "2604.01532",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Industrial prognostics MCP benchmark, domain task evaluation only"
+  },
+  {
+    "record_id": "R01345",
+    "arxiv_id": "2604.01637",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "LLM vulnerability detection evaluation, no tool-calling agents"
+  },
+  {
+    "record_id": "R01346",
+    "arxiv_id": "2604.01647",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Reliability mechanisms for irreversible actions; details truncated"
+  },
+  {
+    "record_id": "R01347",
+    "arxiv_id": "2604.01658",
+    "decision": "include",
+    "code": null,
+    "reason": "Evolution framework with isolated workspaces and evaluator separation safeguards"
+  },
+  {
+    "record_id": "R01348",
+    "arxiv_id": "2604.01687",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Co-evolutionary verification of skills; runtime-gate relevance unclear"
+  },
+  {
+    "record_id": "R01349",
+    "arxiv_id": "2604.01738",
+    "decision": "include",
+    "code": null,
+    "reason": "Closed-loop validation with constraint-guided repair gates for artifacts"
+  },
+  {
+    "record_id": "R01350",
+    "arxiv_id": "2604.01905",
+    "decision": "include",
+    "code": null,
+    "reason": "Component-centric detection and defense against malicious MCP servers"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R00438",
+    "arxiv_id": "2508.02629",
+    "decision": "include",
+    "code": "I",
+    "reason": "Multimodal monitoring with iterative code repair after execution failures; RoboTwin experiments and ablations."
+  },
+  {
+    "record_id": "R00447",
+    "arxiv_id": "2508.07935",
+    "decision": "include",
+    "code": "I",
+    "reason": "Runtime exception handling with state recovery and plan repair; AutoPR case study demonstrates cross-phase recovery."
+  },
+  {
+    "record_id": "R01799",
+    "arxiv_id": "2605.24775",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Experience paper of operational patterns; resume mechanism not empirically evaluated."
+  },
+  {
+    "record_id": "R01803",
+    "arxiv_id": "2605.25338",
+    "decision": "include",
+    "code": "I",
+    "reason": "Counterfactual repair converts failed tool-agent traces into validated fixes; four-benchmark evaluation."
+  },
+  {
+    "record_id": "R01818",
+    "arxiv_id": "2605.26691",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Instance-level tool selection for imperfect tools; anticipatory selection, not failure recovery."
+  }
+]

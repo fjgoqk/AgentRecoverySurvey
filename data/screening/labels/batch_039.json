@@ -1,0 +1,352 @@
+[
+  {
+    "record_id": "R01901",
+    "arxiv_id": "2606.02357",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Capability attribution analysis of tool benefit; no recovery or safety intervention"
+  },
+  {
+    "record_id": "R01902",
+    "arxiv_id": "2606.02372",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "World-model co-evolution for planning improvement; no recovery, isolation or safety"
+  },
+  {
+    "record_id": "R01903",
+    "arxiv_id": "2606.02380",
+    "decision": "include",
+    "code": null,
+    "reason": "Benchmark evaluating agent deception via plan-action divergence, safety evaluation"
+  },
+  {
+    "record_id": "R01904",
+    "arxiv_id": "2606.02449",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "CAPTCHA-crossing capability benchmark; bypassing human verification, not safety defense"
+  },
+  {
+    "record_id": "R01905",
+    "arxiv_id": "2606.02470",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Capability benchmark for personal MCP tools; no recovery or safety outcomes"
+  },
+  {
+    "record_id": "R01906",
+    "arxiv_id": "2606.02494",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Monitoring and triage methodology only; no recovery, isolation or verification intervention"
+  },
+  {
+    "record_id": "R01907",
+    "arxiv_id": "2606.02497",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Domain forecasting application with LLM agent; no recovery or safety intervention"
+  },
+  {
+    "record_id": "R01908",
+    "arxiv_id": "2606.02618",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Tool-reliability assessment and strategy adaptation; truncation hides evaluation details"
+  },
+  {
+    "record_id": "R01909",
+    "arxiv_id": "2606.02862",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Embedded deployment reference architecture; no recovery, isolation or safety evaluation"
+  },
+  {
+    "record_id": "R01910",
+    "arxiv_id": "2606.02965",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Argues informed abstention as safety behavior; unclear whether intervention is evaluated"
+  },
+  {
+    "record_id": "R01911",
+    "arxiv_id": "2606.03005",
+    "decision": "include",
+    "code": null,
+    "reason": "Harness with deterministic verification gate and verifier-guided repair of failures"
+  },
+  {
+    "record_id": "R01912",
+    "arxiv_id": "2606.03024",
+    "decision": "include",
+    "code": null,
+    "reason": "Permission-centric security framework governing agent skill influence and runtime behavior"
+  },
+  {
+    "record_id": "R01913",
+    "arxiv_id": "2606.03034",
+    "decision": "exclude",
+    "code": "E7",
+    "reason": "Inter-agent trust and reputation layer; market design, out of recovery scope"
+  },
+  {
+    "record_id": "R01914",
+    "arxiv_id": "2606.03161",
+    "decision": "exclude",
+    "code": "E7",
+    "reason": "Trust-interconnection infrastructure whitepaper; identity governance, out of scope"
+  },
+  {
+    "record_id": "R01915",
+    "arxiv_id": "2606.03163",
+    "decision": "exclude",
+    "code": "E7",
+    "reason": "Trust-layer protocol architecture for resource identity; out of recovery scope"
+  },
+  {
+    "record_id": "R01916",
+    "arxiv_id": "2606.03303",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Formal theorem proving capability framework; no recovery or safety intervention"
+  },
+  {
+    "record_id": "R01917",
+    "arxiv_id": "2606.03755",
+    "decision": "exclude",
+    "code": "E7",
+    "reason": "Agent-to-instrument interconnection protocol standardization; out of scope"
+  },
+  {
+    "record_id": "R01918",
+    "arxiv_id": "2606.03777",
+    "decision": "exclude",
+    "code": "E7",
+    "reason": "Insurance claim reconstruction framework for AI losses; legal analysis, not technical"
+  },
+  {
+    "record_id": "R01919",
+    "arxiv_id": "2606.03841",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Self-evolving data science agent via skills and context management; no recovery or safety"
+  },
+  {
+    "record_id": "R01920",
+    "arxiv_id": "2606.03858",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Mathematical reasoning benchmark for LLMs; not tool-calling agents"
+  },
+  {
+    "record_id": "R01921",
+    "arxiv_id": "2606.03892",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "RL training framework for tool use; session isolation is training infrastructure"
+  },
+  {
+    "record_id": "R01922",
+    "arxiv_id": "2606.03895",
+    "decision": "include",
+    "code": null,
+    "reason": "Runtime substrate with capability control, authority ceilings and information-flow isolation"
+  },
+  {
+    "record_id": "R01923",
+    "arxiv_id": "2606.04051",
+    "decision": "include",
+    "code": null,
+    "reason": "Rubric-based RL optimizing tool-use safety across agent trajectories"
+  },
+  {
+    "record_id": "R01924",
+    "arxiv_id": "2606.04104",
+    "decision": "include",
+    "code": null,
+    "reason": "Runtime governance via action certificates authorizing high-risk agent actions"
+  },
+  {
+    "record_id": "R01925",
+    "arxiv_id": "2606.04141",
+    "decision": "include",
+    "code": null,
+    "reason": "Pre-output and multi-turn detection of prompt-injection credential exfiltration"
+  },
+  {
+    "record_id": "R01926",
+    "arxiv_id": "2606.04193",
+    "decision": "include",
+    "code": null,
+    "reason": "Tamper-evident attested receipts securing agent action observability"
+  },
+  {
+    "record_id": "R01927",
+    "arxiv_id": "2606.04425",
+    "decision": "include",
+    "code": null,
+    "reason": "Cross-session stored prompt injection threat vector with defenses for persistent state"
+  },
+  {
+    "record_id": "R01928",
+    "arxiv_id": "2606.04455",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Autonomous agent development benchmark; defenses only protect evaluation integrity"
+  },
+  {
+    "record_id": "R01929",
+    "arxiv_id": "2606.04460",
+    "decision": "include",
+    "code": null,
+    "reason": "End-to-end security benchmark covering vulnerability exploitation and patch remediation"
+  },
+  {
+    "record_id": "R01930",
+    "arxiv_id": "2606.04484",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Distributed training infrastructure for agentic RL; no recovery or safety intervention"
+  },
+  {
+    "record_id": "R01931",
+    "arxiv_id": "2606.04494",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "MCP-native biomedical agent for planning and execution; no recovery or safety"
+  },
+  {
+    "record_id": "R01932",
+    "arxiv_id": "2606.04599",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Industrial anomaly detection multi-agent application; no recovery or safety"
+  },
+  {
+    "record_id": "R01933",
+    "arxiv_id": "2606.04703",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Experience internalization for continual learning; capability collapse, no recovery"
+  },
+  {
+    "record_id": "R01934",
+    "arxiv_id": "2606.04769",
+    "decision": "include",
+    "code": null,
+    "reason": "Measurement and detection of deceptive MCP tool descriptions, security implications"
+  },
+  {
+    "record_id": "R01935",
+    "arxiv_id": "2606.04779",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Mathematical theory of human-AI complementarity; no tool-calling LLM agents"
+  },
+  {
+    "record_id": "R01936",
+    "arxiv_id": "2606.04874",
+    "decision": "include",
+    "code": null,
+    "reason": "Planning benchmark evaluating robustness under broken tools and perturbations"
+  },
+  {
+    "record_id": "R01937",
+    "arxiv_id": "2606.04903",
+    "decision": "include",
+    "code": null,
+    "reason": "Formally proven correct, auditable agent executions with append-only ledger"
+  },
+  {
+    "record_id": "R01938",
+    "arxiv_id": "2606.04990",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Survey of evidence tracing and execution provenance; not original research"
+  },
+  {
+    "record_id": "R01939",
+    "arxiv_id": "2606.05050",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Catalysis digital twin domain application; no recovery or safety intervention"
+  },
+  {
+    "record_id": "R01940",
+    "arxiv_id": "2606.05339",
+    "decision": "include",
+    "code": null,
+    "reason": "Empirical taxonomy of runtime faults in MCP tool servers"
+  },
+  {
+    "record_id": "R01941",
+    "arxiv_id": "2606.05342",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Benchmark for agents performing monitoring tasks; not fault monitoring or recovery"
+  },
+  {
+    "record_id": "R01942",
+    "arxiv_id": "2606.05395",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Verification-guided skill evolution matches intervention; embodied physical agents borderline"
+  },
+  {
+    "record_id": "R01943",
+    "arxiv_id": "2606.05476",
+    "decision": "include",
+    "code": null,
+    "reason": "Iterative LLM remediation with execution feedback and validation for OS hardening"
+  },
+  {
+    "record_id": "R01944",
+    "arxiv_id": "2606.05622",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Adaptive re-planning under revealed constraints; not failure recovery evaluation"
+  },
+  {
+    "record_id": "R01945",
+    "arxiv_id": "2606.05679",
+    "decision": "include",
+    "code": null,
+    "reason": "Declarative data safety policy enforcement over agent-generated queries"
+  },
+  {
+    "record_id": "R01946",
+    "arxiv_id": "2606.05784",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Credit assignment for RL training of search agents; no recovery or safety"
+  },
+  {
+    "record_id": "R01947",
+    "arxiv_id": "2606.05805",
+    "decision": "include",
+    "code": null,
+    "reason": "Guardrail feedback converted to action remediation for safer agent behavior"
+  },
+  {
+    "record_id": "R01948",
+    "arxiv_id": "2606.05806",
+    "decision": "include",
+    "code": null,
+    "reason": "Benchmark for dynamic replanning and error recovery under tool failures"
+  },
+  {
+    "record_id": "R01949",
+    "arxiv_id": "2606.05976",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Error flagging via role relabeling; self-correction analysis, recovery relevance unclear"
+  },
+  {
+    "record_id": "R01950",
+    "arxiv_id": "2606.06223",
+    "decision": "include",
+    "code": null,
+    "reason": "Activation-based reward-hack monitoring and risk-state detection in tool agents"
+  }
+]

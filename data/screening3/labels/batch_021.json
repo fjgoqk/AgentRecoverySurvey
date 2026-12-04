@@ -1,0 +1,352 @@
+[
+ {
+  "record_id": "R02191",
+  "arxiv_id": "2607.05277",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "trust-boundary isolation defense, no recovery mechanism"
+ },
+ {
+  "record_id": "R02194",
+  "arxiv_id": "2607.05397",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "runtime verification and audit, no recovery mechanism"
+ },
+ {
+  "record_id": "R00608",
+  "arxiv_id": "2510.08829",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "prompt sanitization prevention, no recovery"
+ },
+ {
+  "record_id": "R00612",
+  "arxiv_id": "2510.09781",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "planning-stage guardrail prevention, no recovery"
+ },
+ {
+  "record_id": "R00616",
+  "arxiv_id": "2510.11203",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "anomaly detection monitoring only, no recovery"
+ },
+ {
+  "record_id": "R00618",
+  "arxiv_id": "2510.11414",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "access control authorization, no recovery mechanism"
+ },
+ {
+  "record_id": "R00627",
+  "arxiv_id": "2510.13727",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "recovery-oriented guardrails proposed; empirical evaluation not evident"
+ },
+ {
+  "record_id": "R00628",
+  "arxiv_id": "2510.13825",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "security enforcement layer, prevention only"
+ },
+ {
+  "record_id": "R00630",
+  "arxiv_id": "2510.14133",
+  "decision": "exclude",
+  "code": "E6",
+  "reason": "formalization framework, no recovery mechanism"
+ },
+ {
+  "record_id": "R00637",
+  "arxiv_id": "2510.17109",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "verification-aware planning, no recovery mechanism"
+ },
+ {
+  "record_id": "R00639",
+  "arxiv_id": "2510.17276",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "attack demonstration and hardened defenses, not recovery"
+ },
+ {
+  "record_id": "R00645",
+  "arxiv_id": "2510.19207",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "injection data sanitization, prevention only"
+ },
+ {
+  "record_id": "R00647",
+  "arxiv_id": "2510.19462",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "protocol-level intrusion detection, monitoring only"
+ },
+ {
+  "record_id": "R00203",
+  "arxiv_id": "2502.16750",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "jailbreak guardrail prevention, no recovery"
+ },
+ {
+  "record_id": "R00207",
+  "arxiv_id": "2502.19145",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "attack simulation with vaccination prevention, no recovery"
+ },
+ {
+  "record_id": "R00209",
+  "arxiv_id": "2503.00061",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "adaptive attack evaluation only, no mechanism"
+ },
+ {
+  "record_id": "R00216",
+  "arxiv_id": "2503.07044",
+  "decision": "include",
+  "code": "INC",
+  "reason": "notebook code-executing agent; explicit execution-failure recovery; extensive experiments"
+ },
+ {
+  "record_id": "R00221",
+  "arxiv_id": "2503.11951",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Saga rollback/compensation core; empirical evaluation not evident"
+ },
+ {
+  "record_id": "R00226",
+  "arxiv_id": "2503.14227",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "failure benchmark only, no recovery mechanism"
+ },
+ {
+  "record_id": "R00228",
+  "arxiv_id": "2503.15546",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "blockchain MFA prevention architecture, no recovery"
+ },
+ {
+  "record_id": "R00229",
+  "arxiv_id": "2503.15547",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "privilege escalation prevention, no recovery"
+ },
+ {
+  "record_id": "R00232",
+  "arxiv_id": "2503.18666",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "runtime constraint enforcement, no recovery"
+ },
+ {
+  "record_id": "R00233",
+  "arxiv_id": "2503.18813",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "control-flow isolation by design, no recovery"
+ },
+ {
+  "record_id": "R00236",
+  "arxiv_id": "2503.22738",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "safety policy guardrail agent, no recovery"
+ },
+ {
+  "record_id": "R00242",
+  "arxiv_id": "2504.04070",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "real-time supervisory enforcement, not failure recovery"
+ },
+ {
+  "record_id": "R00247",
+  "arxiv_id": "2504.11703",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "privilege control policy, no recovery"
+ },
+ {
+  "record_id": "R00248",
+  "arxiv_id": "2504.12757",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "MCP authentication rate-limiting, no recovery"
+ },
+ {
+  "record_id": "R02551",
+  "arxiv_id": "2608.13574",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "permission-mediated runtime governance, no recovery"
+ },
+ {
+  "record_id": "R02556",
+  "arxiv_id": "2608.13900",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "transactional rollback/compensation semantics core; evaluation not evident"
+ },
+ {
+  "record_id": "R02560",
+  "arxiv_id": "2608.14074",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "signed mandate authorization enforcement, no recovery"
+ },
+ {
+  "record_id": "R02563",
+  "arxiv_id": "2608.14354",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "recovery from dead ends one component; evaluation not evident"
+ },
+ {
+  "record_id": "R02564",
+  "arxiv_id": "2608.14380",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "checkpoint rollback recovery core; empirical evaluation not evident"
+ },
+ {
+  "record_id": "R02568",
+  "arxiv_id": "2608.14613",
+  "decision": "exclude",
+  "code": "E9",
+  "reason": "negotiation mechanism design; message repair minor, no recovery"
+ },
+ {
+  "record_id": "R02569",
+  "arxiv_id": "2608.14668",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "budgeted runtime auditing, monitoring only"
+ },
+ {
+  "record_id": "R02570",
+  "arxiv_id": "2608.14680",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "fault detection benchmark, no repair mechanism"
+ },
+ {
+  "record_id": "R02576",
+  "arxiv_id": "2608.15391",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "runtime action authorization, no recovery"
+ },
+ {
+  "record_id": "R02582",
+  "arxiv_id": "2608.16381",
+  "decision": "exclude",
+  "code": "E9",
+  "reason": "state-versioned execution model; session continuation, not failure recovery"
+ },
+ {
+  "record_id": "R02587",
+  "arxiv_id": "2608.16890",
+  "decision": "exclude",
+  "code": "E9",
+  "reason": "DAG pipeline with validation gates; retry minor, recovery not core"
+ },
+ {
+  "record_id": "R02588",
+  "arxiv_id": "2608.16891",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "fail-closed action governance, no recovery"
+ },
+ {
+  "record_id": "R02590",
+  "arxiv_id": "2608.17220",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "transaction authorization enforcement, no recovery"
+ },
+ {
+  "record_id": "R02596",
+  "arxiv_id": "2608.17588",
+  "decision": "exclude",
+  "code": "E9",
+  "reason": "skill generation safety framework, no recovery mechanism"
+ },
+ {
+  "record_id": "R01401",
+  "arxiv_id": "2604.08401",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "reasoning self-audit verification, prevention not recovery"
+ },
+ {
+  "record_id": "R01406",
+  "arxiv_id": "2604.09618",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "failure-prone deployments motivate recovery; mechanisms and evaluation unclear"
+ },
+ {
+  "record_id": "R01411",
+  "arxiv_id": "2604.09995",
+  "decision": "include",
+  "code": "INC",
+  "reason": "MCP code agent with three-tier error-correction repair; experiments"
+ },
+ {
+  "record_id": "R01413",
+  "arxiv_id": "2604.10134",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "planning consistency verification defense, no recovery"
+ },
+ {
+  "record_id": "R03193",
+  "arxiv_id": "2610.07639",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "security mechanism benchmark study, no recovery mechanism"
+ },
+ {
+  "record_id": "R03194",
+  "arxiv_id": "2610.07781",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "empirical study of recovery, no mechanism proposed"
+ },
+ {
+  "record_id": "R03199",
+  "arxiv_id": "2610.07898",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "failure-conditioned recovery training; empirical evaluation not evident"
+ },
+ {
+  "record_id": "R01601",
+  "arxiv_id": "2605.04785",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "tool-call interception verdicts, no recovery"
+ },
+ {
+  "record_id": "R01605",
+  "arxiv_id": "2605.05287",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "retrieval authorization access control, no recovery"
+ }
+]

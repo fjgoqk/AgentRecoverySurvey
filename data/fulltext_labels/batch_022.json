@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R03209",
+    "arxiv_id": "2610.09037",
+    "decision": "include",
+    "code": "I",
+    "reason": "Cost-aware backoff recovers task completion after governor-induced tool-failure blocking; empirical LLM episodes."
+  },
+  {
+    "record_id": "R03230",
+    "arxiv_id": "2610.10786",
+    "decision": "include",
+    "code": "I",
+    "reason": "Diffusion-based localized plan repair after execution failures; empirical evaluation on agentic benchmarks."
+  },
+  {
+    "record_id": "R03249",
+    "arxiv_id": "2610.13841",
+    "decision": "include",
+    "code": "I",
+    "reason": "Snapshot restore-and-branch recovery for coding agents; empirical solve-rate experiments."
+  },
+  {
+    "record_id": "R00948",
+    "arxiv_id": "2601.19747",
+    "decision": "include",
+    "code": "I",
+    "reason": "Slicing-guided localized patch repair for LLM code generation; benchmarked, empirical SOTA results."
+  },
+  {
+    "record_id": "R02851",
+    "arxiv_id": "2609.13543",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Self-evolving harness adaptation between shifts, not post-failure recovery/rollback/repair mechanism."
+  }
+]

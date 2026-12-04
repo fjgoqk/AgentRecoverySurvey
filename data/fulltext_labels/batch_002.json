@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R02479",
+    "arxiv_id": "2608.06701",
+    "decision": "include",
+    "code": "I",
+    "reason": "Corrective steering mechanism for drifting SWE-agent trajectories; empirical SWE-bench gains."
+  },
+  {
+    "record_id": "R02498",
+    "arxiv_id": "2608.07959",
+    "decision": "include",
+    "code": "I",
+    "reason": "Recovery-aware tool-agent policy switching after failed zoom-ins; benchmarked on long-video reasoning."
+  },
+  {
+    "record_id": "R03006",
+    "arxiv_id": "2609.32498",
+    "decision": "include",
+    "code": "I",
+    "reason": "Attributes failures to editable assets and executes repairs; recovers 62.65% failed executions."
+  },
+  {
+    "record_id": "R03024",
+    "arxiv_id": "2609.33822",
+    "decision": "include",
+    "code": "I",
+    "reason": "Failure-class-driven harness repair with self-verification mechanisms; strong empirical benchmark gains."
+  },
+  {
+    "record_id": "R03044",
+    "arxiv_id": "2609.34701",
+    "decision": "include",
+    "code": "I",
+    "reason": "Runtime self-healing with policy-driven remediation; empirical recovery and completion-rate improvements."
+  }
+]

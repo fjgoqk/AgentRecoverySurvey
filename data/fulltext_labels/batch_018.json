@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R03055",
+    "arxiv_id": "2609.35149",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Calibration framework with prospective experiments; trajectory repair not empirically validated."
+  },
+  {
+    "record_id": "R03058",
+    "arxiv_id": "2609.35366",
+    "decision": "include",
+    "code": "I",
+    "reason": "Statepoint snapshot/rollback/fork runtime for agent error recovery; empirically evaluated with low overhead."
+  },
+  {
+    "record_id": "R03088",
+    "arxiv_id": "2609.38266",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Evidence-before-effect provenance log and gates; audit/guardrail without recovery mechanism."
+  },
+  {
+    "record_id": "R03097",
+    "arxiv_id": "2609.39086",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Benchmark plus taint-analysis guardrail; healing evaluated but mechanism not proposed."
+  },
+  {
+    "record_id": "R01739",
+    "arxiv_id": "2605.17734",
+    "decision": "include",
+    "code": "I",
+    "reason": "Executable skill programs intervene on failure states, correcting actions; extensive empirical evaluation."
+  }
+]

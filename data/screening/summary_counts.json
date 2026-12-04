@@ -1,0 +1,19 @@
+{
+ "total": 3808,
+ "decisions": {
+  "exclude": 2048,
+  "include": 1498,
+  "unclear": 262
+ },
+ "codes": {
+  "E3": 341,
+  "INC": 1498,
+  "UNC": 262,
+  "E4": 1518,
+  "E1": 163,
+  "E7": 21,
+  "E6": 4,
+  "E2": 1
+ },
+ "fulltext_candidates": 1760
+}

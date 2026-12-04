@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R02020",
+    "arxiv_id": "2606.14219",
+    "decision": "include",
+    "code": "C1",
+    "reason": "Tool-calling agentic recovery runtime with recovery skills and fallback; benchmark plus real UAV deployment."
+  },
+  {
+    "record_id": "R02050",
+    "arxiv_id": "2606.17573",
+    "decision": "include",
+    "code": "C1",
+    "reason": "Transactional runtime providing commit, rollback, recovery for agent tool effects; empirical evaluation included."
+  },
+  {
+    "record_id": "R00768",
+    "arxiv_id": "2512.07094",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Self-repair mechanism proposed but evaluation is a single anecdotal case study, no systematic experiments."
+  },
+  {
+    "record_id": "R00772",
+    "arxiv_id": "2512.07850",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Pre-action guardrail and benchmark corrections only; no recovery, rollback, or repair mechanism."
+  },
+  {
+    "record_id": "R01124",
+    "arxiv_id": "2603.00309",
+    "decision": "include",
+    "code": "C1",
+    "reason": "Tool-using multi-agent system with structure-driven healing correcting collaboration failures; experimental evaluation."
+  }
+]

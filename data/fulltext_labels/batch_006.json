@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R02628",
+    "arxiv_id": "2608.21027",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Runtime intervention via comparison-only advisor enables constructive replanning; tool-use agents; extensive benchmarks."
+  },
+  {
+    "record_id": "R02709",
+    "arxiv_id": "2608.27797",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Core contribution is constraint verification via automata; guardrail enforcement, recovery peripheral."
+  },
+  {
+    "record_id": "R02713",
+    "arxiv_id": "2608.28062",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Core contribution is multimodal search system and benchmark; recovery only a harness component."
+  },
+  {
+    "record_id": "R02715",
+    "arxiv_id": "2608.28363",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Recoverability verification and repair mechanism for agent self-modifications; extensive empirical evaluation."
+  },
+  {
+    "record_id": "R02721",
+    "arxiv_id": "2608.28704",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Reasoning-state repair with evaluation, but tool-calling agent usage not evidenced."
+  }
+]

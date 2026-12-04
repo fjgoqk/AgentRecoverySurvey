@@ -1,0 +1,352 @@
+[
+  {
+    "record_id": "R01022",
+    "arxiv_id": "2602.08082",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Training-free guardrail detects tool-use hallucinations in tool-calling agents"
+  },
+  {
+    "record_id": "R01024",
+    "arxiv_id": "2602.08412",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Attack benchmark for personalized agents; no defense or recovery evaluation"
+  },
+  {
+    "record_id": "R01028",
+    "arxiv_id": "2602.09433",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Runtime system intercepts and gates agent actions before execution"
+  },
+  {
+    "record_id": "R01030",
+    "arxiv_id": "2602.09598",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "RL credit-assignment training method; not a runtime recovery mechanism"
+  },
+  {
+    "record_id": "R01032",
+    "arxiv_id": "2602.09937",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Failure taxonomy analysis of RCA agents; no recovery mechanism"
+  },
+  {
+    "record_id": "R01033",
+    "arxiv_id": "2602.09947",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Deterministic action governance and architectural policy enforcement for agents"
+  },
+  {
+    "record_id": "R01035",
+    "arxiv_id": "2602.10429",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Agent planner with validation-guided tiered replanning ensures action feasibility"
+  },
+  {
+    "record_id": "R01037",
+    "arxiv_id": "2602.10465",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Cryptographic intent and integrity enforcement; runtime policy enforcement"
+  },
+  {
+    "record_id": "R01039",
+    "arxiv_id": "2602.10498",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Skill injection attack with evaluated defensive system prompt guardrail"
+  },
+  {
+    "record_id": "R01040",
+    "arxiv_id": "2602.10915",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Mobile agent threat analysis; secure OS defense unclear from abstract"
+  },
+  {
+    "record_id": "R01042",
+    "arxiv_id": "2602.11136",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Neuro-symbolic formal verification oversight monitors agent behavior"
+  },
+  {
+    "record_id": "R01043",
+    "arxiv_id": "2602.11202",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Test-time verification monitors intermediate reasoning and tool calls"
+  },
+  {
+    "record_id": "R01044",
+    "arxiv_id": "2602.11304",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Failure-mode benchmark for analysis tasks; no fail-safe evaluation"
+  },
+  {
+    "record_id": "R01045",
+    "arxiv_id": "2602.11327",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Protocol threat modeling analysis; no defense or recovery mechanism"
+  },
+  {
+    "record_id": "R01046",
+    "arxiv_id": "2602.11409",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Trajectory-level risk monitor detects critical failure episodes in tool-agent interaction"
+  },
+  {
+    "record_id": "R01048",
+    "arxiv_id": "2602.11416",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Deterministic system-level policy enforcement defense; security-autonomy tradeoff"
+  },
+  {
+    "record_id": "R01050",
+    "arxiv_id": "2602.12194",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Malicious tool attack taxonomy; no defense proposed"
+  },
+  {
+    "record_id": "R02752",
+    "arxiv_id": "2609.00643",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Empty title and abstract; insufficient evidence"
+  },
+  {
+    "record_id": "R02754",
+    "arxiv_id": "2609.00949",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Diagnostic decomposition of tool-calling failures; no recovery mechanism"
+  },
+  {
+    "record_id": "R02755",
+    "arxiv_id": "2609.01222",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Context privilege escalation attacks; no defense evaluated"
+  },
+  {
+    "record_id": "R02756",
+    "arxiv_id": "2609.01235",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Cryptographic authorization and permission control for agent memory mutation"
+  },
+  {
+    "record_id": "R02759",
+    "arxiv_id": "2609.01487",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Runtime guard skill checks sensitive actions alongside untrusted skills"
+  },
+  {
+    "record_id": "R02761",
+    "arxiv_id": "2609.01519",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Empirically re-evaluates marketplace guardrails with corrected methodology"
+  },
+  {
+    "record_id": "R02764",
+    "arxiv_id": "2609.01693",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Measures verbatim field leakage; no defense or recovery mechanism"
+  },
+  {
+    "record_id": "R02768",
+    "arxiv_id": "2609.01939",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Smart-contract settlement binds agent actions to recovery and compensation"
+  },
+  {
+    "record_id": "R02769",
+    "arxiv_id": "2609.02057",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Observable-trajectory monitor predicts web agent failure risk"
+  },
+  {
+    "record_id": "R02770",
+    "arxiv_id": "2609.02127",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Typed provenance and assertion guardrails bound persistent agent statements"
+  },
+  {
+    "record_id": "R02771",
+    "arxiv_id": "2609.02208",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Escrow settlement provides refund rollback for failed agent purchases"
+  },
+  {
+    "record_id": "R02773",
+    "arxiv_id": "2609.02246",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Deterministic verification layer gates self-improving agent changes"
+  },
+  {
+    "record_id": "R02776",
+    "arxiv_id": "2609.02690",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Capability leases and execution admission secure remote MCP tool calls"
+  },
+  {
+    "record_id": "R02777",
+    "arxiv_id": "2609.03340",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Derivation-currency checks force replan before acting on stale plans"
+  },
+  {
+    "record_id": "R02778",
+    "arxiv_id": "2609.03450",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Descriptive memory-retrieval study; explicitly no mechanism claim"
+  },
+  {
+    "record_id": "R02783",
+    "arxiv_id": "2609.04495",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Prompt injection as attack search; no defense proposed"
+  },
+  {
+    "record_id": "R02784",
+    "arxiv_id": "2609.04533",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Black-box visual prompt injection attack; no defense"
+  },
+  {
+    "record_id": "R02787",
+    "arxiv_id": "2609.04875",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Formalizes execution-state unlearning, repairing tainted runtime state after revocation"
+  },
+  {
+    "record_id": "R02790",
+    "arxiv_id": "2609.05269",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Assume-guarantee contracts compose agent security controls with authenticated context"
+  },
+  {
+    "record_id": "R02793",
+    "arxiv_id": "2609.05587",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Measures agent overreliance on corrupted tool outputs; no recovery"
+  },
+  {
+    "record_id": "R02794",
+    "arxiv_id": "2609.05901",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Key isolation and threshold signing separate judgment from execution"
+  },
+  {
+    "record_id": "R02795",
+    "arxiv_id": "2609.05903",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Synthesizes deployment-specific safety harnesses with executable enforcement logic"
+  },
+  {
+    "record_id": "R02796",
+    "arxiv_id": "2609.05911",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Provenance-based exposure metric; analysis only, no defense"
+  },
+  {
+    "record_id": "R02797",
+    "arxiv_id": "2609.05975",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Governance deployment study of compliance; no runtime fail-safe mechanism"
+  },
+  {
+    "record_id": "R02799",
+    "arxiv_id": "2609.06500",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Capability-based privilege delegation with semantic scoping across agents"
+  },
+  {
+    "record_id": "R02800",
+    "arxiv_id": "2609.06783",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Risk-awareness benchmark; unclear whether fail-safe mechanisms are evaluated"
+  },
+  {
+    "record_id": "R00003",
+    "arxiv_id": "2303.11366",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Verbal reflection on failure enables retry-based self-recovery"
+  },
+  {
+    "record_id": "R00005",
+    "arxiv_id": "2304.08244",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Tool-use capability benchmark; no recovery or fail-safe mechanisms"
+  },
+  {
+    "record_id": "R00011",
+    "arxiv_id": "2305.14318",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Tool creation framework; no recovery or fail-safe mechanism"
+  },
+  {
+    "record_id": "R00030",
+    "arxiv_id": "2309.09919",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Enforces prohibited-action constraints with verifiable safe operation for robots"
+  },
+  {
+    "record_id": "R00034",
+    "arxiv_id": "2309.15817",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Risk-identification harness emulating tool execution; no fail-safe mechanism"
+  },
+  {
+    "record_id": "R00036",
+    "arxiv_id": "2310.04353",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Theorem-proving application agent; backtracking is task search, not fail-safe"
+  },
+  {
+    "record_id": "R00037",
+    "arxiv_id": "2310.08535",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Agent design specification framework; no recovery or fail-safe mechanism"
+  }
+]

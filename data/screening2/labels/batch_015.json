@@ -1,0 +1,352 @@
+[
+ {
+  "record_id": "R03148",
+  "arxiv_id": "2610.04083",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Attack study; defense-evaluation status unclear from truncated abstract"
+ },
+ {
+  "record_id": "R03704",
+  "arxiv_id": "2611.22171",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Sandbox startup latency optimization, not recovery or fail-safe"
+ },
+ {
+  "record_id": "R03705",
+  "arxiv_id": "2611.22223",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Privacy attack formalization; no defense or recovery proposed"
+ },
+ {
+  "record_id": "R03706",
+  "arxiv_id": "2611.22288",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Physics-grounded reference monitor; runtime verification gate"
+ },
+ {
+  "record_id": "R03708",
+  "arxiv_id": "2611.22583",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Evolves executable safety harnesses against adaptive injection stressors"
+ },
+ {
+  "record_id": "R03709",
+  "arxiv_id": "2611.22888",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Exploitation capability study; no defense or recovery"
+ },
+ {
+  "record_id": "R03710",
+  "arxiv_id": "2611.22991",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Audits RAG answer repairs; unclear if fault-recovery mechanism"
+ },
+ {
+  "record_id": "R03711",
+  "arxiv_id": "2611.23074",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Runtime verifier scoring natural-language governance criteria"
+ },
+ {
+  "record_id": "R03712",
+  "arxiv_id": "2611.23202",
+  "decision": "include",
+  "code": "INC",
+  "reason": "PKI attestation and authorization for cross-organization agents"
+ },
+ {
+  "record_id": "R03713",
+  "arxiv_id": "2611.23234",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Observability schema for coding agents; no recovery mechanism"
+ },
+ {
+  "record_id": "R03714",
+  "arxiv_id": "2611.23334",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Position paper on research integration; no implemented mechanism"
+ },
+ {
+  "record_id": "R03715",
+  "arxiv_id": "2611.23346",
+  "decision": "include",
+  "code": "INC",
+  "reason": "State-transfer auditing and controls in agent harness"
+ },
+ {
+  "record_id": "R03716",
+  "arxiv_id": "2611.23353",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Fault-injection study of tool-action recovery mechanisms"
+ },
+ {
+  "record_id": "R03717",
+  "arxiv_id": "2611.23473",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Deterministic validation checks and repair proposals for simulations"
+ },
+ {
+  "record_id": "R03718",
+  "arxiv_id": "2611.23507",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Capability modeling for DCI threat; enforcement unclear"
+ },
+ {
+  "record_id": "R03719",
+  "arxiv_id": "2611.23844",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Empirical evaluation of envelope-layer defenses and verification labels"
+ },
+ {
+  "record_id": "R03723",
+  "arxiv_id": "2611.24025",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Authorization interface restricting planner influence on tool calls"
+ },
+ {
+  "record_id": "R03724",
+  "arxiv_id": "2611.24039",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Platform capability bakeoff; not fail-safe mechanism evaluation"
+ },
+ {
+  "record_id": "R03725",
+  "arxiv_id": "2611.24185",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Control-flow integrity enforcement for agent skills"
+ },
+ {
+  "record_id": "R03727",
+  "arxiv_id": "2611.24362",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Red-teaming study; concrete defense proposal unclear"
+ },
+ {
+  "record_id": "R03729",
+  "arxiv_id": "2611.24788",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Verification service infrastructure; performance focus"
+ },
+ {
+  "record_id": "R03731",
+  "arxiv_id": "2611.25071",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Code validator and provenance-aware evidence verification gates"
+ },
+ {
+  "record_id": "R03732",
+  "arxiv_id": "2611.25111",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Diagnostic guardrails with replanning and safe fallback"
+ },
+ {
+  "record_id": "R03734",
+  "arxiv_id": "2611.25583",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Online memory-drift detection monitor for agents"
+ },
+ {
+  "record_id": "R03735",
+  "arxiv_id": "2611.25599",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Stateful runtime policy enforcement over agent side-effects"
+ },
+ {
+  "record_id": "R03736",
+  "arxiv_id": "2611.25868",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Multimodal traffic agent; method is policy learning not recovery"
+ },
+ {
+  "record_id": "R03742",
+  "arxiv_id": "2611.26480",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Serverless resource reservation analysis; performance not safety"
+ },
+ {
+  "record_id": "R03743",
+  "arxiv_id": "2611.26525",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Incident forensics backtracking; diagnosis not recovery mechanism"
+ },
+ {
+  "record_id": "R03744",
+  "arxiv_id": "2611.26912",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Self-evolution for EDA scripting; sandbox incidental"
+ },
+ {
+  "record_id": "R03745",
+  "arxiv_id": "2611.26966",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Runtime governance plane; policy enforcement and fault episodes"
+ },
+ {
+  "record_id": "R03747",
+  "arxiv_id": "2611.27041",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Metadata poisoning attack; no defense proposed"
+ },
+ {
+  "record_id": "R03748",
+  "arxiv_id": "2611.27046",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Privacy covert-channel attack; no defense proposed"
+ },
+ {
+  "record_id": "R03749",
+  "arxiv_id": "2611.27090",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Empirical evaluation of recovery mechanisms across 50 harnesses"
+ },
+ {
+  "record_id": "R03750",
+  "arxiv_id": "2611.27095",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Receipt proxying, prose supervision, provenance-gated memory"
+ },
+ {
+  "record_id": "R01058",
+  "arxiv_id": "2602.13320",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Theoretical error-propagation bounds; no mechanism proposed"
+ },
+ {
+  "record_id": "R01059",
+  "arxiv_id": "2602.13379",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Benchmark titled defending; defense component unverifiable from abstract"
+ },
+ {
+  "record_id": "R01062",
+  "arxiv_id": "2602.13949",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "RL training paradigm; not fail-safe mechanism"
+ },
+ {
+  "record_id": "R01066",
+  "arxiv_id": "2602.14211",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Skill poisoning attack framework; no defense"
+ },
+ {
+  "record_id": "R01067",
+  "arxiv_id": "2602.14281",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Security layer with adaptive trust calibration for MCP tools"
+ },
+ {
+  "record_id": "R01068",
+  "arxiv_id": "2602.14364",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Safety audit of one agent; no defense mechanism"
+ },
+ {
+  "record_id": "R01069",
+  "arxiv_id": "2602.14798",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Overthinking-loop attack via malicious MCP tools; no defense"
+ },
+ {
+  "record_id": "R01070",
+  "arxiv_id": "2602.14849",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Transactional tool settlement preventing partial effects"
+ },
+ {
+  "record_id": "R01072",
+  "arxiv_id": "2602.15055",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Secure A2A protocol; specific enforcement mechanisms unclear"
+ },
+ {
+  "record_id": "R01076",
+  "arxiv_id": "2602.15654",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Persistent injection attack; no defense proposed"
+ },
+ {
+  "record_id": "R01079",
+  "arxiv_id": "2602.16346",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Illicit-assistance red-teaming benchmark; no defense"
+ },
+ {
+  "record_id": "R01080",
+  "arxiv_id": "2602.16708",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Datalog policy runtime monitoring and enforcement"
+ },
+ {
+  "record_id": "R01082",
+  "arxiv_id": "2602.16943",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Safety alignment benchmark; not recovery mechanism evaluation"
+ },
+ {
+  "record_id": "R01088",
+  "arxiv_id": "2602.17902",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Typed execution graphs enforce admissible state transitions"
+ },
+ {
+  "record_id": "R01093",
+  "arxiv_id": "2602.19008",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Failure-causation analysis; no recovery mechanism"
+ },
+ {
+  "record_id": "R01094",
+  "arxiv_id": "2602.19021",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Risk index framework; no implemented mechanism"
+ }
+]

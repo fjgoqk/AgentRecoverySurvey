@@ -1,0 +1,10 @@
+[
+  {"record_id": "R03801", "arxiv_id": "2611.33926", "decision": "exclude", "code": "E4", "reason": "MCP tool design for simulation control, no recovery or safety intervention"},
+  {"record_id": "R03802", "arxiv_id": "2611.34188", "decision": "unclear", "code": "UNC", "reason": "Prompt injection defense relevant; RAG setting, tool-calling agents unclear"},
+  {"record_id": "R03803", "arxiv_id": "2611.34250", "decision": "exclude", "code": "E4", "reason": "Medical skill underuse benchmark, no recovery or safety evaluation"},
+  {"record_id": "R03804", "arxiv_id": "2611.34254", "decision": "exclude", "code": "E4", "reason": "Chemistry tool-use capability benchmark, no fault recovery or safety"},
+  {"record_id": "R03805", "arxiv_id": "2611.34328", "decision": "exclude", "code": "E3", "reason": "VLM robot social intelligence benchmark, not tool-calling LLM agents"},
+  {"record_id": "R03806", "arxiv_id": "2611.34400", "decision": "exclude", "code": "E4", "reason": "Self-evolving agent experience reuse benchmark, no recovery or safety"},
+  {"record_id": "R03807", "arxiv_id": "2611.34703", "decision": "exclude", "code": "E4", "reason": "Mixed-task RL training method, no recovery or safety intervention"},
+  {"record_id": "R03808", "arxiv_id": "2611.34920", "decision": "exclude", "code": "E4", "reason": "Multi-user voice task completion with privacy constraints, no attack-defense"}
+]

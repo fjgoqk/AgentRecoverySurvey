@@ -1,0 +1,282 @@
+[
+ {
+  "record_id": "R00003",
+  "arxiv_id": "2303.11366",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Agents reflect on failed trials verbally and retry, recovering from failures"
+ },
+ {
+  "record_id": "R00034",
+  "arxiv_id": "2309.15817",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Sandboxed emulation evaluates and quantifies tool-agent safety risks"
+ },
+ {
+  "record_id": "R00054",
+  "arxiv_id": "2403.02691",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Benchmarks indirect prompt injection attacks on tool-integrated agents"
+ },
+ {
+  "record_id": "R00088",
+  "arxiv_id": "2406.13352",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Dynamic environment evaluates prompt injection attacks and defenses for tool agents"
+ },
+ {
+  "record_id": "R00233",
+  "arxiv_id": "2503.18813",
+  "decision": "include",
+  "code": "INC",
+  "reason": "CaMeL runtime system layer enforces capability policies against prompt injection"
+ },
+ {
+  "record_id": "R00493",
+  "arxiv_id": "2509.01245",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Linux scheduler optimization application; no recovery or security intervention"
+ },
+ {
+  "record_id": "R01314",
+  "arxiv_id": "2603.26845",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Sandboxed GIS agent self-corrects execution errors via error-memory module"
+ },
+ {
+  "record_id": "R02064",
+  "arxiv_id": "2606.19242",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Runtime monitor gates tool calls against GDPR compliance predicates"
+ },
+ {
+  "record_id": "R02102",
+  "arxiv_id": "2606.23416",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Detects malicious third-party agent skills; security defense mechanism"
+ },
+ {
+  "record_id": "R02656",
+  "arxiv_id": "2608.23282",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Runtime policy verification gates agent actions, emits remedial tool calls"
+ },
+ {
+  "record_id": "R03528",
+  "arxiv_id": "2610.41885",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Evaluates privacy inference attacks from MCP tool-call traces"
+ },
+ {
+  "record_id": "R00426",
+  "arxiv_id": "2507.21504",
+  "decision": "exclude",
+  "code": "E1",
+  "reason": "Survey of LLM agent evaluation; not original research"
+ },
+ {
+  "record_id": "R03627",
+  "arxiv_id": "2611.12014",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Scientific reasoning benchmark; no recovery or security intervention"
+ },
+ {
+  "record_id": "R00920",
+  "arxiv_id": "2601.13671",
+  "decision": "exclude",
+  "code": "E1",
+  "reason": "Review/position paper consolidating orchestration architectures and protocols"
+ },
+ {
+  "record_id": "R03671",
+  "arxiv_id": "2611.18504",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Quantum circuit synthesis with verifier-guided search; no agent recovery/security"
+ },
+ {
+  "record_id": "R02467",
+  "arxiv_id": "2608.05778",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Study of prompt playbook transfer; no recovery or security intervention"
+ },
+ {
+  "record_id": "R02551",
+  "arxiv_id": "2608.13574",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Permission-mediated runtime isolates and authorizes agent tool execution"
+ },
+ {
+  "record_id": "R02285",
+  "arxiv_id": "2607.15439",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Replay verification improves game-solving; not recovery or security"
+ },
+ {
+  "record_id": "R01728",
+  "arxiv_id": "2605.16821",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Execution verification for task quality; no recovery/security gate"
+ },
+ {
+  "record_id": "R03214",
+  "arxiv_id": "2610.09681",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Cost-efficient theorem proving; no recovery or security intervention"
+ },
+ {
+  "record_id": "R02351",
+  "arxiv_id": "2607.23999",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Benchmark evaluates containment of prompt-injection exposure in tool agents"
+ },
+ {
+  "record_id": "R02249",
+  "arxiv_id": "2607.11818",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Visual tool-calling capability benchmark; no recovery or security intervention"
+ },
+ {
+  "record_id": "R03456",
+  "arxiv_id": "2610.33475",
+  "decision": "exclude",
+  "code": "E1",
+  "reason": "Discussion paper on cloud LLM serving infrastructure"
+ },
+ {
+  "record_id": "R02998",
+  "arxiv_id": "2609.32021",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Backdoor attack on tool agents plus detection methods"
+ },
+ {
+  "record_id": "R03186",
+  "arxiv_id": "2610.06829",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Conformal verification shapes training rewards; not recovery/security gate"
+ },
+ {
+  "record_id": "R03152",
+  "arxiv_id": "2610.04286",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "XAI threat reasoning framework; not a tool-calling LLM agent"
+ },
+ {
+  "record_id": "R02016",
+  "arxiv_id": "2606.13884",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Risk-aware gating limits agent actions; least-privilege safety mechanism"
+ },
+ {
+  "record_id": "R03082",
+  "arxiv_id": "2609.37457",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Evidence-gated runtime governance blocks unsafe agent actions deterministically"
+ },
+ {
+  "record_id": "R03172",
+  "arxiv_id": "2610.05295",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Mechanistic analysis of indirect prompt injection with attack interventions"
+ },
+ {
+  "record_id": "R02408",
+  "arxiv_id": "2608.00801",
+  "decision": "exclude",
+  "code": "E1",
+  "reason": "Position note on hardware attestation; not original experimental research"
+ },
+ {
+  "record_id": "R01812",
+  "arxiv_id": "2605.26396",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Creativity benchmark for multimodal models; no recovery/security intervention"
+ },
+ {
+  "record_id": "R00988",
+  "arxiv_id": "2602.02559",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Experience learning for tool expertise; no recovery or security intervention"
+ },
+ {
+  "record_id": "R00012",
+  "arxiv_id": "2305.14323",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Tool-augmented reasoning improvement; no recovery or security intervention"
+ },
+ {
+  "record_id": "R02521",
+  "arxiv_id": "2608.09946",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Social service navigation benchmark; no recovery or security focus"
+ },
+ {
+  "record_id": "R00336",
+  "arxiv_id": "2506.06622",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "MCP financial data grounding application; no recovery/security intervention"
+ },
+ {
+  "record_id": "R00459",
+  "arxiv_id": "2508.11126",
+  "decision": "exclude",
+  "code": "E1",
+  "reason": "Survey of agentic programming techniques; not original research"
+ },
+ {
+  "record_id": "R01182",
+  "arxiv_id": "2603.09002",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Threat modeling and quantitative evaluation of multi-agent security frameworks"
+ },
+ {
+  "record_id": "R03351",
+  "arxiv_id": "2610.22779",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Meta-evaluation of verifier reliability; no recovery or security intervention"
+ },
+ {
+  "record_id": "R00407",
+  "arxiv_id": "2507.14799",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Adversarial triggers hijack web agents; prompt injection attack evaluation"
+ },
+ {
+  "record_id": "R01847",
+  "arxiv_id": "2605.28914",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Runtime authority control enforces least privilege on agent actions"
+ }
+]

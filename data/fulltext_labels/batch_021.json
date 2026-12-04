@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R02949",
+    "arxiv_id": "2609.26072",
+    "decision": "include",
+    "code": "I",
+    "reason": "Taint-aware clean-room regeneration recovers from tainted inter-agent messages; benchmark and AgentDojo evaluation."
+  },
+  {
+    "record_id": "R00712",
+    "arxiv_id": "2511.14631",
+    "decision": "include",
+    "code": "I",
+    "reason": "VLM-judge checkpoints enable self-correction and recovery from faulty reasoning; benchmark and case studies."
+  },
+  {
+    "record_id": "R01349",
+    "arxiv_id": "2604.01738",
+    "decision": "include",
+    "code": "I",
+    "reason": "Constraint-dependency-guided root-cause repair loop; empirical evaluation on HyTPS-Bench with ablations."
+  },
+  {
+    "record_id": "R02656",
+    "arxiv_id": "2608.23282",
+    "decision": "include",
+    "code": "I",
+    "reason": "Obligation engine emits remedial tool calls driving bounded revision; CAR-bench empirical evaluation."
+  },
+  {
+    "record_id": "R01563",
+    "arxiv_id": "2604.28138",
+    "decision": "include",
+    "code": "I",
+    "reason": "Semantics-aware checkpoint/restore runtime for agent sandboxes; empirical recovery correctness evaluation."
+  }
+]

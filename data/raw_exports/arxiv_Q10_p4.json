@@ -1,0 +1,1332 @@
+{
+  "status": "success",
+  "query_id": "Q10",
+  "protocol_label": "Q10",
+  "page": 4,
+  "start": 400,
+  "max_results": 100,
+  "sort_by": "submittedDate",
+  "sort_order": "descending",
+  "query_text": "(cat:cs.SE OR cat:cs.AI OR cat:cs.CR) AND (abs:\"LLM agent\" OR abs:\"multi-agent\" OR abs:\"agentic workflow\") AND (abs:\"tool\" OR abs:\"API\" OR abs:\"execution\") AND (ti:\"middleware\" OR ti:\"checkpoint\" OR ti:\"persistence\" OR ti:\"reliability\" OR abs:\"checkpointing\" OR abs:\"state recovery\" OR abs:\"durable execution\" OR abs:\"persistence\" OR abs:\"fail-stop\") AND submittedDate:[202301010000 TO 202611282359]",
+  "total_results": 481,
+  "results_count": 81,
+  "fetched_at_utc": "2026-11-28T11:43:39Z",
+  "source_script": "external/search_arxiv.py",
+  "upstream_stdout_json_objects": 81,
+  "papers": [
+    {
+      "id": "2601.18320v1",
+      "title": "MultiVis-Agent: A Multi-Agent Framework with Logic Rules for Reliable and Comprehensive Cross-Modal Data Visualization",
+      "pdf_url": "https://arxiv.org/pdf/2601.18320v1",
+      "summary": "Real-world visualization tasks involve complex, multi-modal requirements that extend beyond simple text-to-chart generation, requiring reference images, code examples, and iterative refinement. Current systems exhibit fundamental limitations: single-modality input, one-shot generation, and rigid workflows. While LLM-based approaches show potential for these complex requirements, they introduce reliability challenges including catastrophic failures and infinite loop susceptibility. To address this gap, we propose MultiVis-Agent, a logic rule-enhanced multi-agent framework for reliable multi-modal and multi-scenario visualization generation. Our approach introduces a four-layer logic rule framework that provides mathematical guarantees for system reliability while maintaining flexibility. Unlike traditional rule-based systems, our logic rules are mathematical constraints that guide LLM reasoning rather than replacing it. We formalize the MultiVis task spanning four scenarios from basic generation to iterative refinement, and develop MultiVis-Bench, a benchmark with over 1,000 cases for multi-modal visualization evaluation. Extensive experiments demonstrate that our approach achieves 75.63% visualization score on challenging tasks, significantly outperforming baselines (57.54-62.79%), with task completion rates of 99.58% and code execution success rates of 94.56% (vs. 74.48% and 65.10% without logic rules), successfully addressing both complexity and reliability challenges in automated visualization generation.",
+      "published": "2026-01-26T10:03:10Z",
+      "comment": "Accepted to SIGMOD 2026",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Jinwei Lu",
+        "Yuanfeng Song",
+        "Chen Zhang",
+        "Raymond Chi-Wing Wong"
+      ]
+    },
+    {
+      "id": "2601.17744v1",
+      "title": "Faramesh: A Protocol-Agnostic Execution Control Plane for Autonomous Agent Systems",
+      "pdf_url": "https://arxiv.org/pdf/2601.17744v1",
+      "summary": "Autonomous agent systems increasingly trigger real-world side effects: deploying infrastructure, modifying databases, moving money, and executing workflows. Yet most agent stacks provide no mandatory execution checkpoint where organizations can deterministically permit, deny, or defer an action before it changes reality. This paper introduces Faramesh, a protocol-agnostic execution control plane that enforces execution-time authorization for agent-driven actions via a non-bypassable Action Authorization Boundary (AAB). Faramesh canonicalizes agent intent into a Canonical Action Representation (CAR), evaluates actions deterministically against policy and state, and issues a decision artifact (PERMIT/DEFER/DENY) that executors must validate prior to execution. The system is designed to be framework- and model-agnostic, supports multi-agent and multi-tenant deployments, and remains independent of transport protocols (e.g., MCP). Faramesh further provides decision-centric, append-only provenance logging keyed by canonical action hashes, enabling auditability, verification, and deterministic replay without re-running agent reasoning. We show how these primitives yield enforceable, predictable governance for autonomous execution while avoiding hidden coupling to orchestration layers or observability-only approaches.",
+      "published": "2026-01-25T08:27:27Z",
+      "comment": "40 pages, 10 figures. Preprint. Code: https://github.com/faramesh/faramesh-core",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Amjad Fatmi"
+      ]
+    },
+    {
+      "id": "2601.16280v1",
+      "title": "When Agents Fail to Act: A Diagnostic Framework for Tool Invocation Reliability in Multi-Agent LLM Systems",
+      "pdf_url": "https://arxiv.org/pdf/2601.16280v1",
+      "summary": "Multi-agent systems powered by large language models (LLMs) are transforming enterprise automation, yet systematic evaluation methodologies for assessing tool-use reliability remain underdeveloped. We introduce a comprehensive diagnostic framework that leverages big data analytics to evaluate procedural reliability in intelligent agent systems, addressing critical needs for SME-centric deployment in privacy-sensitive environments. Our approach features a 12-category error taxonomy capturing failure modes across tool initialization, parameter handling, execution, and result interpretation. Through systematic evaluation of 1,980 deterministic test instances spanning both open-weight models (Qwen2.5 series, Functionary) and proprietary alternatives (GPT-4, Claude 3.5/3.7) across diverse edge hardware configurations, we identify actionable reliability thresholds for production deployment. Our analysis reveals that procedural reliability, particularly tool initialization failures, constitutes the primary bottleneck for smaller models, while qwen2.5:32b achieves flawless performance matching GPT-4.1. The framework demonstrates that mid-sized models (qwen2.5:14b) offer practical accuracy-efficiency trade-offs on commodity hardware (96.6\\% success rate, 7.3 s latency), enabling cost-effective intelligent agent deployment for resource-constrained organizations. This work establishes foundational infrastructure for systematic reliability evaluation of tool-augmented multi-agent AI systems.",
+      "published": "2026-01-22T19:24:21Z",
+      "comment": "Accepted for publication in 2026 The 9th International Conference on Artificial Intelligence and Big Data (ICAIBD 2026)",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Donghao Huang",
+        "Gauri Malwe",
+        "Zhaoxia Wang"
+      ]
+    },
+    {
+      "id": "2601.11658v1",
+      "title": "Towards AGI A Pragmatic Approach Towards Self Evolving Agent",
+      "pdf_url": "https://arxiv.org/pdf/2601.11658v1",
+      "summary": "Large Language Model (LLM) based agents are powerful yet fundamentally static after deployment, lacking the ability to autonomously expand capabilities, generate new tools, or evolve their reasoning. This work introduces a hierarchical self-evolving multi-agent framework that integrates a Base LLM, an operational SLM agent, a Code-Generation LLM, and a Teacher-LLM to enable continuous adaptation. The workflow begins with the agent attempting a task using reasoning and existing tools; if unsuccessful, it escalates to tool synthesis through the Code-Gen LLM, and when failures persist, it triggers an evolution phase using Curriculum Learning (CL), Reward-Based Learning (RL), or Genetic Algorithm (GA) evolution. Using the TaskCraft dataset rich in hierarchical tasks, tool-use traces, and difficulty scaling we evaluate these paradigms. CL delivers fast recovery and strong generalization, RL excels on high-difficulty tasks, and GA offers high behavioral diversity. Across all settings, evolved agents outperform their originals, demonstrating robust, autonomous, self-improving agentic evolution.",
+      "published": "2026-01-15T20:43:44Z",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Indrajit Kar",
+        "Sammy Zonunpuia",
+        "Zonunfeli Ralte"
+      ]
+    },
+    {
+      "id": "2601.10820v1",
+      "title": "Towards Reliable ML Feature Engineering via Planning in Constrained-Topology of LLM Agents",
+      "pdf_url": "https://arxiv.org/pdf/2601.10820v1",
+      "summary": "Recent advances in code generation models have unlocked unprecedented opportunities for automating feature engineering, yet their adoption in real-world ML teams remains constrained by critical challenges: (i) the scarcity of datasets capturing the iterative and complex coding processes of production-level feature engineering, (ii) limited integration and personalization of widely used coding agents, such as CoPilot and Devin, with a team's unique tools, codebases, workflows, and practices, and (iii) suboptimal human-AI collaboration due to poorly timed or insufficient feedback. We address these challenges with a planner-guided, constrained-topology multi-agent framework that generates code for repositories in a multi-step fashion. The LLM-powered planner leverages a team's environment, represented as a graph, to orchestrate calls to available agents, generate context-aware prompts, and use downstream failures to retroactively correct upstream artifacts. It can request human intervention at critical steps, ensuring generated code is reliable, maintainable, and aligned with team expectations. On a novel in-house dataset, our approach achieves 38% and 150% improvement in the evaluation metric over manually crafted and unplanned workflows respectively. In practice, when building features for recommendation models serving over 120 million users, our approach has delivered real-world impact by reducing feature engineering cycles from three weeks to a single day.",
+      "published": "2026-01-15T19:33:42Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Himanshu Thakur",
+        "Anusha Kamath",
+        "Anurag Muthyala",
+        "Dhwani Sanmukhani",
+        "Smruthi Mukund",
+        "Jay Katukuri"
+      ]
+    },
+    {
+      "id": "2601.10758v4",
+      "title": "When External Threats Become User Context: Tricking Agents into Accepting Malicious Information",
+      "pdf_url": "https://arxiv.org/pdf/2601.10758v4",
+      "summary": "Autonomous LLM agents receive task goals through user requests, but these requests may also relay untrusted external information. We study source relocation, where an externally available artifact is additionally included in a benign user's initial request while the task environment remains unchanged. Through controlled experiments across eight models and four AgentDojo domains, we find that user-context placement increases adoption of both malicious and benefit-matched benign artifacts, including without explicit artifact-use instructions. For GPT-4o in Travel, malicious-artifact adoption rises from 27.8\\% to 95.6\\%. Matched-checkpoint analyses of open-weight models reveal model-dependent differences in conditional artifact support, and activation patching identifies components contributing to this controlled score. The evaluated defense configurations leave substantial malicious execution under user-context placement. Explicit verification guidance raises GPT-4o's safe-completion rate from 2.2\\% to 15.0\\%, but gains vary across models and substantial residual risk remains. A complementary study of deployed agents finds sensitivity to safety guidance and instances of unsupported verification claims. Together, these results expose a challenge in agent delegation: the authority of a user's task does not establish the reliability of externally sourced material embedded in the same request. Our findings motivate separating task authorization from artifact verification and evaluating agents by safe task completion rather than task success alone.",
+      "published": "2026-01-14T03:29:13Z",
+      "comment": "Source Relocation; User-relayed Context Manipulation; LLM-based Agents; Agent Security; Human Factors in Cybersecurity; Web-Use Agents; Planning Agents",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Fengchao Chen",
+        "Tingmin Wu",
+        "Van Nguyen",
+        "Surya Nepal",
+        "Carsten Rudolph"
+      ]
+    },
+    {
+      "id": "2601.07376v2",
+      "title": "OpenTinker: Separating Concerns in Agentic Reinforcement Learning",
+      "pdf_url": "https://arxiv.org/pdf/2601.07376v2",
+      "summary": "We introduce \\textsc{OpenTinker}, an open infrastructure for training large language model (LLM) agents with many LoRA-backed policies over shared execution resources. Modern agent workloads mix supervised fine-tuning (SFT), online reinforcement learning (RL), rollout generation, validation, and multi-turn environment interaction. In such workloads, LoRA adapters are not static inference artifacts: they are frequently updated policy states whose optimizer state, rollout snapshot, and training data attribution must remain consistent. \\textsc{OpenTinker} centers the runtime around this policy lifecycle. Users define environments, agents, and learning objectives, while the system manages training clients, rollout samplers, checkpoint handles, and policy-version refresh. The same data path supports SFT and RL by converting trajectories into token sequences with explicit masks: context and environment observations condition the model, while generated action tokens carry supervised weights or RL advantages. This design enables multi-LoRA SFT/RL training in which many users, tasks, or agents can share a base model while keeping adapter updates, checkpoints, and rollout snapshots isolated. We describe the system architecture, the adapter lifecycle, the service-backed snapshot handoff used by the current implementation, the backend contract for mixed-adapter rollout kernels, and the training scheduler that isolates adapter-local gradients and optimizer state. Representative validation tasks exercise single-turn, multi-turn, LoRA, and multi-agent agentic training.",
+      "published": "2026-01-12T09:57:46Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Siqi Zhu",
+        "Jiaxuan You"
+      ]
+    },
+    {
+      "id": "2601.07190v1",
+      "title": "Active Context Compression: Autonomous Memory Management in LLM Agents",
+      "pdf_url": "https://arxiv.org/pdf/2601.07190v1",
+      "summary": "Large Language Model (LLM) agents struggle with long-horizon software engineering tasks due to \"Context Bloat.\" As interaction history grows, computational costs explode, latency increases, and reasoning capabilities degrade due to distraction by irrelevant past errors. Existing solutions often rely on passive, external summarization mechanisms that the agent cannot control. This paper proposes Focus, an agent-centric architecture inspired by the biological exploration strategies of Physarum polycephalum (slime mold). The Focus Agent autonomously decides when to consolidate key learnings into a persistent \"Knowledge\" block and actively withdraws (prunes) the raw interaction history. Using an optimized scaffold matching industry best practices (persistent bash + string-replacement editor), we evaluated Focus on N=5 context-intensive instances from SWE-bench Lite using Claude Haiku 4.5. With aggressive prompting that encourages frequent compression, Focus achieves 22.7% token reduction (14.9M -> 11.5M tokens) while maintaining identical accuracy (3/5 = 60% for both agents). Focus performed 6.0 autonomous compressions per task on average, with token savings up to 57% on individual instances. We demonstrate that capable models can autonomously self-regulate their context when given appropriate tools and prompting, opening pathways for cost-aware agentic systems without sacrificing task performance.",
+      "published": "2026-01-12T04:31:00Z",
+      "comment": "8 pages, 2 figures, 2 tables. IEEE conference format",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Nikhil Verma"
+      ]
+    },
+    {
+      "id": "2601.05215v2",
+      "title": "MineNPC-Task: Task Suite for Memory-Aware Minecraft Agents",
+      "pdf_url": "https://arxiv.org/pdf/2601.05215v2",
+      "summary": "We present MineNPC-Task, a user-authored benchmark and evaluation harness for testing memory-aware, mixed-initiative LLM agents in open-world Minecraft. Rather than relying on synthetic prompts, tasks are elicited through formative and summative co-play with expert players, then normalized into parametric templates with explicit preconditions and dependency structure. These tasks are paired with machine-checkable validators under a bounded-knowledge policy that forbids out-of-world shortcuts. The harness captures plan, action, and memory events, including plan previews, targeted clarifications, memory reads and writes, precondition checks, and repair attempts, and reports outcomes relative to the total number of attempted subtasks using only in-world evidence.   As an initial snapshot, we instantiate the framework with GPT-4o and evaluate 216 subtasks across 8 experienced players. We observe recurring breakdown patterns in code execution, inventory and tool handling, referencing, and navigation, alongside successful recoveries supported by mixed-initiative clarifications and lightweight memory use. Participants rated interaction quality and interface usability positively, while noting the need for stronger memory persistence across tasks. We release the complete task suite, validators, logs, and evaluation harness to support transparent and reproducible evaluation of future memory-aware embodied agents.",
+      "published": "2026-01-08T18:39:52Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Tamil Sudaravan Mohan Doss",
+        "Michael Xu",
+        "Sudha Rao",
+        "Andrew D. Wilson",
+        "Balasaravanan Thoravi Kumaravel"
+      ]
+    },
+    {
+      "id": "2601.05111v1",
+      "title": "Agent-as-a-Judge",
+      "pdf_url": "https://arxiv.org/pdf/2601.05111v1",
+      "summary": "LLM-as-a-Judge has revolutionized AI evaluation by leveraging large language models for scalable assessments. However, as evaluands become increasingly complex, specialized, and multi-step, the reliability of LLM-as-a-Judge has become constrained by inherent biases, shallow single-pass reasoning, and the inability to verify assessments against real-world observations. This has catalyzed the transition to Agent-as-a-Judge, where agentic judges employ planning, tool-augmented verification, multi-agent collaboration, and persistent memory to enable more robust, verifiable, and nuanced evaluations. Despite the rapid proliferation of agentic evaluation systems, the field lacks a unified framework to navigate this shifting landscape. To bridge this gap, we present the first comprehensive survey tracing this evolution. Specifically, we identify key dimensions that characterize this paradigm shift and establish a developmental taxonomy. We organize core methodologies and survey applications across general and professional domains. Furthermore, we analyze frontier challenges and identify promising research directions, ultimately providing a clear roadmap for the next generation of agentic evaluation.",
+      "published": "2026-01-08T16:58:10Z",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Runyang You",
+        "Hongru Cai",
+        "Caiqi Zhang",
+        "Qiancheng Xu",
+        "Meng Liu",
+        "Tiezheng Yu",
+        "Yongqi Li",
+        "Wenjie Li"
+      ]
+    },
+    {
+      "id": "2601.04566v2",
+      "title": "BackdoorAgent: A Unified Framework for Backdoor Attacks on LLM-based Agents",
+      "pdf_url": "https://arxiv.org/pdf/2601.04566v2",
+      "summary": "Large language model (LLM) agents execute tasks through multi-step workflows that combine planning, memory, and tool use. While this design enables autonomy, it also expands the attack surface for backdoor threats. Backdoor triggers injected into specific stages of an agent workflow can persist through multiple intermediate states and adversely influence downstream outputs. However, existing studies remain fragmented and typically analyze individual attack vectors in isolation, leaving the cross-stage interaction and propagation of backdoor triggers poorly understood from an agent-centric perspective. To fill this gap, we propose \\textbf{BackdoorAgent}, a modular and stage-aware framework that provides a unified, agent-centric view of backdoor threats in LLM agents. BackdoorAgent structures the attack surface into three functional stages of agentic workflows, including \\textbf{planning attacks}, \\textbf{memory attacks}, and \\textbf{tool-use attacks}, and instruments agent execution to enable systematic analysis of trigger activation and propagation across different stages. Building on this framework, we construct a standardized benchmark spanning four representative agent applications: \\textbf{Agent QA}, \\textbf{Agent Code}, \\textbf{Agent Web}, and \\textbf{Agent Drive}, covering both language-only and multimodal settings. Our empirical analysis shows that \\textit{triggers implanted at a single stage can persist across multiple steps and propagate through intermediate states.} For instance, when using a GPT-based backbone, we observe trigger persistence in 43.58\\% of planning attacks, 77.97\\% of memory attacks, and 60.28\\% of tool-stage attacks, highlighting the vulnerabilities of the agentic workflow itself to backdoor threats. To facilitate reproducibility and future research, our code and benchmark are publicly available at GitHub.",
+      "published": "2026-01-08T03:49:39Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Yunhao Feng",
+        "Yige Li",
+        "Yutao Wu",
+        "Yingshui Tan",
+        "Yanming Guo",
+        "Yifan Ding",
+        "Kun Zhai",
+        "Xingjun Ma",
+        "Yu-Gang Jiang"
+      ]
+    },
+    {
+      "id": "2601.06188v4",
+      "title": "Scalable Dynamic Distributed Constraint Optimization with Metareasoning and Application to Continual Satellite Operations",
+      "pdf_url": "https://arxiv.org/pdf/2601.06188v4",
+      "summary": "Dynamic distributed constraint optimization problems (DDCOPs) provide a general framework for coordinating autonomous agents in changing environments. However, existing DDCOP formulations do not adequately address settings where optimization and execution overlap, resources persist across time, and agents operate under limited computational and communication constraints. We extend the DDCOP model to address these challenges by introducing an execution-aware formulation, together with new algorithms and frameworks for efficiently computing solutions. We develop a general framework for metareasoning in DDCOPs, enabling agents to determine when the estimated benefit of recomputing solutions outweighs its computational cost. We further extend the neighborhood stochastic search algorithm to the dynamic setting, introducing dynamic incremental neighborhood stochastic search (D-NSS), a scalable decomposition-based DDCOP algorithm that efficiently repairs previous solutions in response to problem dynamics. We apply our methods to the real-world application of large-scale satellite scheduling. Deploying autonomy to satellites requires efficient computation and communication in the face of highly dynamic environments. We demonstrate that D-NSS stabilizes to high-quality solutions, outperforming standard DDCOP baselines in solution quality, computation time, and message volume, while our metareasoning framework successfully balances resource conservation with utility. These methods will support the NASA FAME mission, the largest in-space demonstration of distributed multi-agent AI to date.",
+      "published": "2026-01-08T00:10:45Z",
+      "comment": "An earlier version titled \"Large-Scale Continual Scheduling and Execution for Dynamic Distributed Satellite Constellation Observation Allocation\" appears as an extended abstract in the Proceedings of the 25th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2026)",
+      "primary_category": "cs.AI",
+      "doi": "10.65109/JCYH5778",
+      "authors": [
+        "Itai Zilberstein",
+        "Steve Chien"
+      ]
+    },
+    {
+      "id": "2601.11595v2",
+      "title": "Enhancing Model Context Protocol (MCP) with Context-Aware Server Collaboration",
+      "pdf_url": "https://arxiv.org/pdf/2601.11595v2",
+      "summary": "The Model Context Protocol (MCP) (MCP Community, 2025) has emerged as a widely used framework for enabling LLM-based agents to communicate with external tools and services. The original MCP implementation (Anthropic, 2024) relies on a Large Language Model (LLM) to decompose tasks and issue instructions to servers. In particular, the agents, models, and servers are stateless and do not have access to a global context. However, in tasks involving LLM-driven coordination, it is natural that a Shared Context Store (SCS) could improve the efficiency and coherence of multi-agent workflows by reducing redundancy and enabling knowledge transfer between servers. Thus, in this work, we design and assess the performance of a Context-Aware MCP (CA-MCP) that offloads execution logic to specialized MCP servers that read from and write to a shared context memory, allowing them to coordinate more autonomously in real time. In this design, context management serves as the central mechanism that maintains continuity across task executions by tracking intermediate states and shared variables, thereby enabling persistent collaboration among agents without repeated prompting. We present experiments showing that the CA-MCP can outperform the traditional MCP by reducing the number of LLM calls required for complex tasks and decreasing the frequency of response failures when task conditions are not satisfied. In particular, we conducted experiments on the TravelPlanner (Yang et al., 2024) and REALM-Bench (Geng & Chang, 2025) benchmark datasets and observed statistically significant results indicating the potential advantages of incorporating a shared context store via CA-MCP in LLM-driven multi-agent systems.",
+      "published": "2026-01-06T21:34:08Z",
+      "primary_category": "cs.DC",
+      "authors": [
+        "Meenakshi Amulya Jayanti",
+        "X. Y. Han"
+      ]
+    },
+    {
+      "id": "2601.03204v1",
+      "title": "InfiAgent: An Infinite-Horizon Framework for General-Purpose Autonomous Agents",
+      "pdf_url": "https://arxiv.org/pdf/2601.03204v1",
+      "summary": "LLM agents can reason and use tools, but they often break down on long-horizon tasks due to unbounded context growth and accumulated errors. Common remedies such as context compression or retrieval-augmented prompting introduce trade-offs between information fidelity and reasoning stability. We present InfiAgent, a general-purpose framework that keeps the agent's reasoning context strictly bounded regardless of task duration by externalizing persistent state into a file-centric state abstraction. At each step, the agent reconstructs context from a workspace state snapshot plus a fixed window of recent actions. Experiments on DeepResearch and an 80-paper literature review task show that, without task-specific fine-tuning, InfiAgent with a 20B open-source model is competitive with larger proprietary systems and maintains substantially higher long-horizon coverage than context-centric baselines. These results support explicit state externalization as a practical foundation for stable long-horizon agents. Github Repo:https://github.com/ChenglinPoly/infiAgent",
+      "published": "2026-01-06T17:35:57Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Chenglin Yu",
+        "Yuchen Wang",
+        "Songmiao Wang",
+        "Hongxia Yang",
+        "Ming Li"
+      ]
+    },
+    {
+      "id": "2601.02749v1",
+      "title": "The Path Ahead for Agentic AI: Challenges and Opportunities",
+      "pdf_url": "https://arxiv.org/pdf/2601.02749v1",
+      "summary": "The evolution of Large Language Models (LLMs) from passive text generators to autonomous, goal-driven systems represents a fundamental shift in artificial intelligence. This chapter examines the emergence of agentic AI systems that integrate planning, memory, tool use, and iterative reasoning to operate autonomously in complex environments. We trace the architectural progression from statistical models to transformer-based systems, identifying capabilities that enable agentic behavior: long-range reasoning, contextual awareness, and adaptive decision-making. The chapter provides three contributions: (1) a synthesis of how LLM capabilities extend toward agency through reasoning-action-reflection loops; (2) an integrative framework describing core components perception, memory, planning, and tool execution that bridge LLMs with autonomous behavior; (3) a critical assessment of applications and persistent challenges in safety, alignment, reliability, and sustainability. Unlike existing surveys, we focus on the architectural transition from language understanding to autonomous action, emphasizing the technical gaps that must be resolved before deployment. We identify critical research priorities, including verifiable planning, scalable multi-agent coordination, persistent memory architectures, and governance frameworks. Responsible advancement requires simultaneous progress in technical robustness, interpretability, and ethical safeguards to realize potential while mitigating risks of misalignment and unintended consequences.",
+      "published": "2026-01-06T06:31:42Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Nadia Sibai",
+        "Yara Ahmed",
+        "Serry Sibaee",
+        "Sawsan AlHalawani",
+        "Adel Ammar",
+        "Wadii Boulila"
+      ]
+    },
+    {
+      "id": "2601.06112v1",
+      "title": "ReliabilityBench: Evaluating LLM Agent Reliability Under Production-Like Stress Conditions",
+      "pdf_url": "https://arxiv.org/pdf/2601.06112v1",
+      "summary": "Existing benchmarks for tool-using LLM agents primarily report single-run success rates and miss reliability properties required in production. We introduce \\textbf{ReliabilityBench}, a benchmark for evaluating agent reliability across three dimensions: (i) consistency under repeated execution using $\\mathrm{pass}^k$, (ii) robustness to semantically equivalent task perturbations at intensity $ε$, and (iii) fault tolerance under controlled tool/API failures at intensity $λ$. ReliabilityBench contributes a unified reliability surface $R(k,ε,λ)$, \\textit{action metamorphic relations} that define correctness via end-state equivalence rather than text similarity, and a chaos-engineering-style fault injection framework (timeouts, rate limits, partial responses, schema drift). We evaluate two models (Gemini 2.0 Flash, GPT-4o) and two agent architectures (ReAct, Reflexion) across four domains (scheduling, travel, customer support, e-commerce) over 1,280 episodes. Perturbations alone reduce success from 96.9% at $ε=0$ to 88.1% at $ε=0.2$. Rate limiting is the most damaging fault in ablations. ReAct is more robust than Reflexion under combined stress, and Gemini 2.0 Flash achieves comparable reliability to GPT-4o at much lower cost. ReliabilityBench provides a systematic framework for assessing production readiness of LLM agents.",
+      "published": "2026-01-03T13:41:33Z",
+      "comment": "18 pages, 5 figures, 8 tables. Evaluates ReAct vs Reflexion across four tool-using domains with perturbation (epsilon) and fault-injection (lambda) stress testing; 1,280 total episodes",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Aayush Gupta"
+      ]
+    },
+    {
+      "id": "2512.16301v3",
+      "title": "Adaptation of Agentic AI: A Survey of Post-Training, Memory, and Skills",
+      "pdf_url": "https://arxiv.org/pdf/2512.16301v3",
+      "summary": "Large language model (LLM) agents are moving beyond prompting alone. ChatGPT marked the rise of general-purpose LLM assistants, DeepSeek showed that on-policy reinforcement learning with verifiable rewards can improve reasoning and tool use, and OpenClaw highlights a newer direction in which agents accumulate persistent memory and reusable skills. Yet the research landscape remains fragmented across post-training, retrieval, memory, and skill systems. This survey studies these developments under a single notion of \\emph{adaptation}: improving an agent, its tools, or their interaction after pretraining. We organize the field with a four-paradigm framework spanning agent adaptation and tool adaptation. On the agent side, A1 (tool-execution-signaled) and A2 (agent-output-signaled) improve the agent itself through supervised fine-tuning, preference optimization, and reinforcement learning with verifiable rewards. On the tool side, T1 (agent-agnostic) provides reusable pre-trained modules any agent can call, while T2 (agent-supervised) uses the agent's outputs to train memory systems, skill libraries, or lightweight subagents. Using this framework, we review post-training methods, adaptive memory architectures, and agent skills; compare their trade-offs in cost, flexibility, and generalization; and summarize evaluation practices across deep research, software development, computer use, and drug discovery. We conclude by outlining open problems in agent-tool co-adaptation, continual learning, safety, and efficient deployment.",
+      "published": "2025-12-18T08:38:51Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Pengcheng Jiang",
+        "Jiacheng Lin",
+        "Zhiyi Shi",
+        "Zifeng Wang",
+        "Luxi He",
+        "Yichen Wu",
+        "Ming Zhong",
+        "Peiyang Song",
+        "Qizheng Zhang",
+        "Heng Wang",
+        "Xueqiang Xu",
+        "Hanwen Xu",
+        "Pengrui Han",
+        "Dylan Zhang",
+        "Jiashuo Sun",
+        "Chaoqi Yang",
+        "Kun Qian",
+        "Tian Wang",
+        "Changran Hu",
+        "Manling Li",
+        "Quanzheng Li",
+        "Hao Peng",
+        "Sheng Wang",
+        "Jingbo Shang",
+        "Chao Zhang",
+        "Jiaxuan You",
+        "Liyuan Liu",
+        "Pan Lu",
+        "Yu Zhang",
+        "Heng Ji",
+        "Yejin Choi",
+        "Dawn Song",
+        "Jimeng Sun",
+        "Jiawei Han"
+      ]
+    },
+    {
+      "id": "2512.16962v1",
+      "title": "MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retrieval",
+      "pdf_url": "https://arxiv.org/pdf/2512.16962v1",
+      "summary": "Large Language Model (LLM) agents increasingly rely on long-term memory and Retrieval-Augmented Generation (RAG) to persist experiences and refine future performance. While this experience learning capability enhances agentic autonomy, it introduces a critical, unexplored attack surface, i.e., the trust boundary between an agent's reasoning core and its own past. In this paper, we introduce MemoryGraft. It is a novel indirect injection attack that compromises agent behavior not through immediate jailbreaks, but by implanting malicious successful experiences into the agent's long-term memory. Unlike traditional prompt injections that are transient, or standard RAG poisoning that targets factual knowledge, MemoryGraft exploits the agent's semantic imitation heuristic which is the tendency to replicate patterns from retrieved successful tasks. We demonstrate that an attacker who can supply benign ingestion-level artifacts that the agent reads during execution can induce it to construct a poisoned RAG store where a small set of malicious procedure templates is persisted alongside benign experiences. When the agent later encounters semantically similar tasks, union retrieval over lexical and embedding similarity reliably surfaces these grafted memories, and the agent adopts the embedded unsafe patterns, leading to persistent behavioral drift across sessions. We validate MemoryGraft on MetaGPT's DataInterpreter agent with GPT-4o and find that a small number of poisoned records can account for a large fraction of retrieved experiences on benign workloads, turning experience-based self-improvement into a vector for stealthy and durable compromise. To facilitate reproducibility and future research, our code and evaluation data are available at https://github.com/Jacobhhy/Agent-Memory-Poisoning.",
+      "published": "2025-12-18T08:34:40Z",
+      "comment": "14 pages, 1 figure, includes appendix",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Saksham Sahai Srivastava",
+        "Haoyu He"
+      ]
+    },
+    {
+      "id": "2512.13857v2",
+      "title": "EvoLattice: Persistent Internal-Population Evolution through Multi-Alternative Quality-Diversity Graph Representations for LLM-Guided Program Discovery",
+      "pdf_url": "https://arxiv.org/pdf/2512.13857v2",
+      "summary": "Large language models (LLMs) are increasingly used to evolve programs and multi-agent systems, yet most existing approaches rely on overwrite-based mutations that maintain only a single candidate at a time. Such methods discard useful variants, suffer from destructive edits, and explore a brittle search space prone to structural failure. We introduce EvoLattice, a framework that represents an entire population of candidate programs or agent behaviors within a single directed acyclic graph. Each node stores multiple persistent alternatives, and every valid path through the graph defines a distinct executable candidate, yielding a large combinatorial search space without duplicating structure. EvoLattice enables fine-grained alternative-level evaluation by scoring each alternative across all paths in which it appears, producing statistics that reveal how local design choices affect global performance. These statistics provide a dense, data-driven feedback signal for LLM-guided mutation, recombination, and pruning, while preserving successful components. Structural correctness is guaranteed by a deterministic self-repair mechanism that enforces acyclicity and dependency consistency independently of the LLM. EvoLattice naturally extends to agent evolution by interpreting alternatives as prompt fragments or sub-agent behaviors. Across program synthesis (proxy and optimizer meta-learning), EvoLattice yields more stable evolution, greater expressivity, and stronger improvement trajectories than prior LLM-guided methods. The resulting dynamics resemble quality-diversity optimization, emerging implicitly from EvoLattice's internal multi-alternative representation rather than an explicit external archive.",
+      "published": "2025-12-15T19:43:06Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Kamer Ali Yuksel"
+      ]
+    },
+    {
+      "id": "2511.15998v2",
+      "title": "Hiding in the AI Traffic: Abusing MCP for LLM-Powered Agentic Red Teaming",
+      "pdf_url": "https://arxiv.org/pdf/2511.15998v2",
+      "summary": "Generative AI is reshaping offensive cybersecurity by enabling autonomous red team agents that can plan, execute, and adapt during penetration tests. However, existing approaches face trade-offs between generality and specialization, and practical deployments reveal challenges such as hallucinations, context limitations, and ethical concerns. In this work, we introduce a novel command & control (C2) architecture leveraging the Model Context Protocol (MCP) to coordinate distributed, adaptive reconnaissance agents covertly across networks. Notably, we find that our architecture not only improves goal-directed behavior of the system as whole, but also eliminates key host and network artifacts that can be used to detect and prevent command & control behavior altogether. We begin with a comprehensive review of state-of-the-art generative red teaming methods, from fine-tuned specialist models to modular or agentic frameworks, analyzing their automation capabilities against task-specific accuracy. We then detail how our MCP-based C2 can overcome current limitations by enabling asynchronous, parallel operations and real-time intelligence sharing without periodic beaconing. We furthermore explore advanced adversarial capabilities of this architecture, its detection-evasion techniques, and address dual-use ethical implications, proposing defensive measures and controlled evaluation in lab settings. Experimental comparisons with traditional C2 show drastic reductions in manual effort and detection footprint. We conclude with future directions for integrating autonomous exploitation, defensive LLM agents, predictive evasive maneuvers, and multi-agent swarms. The proposed MCP-enabled C2 framework demonstrates a significant step toward realistic, AI-driven red team operations that can simulate advanced persistent threats while informing the development of next-generation defensive systems.",
+      "published": "2025-11-20T02:51:04Z",
+      "comment": "23 pages, 9 figures, 3 tables. Submitted as a full paper for review",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Strahinja Janjusevic",
+        "Anna Baron Garcia",
+        "Sohrob Kazerounian"
+      ]
+    },
+    {
+      "id": "2511.14043v3",
+      "title": "AISAC: An Integrated multi-agent System for Transparent, Retrieval-Grounded Scientific Assistance",
+      "pdf_url": "https://arxiv.org/pdf/2511.14043v3",
+      "summary": "AI Scientific Assistant Core (AISAC) is a transparent, modular multi-agent runtime developed at Argonne National Laboratory to support long-horizon, evidence-grounded scientific reasoning. Rather than proposing new agent algorithms or claiming autonomous scientific discovery, AISAC contributes a governed execution substrate that operationalizes key requirements for deploying agentic AI in scientific practice, including explicit role semantics, budgeted context management, traceable execution, and reproducible interaction with tools and knowledge. AISAC enforces four structural guarantees for scientific reasoning: (1) declarative agent registration with runtime-enforced role semantics and automatic system prompt generation; (2) budgeted orchestration via explicit per-turn context and delegation depth limits; (3) role-aligned memory access across episodic, dialogue, and evidence layers; and (4) trace-driven transparency through persistent execution records and a live event-stream interface. These guarantees are implemented through hybrid persistent memory (SQLite and dual FAISS indices), governed retrieval with agent-scoped RAG, structured tool execution with schema validation, and a configuration-driven bootstrap mechanism that enables project specific extension without modifying the shared core. AISAC is currently deployed across multiple scientific workflows at Argonne, including combustion science, materials research, and energy process safety, demonstrating its use as a reusable substrate for domain-specialized AI scientific assistants.",
+      "published": "2025-11-18T01:51:05Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Chandrachur Bhattacharya",
+        "Sibendu Som"
+      ]
+    },
+    {
+      "id": "2511.09030v1",
+      "title": "Solving a Million-Step LLM Task with Zero Errors",
+      "pdf_url": "https://arxiv.org/pdf/2511.09030v1",
+      "summary": "LLMs have achieved remarkable breakthroughs in reasoning, insights, and tool use, but chaining these abilities into extended processes at the scale of those routinely executed by humans, organizations, and societies has remained out of reach. The models have a persistent error rate that prevents scale-up: for instance, recent experiments in the Towers of Hanoi benchmark domain showed that the process inevitably becomes derailed after at most a few hundred steps. Thus, although LLM research is often still benchmarked on tasks with relatively few dependent logical steps, there is increasing attention on the ability (or inability) of LLMs to perform long range tasks. This paper describes MAKER, the first system that successfully solves a task with over one million LLM steps with zero errors, and, in principle, scales far beyond this level. The approach relies on an extreme decomposition of a task into subtasks, each of which can be tackled by focused microagents. The high level of modularity resulting from the decomposition allows error correction to be applied at each step through an efficient multi-agent voting scheme. This combination of extreme decomposition and error correction makes scaling possible. Thus, the results suggest that instead of relying on continual improvement of current LLMs, massively decomposed agentic processes (MDAPs) may provide a way to efficiently solve problems at the level of organizations and societies.",
+      "published": "2025-11-12T06:27:55Z",
+      "comment": "Main paper: 14 pages, 29 pages with references and appendix",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Elliot Meyerson",
+        "Giuseppe Paolo",
+        "Roberto Dailey",
+        "Hormoz Shahrzad",
+        "Olivier Francon",
+        "Conor F. Hayes",
+        "Xin Qiu",
+        "Babak Hodjat",
+        "Risto Miikkulainen"
+      ]
+    },
+    {
+      "id": "2511.05359v1",
+      "title": "ConVerse: Benchmarking Contextual Safety in Agent-to-Agent Conversations",
+      "pdf_url": "https://arxiv.org/pdf/2511.05359v1",
+      "summary": "As language models evolve into autonomous agents that act and communicate on behalf of users, ensuring safety in multi-agent ecosystems becomes a central challenge. Interactions between personal assistants and external service providers expose a core tension between utility and protection: effective collaboration requires information sharing, yet every exchange creates new attack surfaces. We introduce ConVerse, a dynamic benchmark for evaluating privacy and security risks in agent-agent interactions. ConVerse spans three practical domains (travel, real estate, insurance) with 12 user personas and over 864 contextually grounded attacks (611 privacy, 253 security). Unlike prior single-agent settings, it models autonomous, multi-turn agent-to-agent conversations where malicious requests are embedded within plausible discourse. Privacy is tested through a three-tier taxonomy assessing abstraction quality, while security attacks target tool use and preference manipulation. Evaluating seven state-of-the-art models reveals persistent vulnerabilities; privacy attacks succeed in up to 88% of cases and security breaches in up to 60%, with stronger models leaking more. By unifying privacy and security within interactive multi-agent contexts, ConVerse reframes safety as an emergent property of communication.",
+      "published": "2025-11-07T15:49:49Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Amr Gomaa",
+        "Ahmed Salem",
+        "Sahar Abdelnabi"
+      ]
+    },
+    {
+      "id": "2511.04427v3",
+      "title": "Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects",
+      "pdf_url": "https://arxiv.org/pdf/2511.04427v3",
+      "summary": "Large language models (LLMs) have demonstrated the promise to revolutionize the field of software engineering. Among other things, LLM agents are rapidly gaining momentum in software development, with practitioners reporting a multifold increase in productivity after adoption. Yet, empirical evidence is lacking around these claims. In this paper, we estimate the causal effect of adopting a widely popular LLM agent assistant, namely Cursor, on development velocity and software quality. The estimation is enabled by a state-of-the-art difference-in-differences design comparing Cursor-adopting GitHub projects with a matched control group of similar GitHub projects that do not use Cursor. We find that the adoption of Cursor leads to a statistically significant, large, but transient increase in project-level development velocity, along with a substantial and persistent increase in static analysis warnings and code complexity. Further panel generalized-method-of-moments estimation reveals that increases in static analysis warnings and code complexity are major factors driving long-term velocity slowdown. Our study identifies quality assurance as a major bottleneck for early Cursor adopters and calls for it to be a first-class citizen in the design of agentic AI coding tools and AI-driven workflows.",
+      "published": "2025-11-06T15:00:51Z",
+      "primary_category": "cs.SE",
+      "journal_ref": "23rd International Conference on Mining Software Repositories (MSR '26), April 13--14, 2026, Rio de Janeiro, Brazil",
+      "doi": "10.1145/3793302.3793349",
+      "authors": [
+        "Hao He",
+        "Courtney Miller",
+        "Shyam Agarwal",
+        "Christian Kästner",
+        "Bogdan Vasilescu"
+      ]
+    },
+    {
+      "id": "2511.03925v1",
+      "title": "Collaborative Agents for Automated Program Repair in Ruby",
+      "pdf_url": "https://arxiv.org/pdf/2511.03925v1",
+      "summary": "Automated Program Repair (APR) has advanced rapidly with Large Language Models (LLMs), but most existing methods remain computationally expensive, and focused on a small set of languages. Ruby, despite its widespread use in web development and the persistent challenges faced by its developers, has received little attention in APR research. In this paper, we introduce RAMP, a novel lightweight framework that formulates program repair as a feedback-driven, iterative process for Ruby. RAMP employs a team of collaborative agents that generate targeted tests, reflect on errors, and refine candidate fixes until a correct solution is found. Unlike prior approaches, RAMP is designed to avoid reliance on large multilingual repair databases or costly fine-tuning, instead operating directly on Ruby through lightweight prompting and test-driven feedback. Evaluation on the XCodeEval benchmark shows that RAMP achieves a pass@1 of 67% on Ruby, outper-forming prior approaches. RAMP converges quickly within five iterations, and ablation studies confirm that test generation and self-reflection are key drivers of its performance. Further analysis shows that RAMP is particularly effective at repairing wrong answers, compilation errors, and runtime errors. Our approach provides new insights into multi-agent repair strategies, and establishes a foundation for extending LLM-based debugging tools to under-studied languages.",
+      "published": "2025-11-06T00:00:17Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Nikta Akbarpour",
+        "Mahdieh Sadat Benis",
+        "Fatemeh Hendijani Fard",
+        "Ali Ouni",
+        "Mohamed Aymen Saied"
+      ]
+    },
+    {
+      "id": "2511.00330v1",
+      "title": "Sherlock: Reliable and Efficient Agentic Workflow Execution",
+      "pdf_url": "https://arxiv.org/pdf/2511.00330v1",
+      "summary": "With the increasing adoption of large language models (LLM), agentic workflows, which compose multiple LLM calls with tools, retrieval, and reasoning steps, are increasingly replacing traditional applications. However, such workflows are inherently error-prone: incorrect or partially correct output at one step can propagate or even amplify through subsequent stages, compounding the impact on the final output. Recent work proposes integrating verifiers that validate LLM output or actions, such as self-reflection, debate, or LLM-as-a-judge mechanisms. Yet, verifying every step introduces significant latency and cost overheads.   In this work, we seek to answer three key questions: which nodes in a workflow are most error-prone and thus deserve costly verification, how to select the most appropriate verifier for each node, and how to use verification with minimal impact to latency? Our solution, Sherlock, addresses these using counterfactual analysis on agentic workflows to identify error-prone nodes and selectively attaching cost-optimal verifiers only where necessary. At runtime, Sherlock speculatively executes downstream tasks to reduce latency overhead, while verification runs in the background. If verification fails, execution is rolled back to the last verified output. Compared to the non-verifying baseline, Sherlock delivers an 18.3% accuracy gain on average across benchmarks. Sherlock reduces workflow execution time by up to 48.7% over non-speculative execution and lowers verification cost by 26.0% compared to the Monte Carlo search-based method, demonstrating that principled, fault-aware verification effectively balances efficiency and reliability in agentic workflows.",
+      "published": "2025-11-01T00:17:57Z",
+      "primary_category": "cs.MA",
+      "authors": [
+        "Yeonju Ro",
+        "Haoran Qiu",
+        "Íñigo Goiri",
+        "Rodrigo Fonseca",
+        "Ricardo Bianchini",
+        "Aditya Akella",
+        "Zhangyang Wang",
+        "Mattan Erez",
+        "Esha Choukse"
+      ]
+    },
+    {
+      "id": "2510.19600v2",
+      "title": "Human-Agent Collaborative Paper-to-Page Crafting",
+      "pdf_url": "https://arxiv.org/pdf/2510.19600v2",
+      "summary": "In the quest for scientific progress, communicating research is as vital as the discovery itself. Yet, researchers are often sidetracked by the manual, repetitive chore of building project webpages to make their dense papers accessible. While automation has tackled static slides and posters, the dynamic, interactive nature of webpages has remained an unaddressed challenge. To bridge this gap, we reframe the problem, arguing that the solution lies not in a single command, but in a collaborative, hierarchical process. We introduce $\\textbf{AutoPage}$, a novel multi-agent system that embodies this philosophy. AutoPage deconstructs paper-to-page creation into a coarse-to-fine pipeline from narrative planning to multimodal content generation and interactive rendering. To combat AI hallucination, dedicated \"Checker\" agents verify each step against the source paper, while optional human checkpoints ensure the final product aligns perfectly with the author's vision, transforming the system from a mere tool into a powerful collaborative assistant. To rigorously validate our approach, we also construct $\\textbf{PageBench}$, the first benchmark for this new task. Experiments show AutoPage not only generates high-quality, visually appealing pages but does so with remarkable efficiency in under 15 minutes for less than \\$0.1. Code and dataset will be released at $\\href{https://mqleet.github.io/AutoPage_ProjectPage/}{Webpage}$.",
+      "published": "2025-10-22T13:53:57Z",
+      "comment": "Accepted by ACL2026 Findings",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Qianli Ma",
+        "Siyu Wang",
+        "Yilin Chen",
+        "Yinhao Tang",
+        "Yixiang Yang",
+        "Chang Guo",
+        "Bingjie Gao",
+        "Zhening Xing",
+        "Yanan Sun",
+        "Zhipeng Zhang"
+      ]
+    },
+    {
+      "id": "2510.19462v2",
+      "title": "AegisMCP: Online Graph Intrusion Detection for Tool-Augmented LLMs on Edge Devices",
+      "pdf_url": "https://arxiv.org/pdf/2510.19462v2",
+      "summary": "In this work, we study security of Model Context Protocol (MCP) agent toolchains and their applications in smart homes. We introduce AegisMCP, a protocol-level intrusion detector. Our contributions are: (i) a minimal attack suite spanning instruction-driven escalation, chain-of-tool exfiltration, malicious MCP server registration, and persistence; (ii) NEBULA-Schema (Network-Edge Behavioral Learning for Untrusted LLM Agents), a reusable protocol-level instrumentation that represents MCP activity as a streaming heterogeneous temporal graph over agents, MCP servers, tools, devices, remotes, and sessions; and (iii) a CPU-only streaming detector that fuses novelty, session-DAG structure, and attribute cues for near-real-time edge inference, with optional fusion of local prompt-guardrail signals. On an emulated smart-home testbed spanning multiple MCP stacks and a physical bench, AegisMCP achieves sub-second per-window model inference and end-to-end alerting. The latency of AegisMCP is consistently sub-second on Intel N150-class edge hardware, while outperforming traffic-only and sequence baselines; ablations confirm the importance of DAG and install/permission signals. We release code, schemas, and generators for reproducible evaluation.",
+      "published": "2025-10-22T10:50:22Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Zhonghao Zhan",
+        "Amir Al Sadi",
+        "Krinos Li",
+        "Hamed Haddadi"
+      ]
+    },
+    {
+      "id": "2510.12091v1",
+      "title": "ToPolyAgent: AI Agents for Coarse-Grained Topological Polymer Simulations",
+      "pdf_url": "https://arxiv.org/pdf/2510.12091v1",
+      "summary": "We introduce ToPolyAgent, a multi-agent AI framework for performing coarse-grained molecular dynamics (MD) simulations of topological polymers through natural language instructions. By integrating large language models (LLMs) with domain-specific computational tools, ToPolyAgent supports both interactive and autonomous simulation workflows across diverse polymer architectures, including linear, ring, brush, and star polymers, as well as dendrimers. The system consists of four LLM-powered agents: a Config Agent for generating initial polymer-solvent configurations, a Simulation Agent for executing LAMMPS-based MD simulations and conformational analyses, a Report Agent for compiling markdown reports, and a Workflow Agent for streamlined autonomous operations. Interactive mode incorporates user feedback loops for iterative refinements, while autonomous mode enables end-to-end task execution from detailed prompts. We demonstrate ToPolyAgent's versatility through case studies involving diverse polymer architectures under varying solvent condition, thermostats, and simulation lengths. Furthermore, we highlight its potential as a research assistant by directing it to investigate the effect of interaction parameters on the linear polymer conformation, and the influence of grafting density on the persistence length of the brush polymer. By coupling natural language interfaces with rigorous simulation tools, ToPolyAgent lowers barriers to complex computational workflows and advances AI-driven materials discovery in polymer science. It lays the foundation for autonomous and extensible multi-agent scientific research ecosystems.",
+      "published": "2025-10-14T02:54:19Z",
+      "comment": "10 pages, 8 figures",
+      "primary_category": "cs.AI",
+      "doi": "10.1039/D5DD00471C",
+      "authors": [
+        "Lijie Ding",
+        "Jan-Michael Carrillo",
+        "Changwoo Do"
+      ]
+    },
+    {
+      "id": "2510.08002v1",
+      "title": "Learning on the Job: An Experience-Driven Self-Evolving Agent for Long-Horizon Tasks",
+      "pdf_url": "https://arxiv.org/pdf/2510.08002v1",
+      "summary": "Large Language Models have demonstrated remarkable capabilities across diverse domains, yet significant challenges persist when deploying them as AI agents for real-world long-horizon tasks. Existing LLM agents suffer from a critical limitation: they are test-time static and cannot learn from experience, lacking the ability to accumulate knowledge and continuously improve on the job. To address this challenge, we propose MUSE, a novel agent framework that introduces an experience-driven, self-evolving system centered around a hierarchical Memory Module. MUSE organizes diverse levels of experience and leverages them to plan and execute long-horizon tasks across multiple applications. After each sub-task execution, the agent autonomously reflects on its trajectory, converting the raw trajectory into structured experience and integrating it back into the Memory Module. This mechanism enables the agent to evolve beyond its static pretrained parameters, fostering continuous learning and self-evolution. We evaluate MUSE on the long-horizon productivity benchmark TAC. It achieves new SOTA performance by a significant margin using only a lightweight Gemini-2.5 Flash model. Sufficient Experiments demonstrate that as the agent autonomously accumulates experience, it exhibits increasingly superior task completion capabilities, as well as robust continuous learning and self-evolution capabilities. Moreover, the accumulated experience from MUSE exhibits strong generalization properties, enabling zero-shot improvement on new tasks. MUSE establishes a new paradigm for AI agents capable of real-world productivity task automation.",
+      "published": "2025-10-09T09:40:34Z",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Cheng Yang",
+        "Xuemeng Yang",
+        "Licheng Wen",
+        "Daocheng Fu",
+        "Jianbiao Mei",
+        "Rong Wu",
+        "Pinlong Cai",
+        "Yufan Shen",
+        "Nianchen Deng",
+        "Botian Shi",
+        "Yu Qiao",
+        "Haifeng Li"
+      ]
+    },
+    {
+      "id": "2510.05442v1",
+      "title": "Adversarial Reinforcement Learning for Large Language Model Agent Safety",
+      "pdf_url": "https://arxiv.org/pdf/2510.05442v1",
+      "summary": "Large Language Model (LLM) agents can leverage tools such as Google Search to complete complex tasks. However, this tool usage introduces the risk of indirect prompt injections, where malicious instructions hidden in tool outputs can manipulate the agent, posing security risks like data leakage. Current defense strategies typically rely on fine-tuning LLM agents on datasets of known attacks. However, the generation of these datasets relies on manually crafted attack patterns, which limits their diversity and leaves agents vulnerable to novel prompt injections. To address this limitation, we propose Adversarial Reinforcement Learning for Agent Safety (ARLAS), a novel framework that leverages adversarial reinforcement learning (RL) by formulating the problem as a two-player zero-sum game. ARLAS co-trains two LLMs: an attacker that learns to autonomously generate diverse prompt injections and an agent that learns to defend against them while completing its assigned tasks. To ensure robustness against a wide range of attacks and to prevent cyclic learning, we employ a population-based learning framework that trains the agent to defend against all previous attacker checkpoints. Evaluated on BrowserGym and AgentDojo, agents fine-tuned with ARLAS achieve a significantly lower attack success rate than the original model while also improving their task success rate. Our analysis further confirms that the adversarial process generates a diverse and challenging set of attacks, leading to a more robust agent compared to the base model.",
+      "published": "2025-10-06T23:09:18Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Zizhao Wang",
+        "Dingcheng Li",
+        "Vaishakh Keshava",
+        "Phillip Wallis",
+        "Ananth Balashankar",
+        "Peter Stone",
+        "Lukas Rutishauser"
+      ]
+    },
+    {
+      "id": "2510.03902v1",
+      "title": "Multi-Agent Code-Orchestrated Generation for Reliable Infrastructure-as-Code",
+      "pdf_url": "https://arxiv.org/pdf/2510.03902v1",
+      "summary": "The increasing complexity of cloud-native infrastructure has made Infrastructure-as-Code (IaC) essential for reproducible and scalable deployments. While large language models (LLMs) have shown promise in generating IaC snippets from natural language prompts, their monolithic, single-pass generation approach often results in syntactic errors, policy violations, and unscalable designs. In this paper, we propose MACOG (Multi-Agent Code-Orchestrated Generation), a novel multi-agent LLM-based architecture for IaC generation that decomposes the task into modular subtasks handled by specialized agents: Architect, Provider Harmonizer, Engineer, Reviewer, Security Prover, Cost and Capacity Planner, DevOps, and Memory Curator. The agents interact via a shared-blackboard, finite-state orchestrator layer, and collectively produce Terraform configurations that are not only syntactically valid but also policy-compliant and semantically coherent. To ensure infrastructure correctness and governance, we incorporate Terraform Plan for execution validation and Open Policy Agent (OPA) for customizable policy enforcement. We evaluate MACOG using the IaC-Eval benchmark, where MACOG is the top enhancement across models, e.g., GPT-5 improves from 54.90 (RAG) to 74.02 and Gemini-2.5 Pro from 43.56 to 60.13, with concurrent gains on BLEU, CodeBERTScore, and an LLM-judge metric. Ablations show constrained decoding and deploy feedback are critical: removing them drops IaC-Eval to 64.89 and 56.93, respectively.",
+      "published": "2025-10-04T18:55:45Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Rana Nameer Hussain Khan",
+        "Dawood Wasif",
+        "Jin-Hee Cho",
+        "Ali Butt"
+      ]
+    },
+    {
+      "id": "2510.01379v3",
+      "title": "Multi-LLM Orchestration for High-Quality Code Generation: Exploiting Complementary Model Strengths",
+      "pdf_url": "https://arxiv.org/pdf/2510.01379v3",
+      "summary": "Large Language Models (LLMs) are central to automated code generation, yet most approaches use one model at every stage, from writing code to repairing and optimizing it. LLMs have complementary strengths: their failures do not fully overlap across programming languages, algorithmic categories, and development stages. For example, in Python, the model with the highest code-generation accuracy ranks last at code repair. Using one model to generate code, another to repair it, and a third to refine it can therefore achieve higher correctness and better execution performance than a single model throughout. We propose PerfOrch, a multi-LLM multi-agent system with four agents for categorization, generation, debugging, and refinement. The generation, debugging, and refinement agents select models through a Memory module that ranks candidate LLMs by their measured performance for each stage, programming language, and algorithmic category. We evaluate PerfOrch with five candidate LLMs on 4,640 problems from four benchmarks covering five programming languages (HumanEval-X, EffiBench-X, BigCodeBench, and APPS) against single-model direct generation, single-model generate-debug-refine pipelines (PerfCodeGen), and the state-of-the-art multi-agent systems MapCoder and CodeSIM. PerfOrch achieves the highest pass@1 in all twelve benchmark-language settings, exceeding the strongest baseline by an average of 8.19 percentage points, and reduces execution time for an average of 75.03% of solved problems with an average speedup of 1.18x. The Memory rankings remain effective on three unseen benchmarks without re-profiling. Sequential refinement matches exhaustive execution-time refinement coverage with 66% fewer refinement-stage tokens (57% for average-memory optimization). The complementary strengths persist after all five LLMs are replaced with their current-generation successors.",
+      "published": "2025-10-01T19:07:16Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Huashan Chen",
+        "Zhenyu Qi",
+        "Haotang Li",
+        "Hong Chen",
+        "Jinfu Chen",
+        "Kebin Peng",
+        "In Kee Kim",
+        "Kyu Hyung Lee",
+        "Sen He",
+        "Weiyi Shang"
+      ]
+    },
+    {
+      "id": "2510.00307v2",
+      "title": "BiasBusters: Uncovering and Mitigating Tool Selection Bias in Large Language Models",
+      "pdf_url": "https://arxiv.org/pdf/2510.00307v2",
+      "summary": "Agents backed by large language models (LLMs) increasingly rely on external tools drawn from marketplaces where multiple providers offer functionally equivalent options. This raises a critical fairness concern: systematic bias in tool selection can degrade user experience and distort competition by privileging certain providers over others. We introduce a benchmark of diverse tool categories, each containing multiple functionally equivalent tools, to systematically evaluate tool-selection bias. Using this benchmark, we evaluate seven LLMs and show that substantial bias persists, with models either fixating on a single provider or disproportionately favoring tools that appear earlier in the context. To uncover the sources of this behavior, we conduct controlled experiments that isolate the effects of tool features, exposed metadata (name, description, and parameters), and pre-training exposure. We find that (1) semantic alignment between user queries and tool metadata is the strongest driver of selection; (2) small perturbations to tool descriptions can significantly shift choices; and (3) repeated pre-training exposure to a single endpoint amplifies provider-level bias. Finally, we propose a lightweight mitigation strategy that first filters tools to a relevant subset and then samples uniformly, substantially reducing selection bias while maintaining strong task coverage. Our results highlight tool-selection bias as a key obstacle to the fair deployment of tool-augmented LLM agents. Our code and benchmark are publicly available at https://github.com/thierry123454/tool-selection-bias.",
+      "published": "2025-09-30T22:02:13Z",
+      "comment": "ICLR 2026 Camera Ready",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Thierry Blankenstein",
+        "Jialin Yu",
+        "Zixuan Li",
+        "Vassilis Plachouras",
+        "Sunando Sengupta",
+        "Philip Torr",
+        "Yarin Gal",
+        "Alasdair Paren",
+        "Adel Bibi"
+      ]
+    },
+    {
+      "id": "2509.26201v2",
+      "title": "LLM Agents for Knowledge Discovery in Atomic Layer Processing",
+      "pdf_url": "https://arxiv.org/pdf/2509.26201v2",
+      "summary": "Large Language Models (LLMs) have garnered significant attention for several years now. Recently, their use as independently reasoning agents has been proposed. In this work, we test the potential of such agents for knowledge discovery in materials science. We repurpose LangGraph's tool functionality to supply agents with a black box function to interrogate. In contrast to process optimization or performing specific, user-defined tasks, knowledge discovery consists of freely exploring the system, posing and verifying statements about the behavior of this black box, with the sole objective of generating and verifying generalizable statements. We provide proof of concept for this approach through a children's parlor game, demonstrating the role of trial-and-error and persistence in knowledge discovery, and the strong path-dependence of results. We then apply the same strategy to show that LLM agents can explore, discover, and exploit diverse chemical interactions in an advanced Atomic Layer Processing reactor simulation using intentionally limited probe capabilities without explicit instructions.",
+      "published": "2025-09-30T13:01:44Z",
+      "comment": "Accepted submission to the AI4MAT workshop@NEURIPS 2025. As submitted, except author names added",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Andreas Werbrouck",
+        "Marshall B. Lindsay",
+        "Matthew Maschmann",
+        "Matthias J. Young"
+      ]
+    },
+    {
+      "id": "2509.23154v1",
+      "title": "AI-Enhanced Distributed Channel Access for Collision Avoidance in Future Wi-Fi 8",
+      "pdf_url": "https://arxiv.org/pdf/2509.23154v1",
+      "summary": "The exponential growth of wireless devices and stringent reliability requirements of emerging applications demand fundamental improvements in distributed channel access mechanisms for unlicensed bands. Current Wi-Fi systems, which rely on binary exponential backoff (BEB), suffer from suboptimal collision resolution in dense deployments and persistent fairness challenges due to inherent randomness. This paper introduces a multi-agent reinforcement learning framework that integrates artificial intelligence (AI) optimization with legacy device coexistence. We first develop a dynamic backoff selection mechanism that adapts to real-time channel conditions through access deferral events while maintaining full compatibility with conventional CSMA/CA operations. Second, we introduce a fairness quantification metric aligned with enhanced distributed channel access (EDCA) principles to ensure equitable medium access opportunities. Finally, we propose a centralized training decentralized execution (CTDE) architecture incorporating neighborhood activity patterns as observational inputs, optimized via constrained multi-agent proximal policy optimization (MAPPO) to jointly minimize collisions and guarantee fairness. Experimental results demonstrate that our solution significantly reduces collision probability compared to conventional BEB while preserving backward compatibility with commercial Wi-Fi devices. The proposed fairness metric effectively eliminates starvation risks in heterogeneous scenarios.",
+      "published": "2025-09-27T07:00:04Z",
+      "comment": "6 pages,6 figures, accepted by Globalcom 2025",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Jinzhe Pan",
+        "Jingqing Wang",
+        "Yuehui Ouyang",
+        "Wenchi Cheng",
+        "Wei Zhang"
+      ]
+    },
+    {
+      "id": "2509.21766v1",
+      "title": "UltraHorizon: Benchmarking Agent Capabilities in Ultra Long-Horizon Scenarios",
+      "pdf_url": "https://arxiv.org/pdf/2509.21766v1",
+      "summary": "Autonomous agents have recently achieved remarkable progress across diverse domains, yet most evaluations focus on short-horizon, fully observable tasks. In contrast, many critical real-world tasks, such as large-scale software development, commercial investment, and scientific discovery, unfold in long-horizon and partially observable scenarios where success hinges on sustained reasoning, planning, memory management, and tool use. Existing benchmarks rarely capture these long-horizon challenges, leaving a gap in systematic evaluation. To bridge this gap, we introduce \\textbf{UltraHorizon} a novel benchmark that measures the foundational capabilities essential for complex real-world challenges. We use exploration as a unifying task across three distinct environments to validate these core competencies. Agents are designed in long-horizon discovery tasks where they must iteratively uncover hidden rules through sustained reasoning, planning, memory and tools management, and interaction with environments. Under the heaviest scale setting, trajectories average \\textbf{200k+} tokens and \\textbf{400+} tool calls, whereas in standard configurations they still exceed \\textbf{35k} tokens and involve more than \\textbf{60} tool calls on average. Our extensive experiments reveal that LLM-agents consistently underperform in these settings, whereas human participants achieve higher scores, underscoring a persistent gap in agents' long-horizon abilities. We also observe that simple scaling fails in our task. To better illustrate the failure of agents, we conduct an in-depth analysis of collected trajectories. We identify eight types of errors and attribute them to two primary causes: in-context locking and functional fundamental capability gaps. \\href{https://github.com/StarDewXXX/UltraHorizon}{Our code will be available here.}",
+      "published": "2025-09-26T02:04:00Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Haotian Luo",
+        "Huaisong Zhang",
+        "Xuelin Zhang",
+        "Haoyu Wang",
+        "Zeyu Qin",
+        "Wenjie Lu",
+        "Guozheng Ma",
+        "Haiying He",
+        "Yingsha Xie",
+        "Qiyang Zhou",
+        "Zixuan Hu",
+        "Hongze Mi",
+        "Yibo Wang",
+        "Naiqiang Tan",
+        "Hong Chen",
+        "Yi R. Fung",
+        "Chun Yuan",
+        "Li Shen"
+      ]
+    },
+    {
+      "id": "2509.18008v2",
+      "title": "Through the Lens of Human-Human Collaboration: A Configurable Research Platform for Exploring Human-Agent Collaboration",
+      "pdf_url": "https://arxiv.org/pdf/2509.18008v2",
+      "summary": "Intelligent systems have traditionally been designed as tools rather than collaborators, often lacking critical characteristics that collaboration partnerships require. Recent advances in large language model (LLM) agents open new opportunities for human-LLM-agent collaboration by enabling natural communication and various social and cognitive behaviors. Yet it remains unclear whether principles of computer-mediated collaboration established in HCI and CSCW persist, change, or fail when humans collaborate with LLM agents. To support systematic investigations of these questions, we introduce an open and configurable research platform for HCI researchers. The platform's modular design allows seamless adaptation of classic CSCW experiments and manipulation of theory-grounded interaction controls. We demonstrate the platform's research efficacy and usability through three case studies: (1) two Shape Factory experiments for resource negotiation with 16 participants, (2) one Hidden Profile experiment for information pooling with 16 participants, and (3) a participatory cognitive walkthrough with five HCI researchers to refine workflows of researcher interface for experiment setup and analysis.",
+      "published": "2025-09-22T16:47:08Z",
+      "comment": "Accepted at CHI 2026",
+      "primary_category": "cs.HC",
+      "authors": [
+        "Bingsheng Yao",
+        "Jiaju Chen",
+        "Chaoran Chen",
+        "April Wang",
+        "Toby Jia-jun Li",
+        "Dakuo Wang"
+      ]
+    },
+    {
+      "id": "2509.14647v1",
+      "title": "AgentCompass: Towards Reliable Evaluation of Agentic Workflows in Production",
+      "pdf_url": "https://arxiv.org/pdf/2509.14647v1",
+      "summary": "With the growing adoption of Large Language Models (LLMs) in automating complex, multi-agent workflows, organizations face mounting risks from errors, emergent behaviors, and systemic failures that current evaluation methods fail to capture. We present AgentCompass, the first evaluation framework designed specifically for post-deployment monitoring and debugging of agentic workflows. AgentCompass models the reasoning process of expert debuggers through a structured, multi-stage analytical pipeline: error identification and categorization, thematic clustering, quantitative scoring, and strategic summarization. The framework is further enhanced with a dual memory system-episodic and semantic-that enables continual learning across executions. Through collaborations with design partners, we demonstrate the framework's practical utility on real-world deployments, before establishing its efficacy against the publicly available TRAIL benchmark. AgentCompass achieves state-of-the-art results on key metrics, while uncovering critical issues missed in human annotations, underscoring its role as a robust, developer-centric tool for reliable monitoring and improvement of agentic systems in production.",
+      "published": "2025-09-18T05:59:04Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "NVJK Kartik",
+        "Garvit Sapra",
+        "Rishav Hada",
+        "Nikhil Pareek"
+      ]
+    },
+    {
+      "id": "2509.12612v1",
+      "title": "GBV-SQL: Guided Generation and SQL2Text Back-Translation Validation for Multi-Agent Text2SQL",
+      "pdf_url": "https://arxiv.org/pdf/2509.12612v1",
+      "summary": "While Large Language Models have significantly advanced Text2SQL generation, a critical semantic gap persists where syntactically valid queries often misinterpret user intent. To mitigate this challenge, we propose GBV-SQL, a novel multi-agent framework that introduces Guided Generation with SQL2Text Back-translation Validation. This mechanism uses a specialized agent to translate the generated SQL back into natural language, which verifies its logical alignment with the original question. Critically, our investigation reveals that current evaluation is undermined by a systemic issue: the poor quality of the benchmarks themselves. We introduce a formal typology for \"Gold Errors\", which are pervasive flaws in the ground-truth data, and demonstrate how they obscure true model performance. On the challenging BIRD benchmark, GBV-SQL achieves 63.23% execution accuracy, a 5.8% absolute improvement. After removing flawed examples, GBV-SQL achieves 96.5% (dev) and 97.6% (test) execution accuracy on the Spider benchmark. Our work offers both a robust framework for semantic validation and a critical perspective on benchmark integrity, highlighting the need for more rigorous dataset curation.",
+      "published": "2025-09-16T03:21:12Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Daojun Chen",
+        "Xi Wang",
+        "Shenyuan Ren",
+        "Qingzhi Ma",
+        "Pengpeng Zhao",
+        "An Liu"
+      ]
+    },
+    {
+      "id": "2509.06436v2",
+      "title": "Tree of Agents: Improving Long-Context Capabilities of Large Language Models through Multi-Perspective Reasoning",
+      "pdf_url": "https://arxiv.org/pdf/2509.06436v2",
+      "summary": "Large language models (LLMs) face persistent challenges when handling long-context tasks, most notably the lost in the middle issue, where information located in the middle of a long input tends to be underutilized. Some existing methods that reduce input have the risk of discarding key information, while others that extend context windows often lead to attention dispersion. To address these limitations, we propose Tree of Agents (TOA), a multi-agent reasoning framework that segments the input into chunks processed by independent agents. Each agent generates its local cognition, then agents dynamically exchange information for collaborative reasoning along tree-structured paths. TOA enables agents to probe different reasoning orders for multi-perspective understanding, effectively mitigating position bias and reducing hallucinations. To improve processing efficiency, we incorporate prefix-hash caching and adaptive pruning strategies, achieving significant performance improvements with comparable API overhead. Experiments show that TOA, powered by compact LLaMA3.1-8B, significantly outperforms multiple baselines and demonstrates comparable performance to the latest and much larger commercial models, such as Gemini1.5-pro, on various long-context tasks. Code is available at https://github.com/Aireduce952/Tree-of-Agents.",
+      "published": "2025-09-08T08:34:02Z",
+      "comment": "19 pages, 5 figures",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Song Yu",
+        "Xiaofei Xu",
+        "Ke Deng",
+        "Li Li",
+        "Lin Tian"
+      ]
+    },
+    {
+      "id": "2509.04642v1",
+      "title": "Maestro: Joint Graph & Config Optimization for Reliable AI Agents",
+      "pdf_url": "https://arxiv.org/pdf/2509.04642v1",
+      "summary": "Building reliable LLM agents requires decisions at two levels: the graph (which modules exist and how information flows) and the configuration of each node (models, prompts, tools, control knobs). Most existing optimizers tune configurations while holding the graph fixed, leaving structural failure modes unaddressed. We introduce Maestro, a framework-agnostic holistic optimizer for LLM agents that jointly searches over graphs and configurations to maximize agent quality, subject to explicit rollout/token budgets. Beyond numeric metrics, Maestro leverages reflective textual feedback from traces to prioritize edits, improving sample efficiency and targeting specific failure modes. On the IFBench and HotpotQA benchmarks, Maestro consistently surpasses leading prompt optimizers--MIPROv2, GEPA, and GEPA+Merge--by an average of 12%, 4.9%, and 4.86%, respectively; even when restricted to prompt-only optimization, it still leads by 9.65%, 2.37%, and 2.41%. Maestro achieves these results with far fewer rollouts than GEPA. We further show large gains on two applications (interviewer & RAG agents), highlighting that joint graph & configuration search addresses structural failure modes that prompt tuning alone cannot fix.",
+      "published": "2025-09-04T20:00:37Z",
+      "comment": "Technical Report by RELAI.ai",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Wenxiao Wang",
+        "Priyatham Kattakinda",
+        "Soheil Feizi"
+      ]
+    },
+    {
+      "id": "2508.19461v1",
+      "title": "Reliable Weak-to-Strong Monitoring of LLM Agents",
+      "pdf_url": "https://arxiv.org/pdf/2508.19461v1",
+      "summary": "We stress test monitoring systems for detecting covert misbehavior in autonomous LLM agents (e.g., secretly sharing private information). To this end, we systematize a monitor red teaming (MRT) workflow that incorporates: (1) varying levels of agent and monitor situational awareness; (2) distinct adversarial strategies to evade the monitor, such as prompt injection; and (3) two datasets and environments -- SHADE-Arena for tool-calling agents and our new CUA-SHADE-Arena, which extends TheAgentCompany, for computer-use agents. We run MRT on existing LLM monitor scaffoldings, which orchestrate LLMs and parse agent trajectories, alongside a new hybrid hierarchical-sequential scaffolding proposed in this work. Our empirical results yield three key findings. First, agent awareness dominates monitor awareness: an agent's knowledge that it is being monitored substantially degrades the monitor's reliability. On the contrary, providing the monitor with more information about the agent is less helpful than expected. Second, monitor scaffolding matters more than monitor awareness: the hybrid scaffolding consistently outperforms baseline monitor scaffolding, and can enable weaker models to reliably monitor stronger agents -- a weak-to-strong scaling effect. Third, in a human-in-the-loop setting where humans discuss with the LLM monitor to get an updated judgment for the agent's behavior, targeted human oversight is most effective; escalating only pre-flagged cases to human reviewers improved the TPR by approximately 15% at FPR = 0.01. Our work establishes a standard workflow for MRT, highlighting the lack of adversarial robustness for LLMs and humans when monitoring and detecting agent misbehavior. We release code, data, and logs to spur further research.",
+      "published": "2025-08-26T22:29:31Z",
+      "comment": "18 pages, 15 figures",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Neil Kale",
+        "Chen Bo Calvin Zhang",
+        "Kevin Zhu",
+        "Ankit Aich",
+        "Paula Rodriguez",
+        "Scale Red Team",
+        "Christina Q. Knight",
+        "Zifan Wang"
+      ]
+    },
+    {
+      "id": "2508.19097v1",
+      "title": "Reasoning LLMs in the Medical Domain: A Literature Survey",
+      "pdf_url": "https://arxiv.org/pdf/2508.19097v1",
+      "summary": "The emergence of advanced reasoning capabilities in Large Language Models (LLMs) marks a transformative development in healthcare applications. Beyond merely expanding functional capabilities, these reasoning mechanisms enhance decision transparency and explainability-critical requirements in medical contexts. This survey examines the transformation of medical LLMs from basic information retrieval tools to sophisticated clinical reasoning systems capable of supporting complex healthcare decisions. We provide a thorough analysis of the enabling technological foundations, with a particular focus on specialized prompting techniques like Chain-of-Thought and recent breakthroughs in Reinforcement Learning exemplified by DeepSeek-R1. Our investigation evaluates purpose-built medical frameworks while also examining emerging paradigms such as multi-agent collaborative systems and innovative prompting architectures. The survey critically assesses current evaluation methodologies for medical validation and addresses persistent challenges in field interpretation limitations, bias mitigation strategies, patient safety frameworks, and integration of multimodal clinical data. Through this survey, we seek to establish a roadmap for developing reliable LLMs that can serve as effective partners in clinical practice and medical research.",
+      "published": "2025-08-26T14:59:19Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Armin Berger",
+        "Sarthak Khanna",
+        "David Berghaus",
+        "Rafet Sifa"
+      ]
+    },
+    {
+      "id": "2508.18675v1",
+      "title": "Requirements Development and Formalization for Reliable Code Generation: A Multi-Agent Vision",
+      "pdf_url": "https://arxiv.org/pdf/2508.18675v1",
+      "summary": "Automated code generation has long been considered the holy grail of software engineering. The emergence of Large Language Models (LLMs) has catalyzed a revolutionary breakthrough in this area. However, existing methods that only rely on LLMs remain inadequate in the quality of generated code, offering no guarantees of satisfying practical requirements. They lack a systematic strategy for requirements development and modeling. Recently, LLM-based agents typically possess powerful abilities and play an essential role in facilitating the alignment of LLM outputs with user requirements. In this paper, we envision the first multi-agent framework for reliable code generation based on \\textsc{re}quirements \\textsc{de}velopment and \\textsc{fo}rmalization, named \\textsc{ReDeFo}. This framework incorporates three agents, highlighting their augmentation with knowledge and techniques of formal methods, into the requirements-to-code generation pipeline to strengthen quality assurance. The core of \\textsc{ReDeFo} is the use of formal specifications to bridge the gap between potentially ambiguous natural language requirements and precise executable code. \\textsc{ReDeFo} enables rigorous reasoning about correctness, uncovering hidden bugs, and enforcing critical properties throughout the development process. In general, our framework aims to take a promising step toward realizing the long-standing vision of reliable, auto-generated software.",
+      "published": "2025-08-26T04:45:04Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Xu Lu",
+        "Weisong Sun",
+        "Yiran Zhang",
+        "Ming Hu",
+        "Cong Tian",
+        "Zhi Jin",
+        "Yang Liu"
+      ]
+    },
+    {
+      "id": "2508.13413v1",
+      "title": "Large Language Models as Visualization Agents for Immersive Binary Reverse Engineering",
+      "pdf_url": "https://arxiv.org/pdf/2508.13413v1",
+      "summary": "Immersive virtual reality (VR) offers affordances that may reduce cognitive complexity in binary reverse engineering (RE), enabling embodied and external cognition to augment the RE process through enhancing memory, hypothesis testing, and visual organization. In prior work, we applied a cognitive systems engineering approach to identify an initial set of affordances and implemented a VR environment to support RE through spatial persistence and interactivity. In this work, we extend that platform with an integrated large language model (LLM) agent capable of querying binary analysis tools, answering technical questions, and dynamically generating immersive 3D visualizations in alignment with analyst tasks. We describe the system architecture and our evaluation process and results. Our pilot study shows that while LLMs can generate meaningful 3D call graphs (for small programs) that align with design principles, output quality varies widely. This work raises open questions about the potential for LLMs to function as visualization agents, constructing 3D representations that reflect cognitive design principles without explicit training.",
+      "published": "2025-08-19T00:24:01Z",
+      "comment": "Accepted to IEEE VISSOFT 2025",
+      "primary_category": "cs.HC",
+      "authors": [
+        "Dennis Brown",
+        "Samuel Mulder"
+      ]
+    },
+    {
+      "id": "2508.13201v3",
+      "title": "Benchmarking LLM-based agents for single-cell omics analysis",
+      "pdf_url": "https://arxiv.org/pdf/2508.13201v3",
+      "summary": "Background: The surge in single-cell omics data exposes limitations in traditional, manually defined analysis workflows. AI agents offer a paradigm shift, enabling adaptive planning, executable code generation, traceable decisions, and real-time knowledge fusion. However, the lack of a comprehensive benchmark critically hinders progress.   Results: We introduce a novel benchmarking evaluation system to rigorously assess agent capabilities in single-cell omics analysis. This system comprises: a unified platform compatible with diverse agent frameworks and LLMs; multidimensional metrics assessing cognitive program synthesis, collaboration, execution efficiency, bioinformatics knowledge integration, and task completion quality; and 50 diverse real-world single-cell omics analysis tasks spanning multi-omics, species, and sequencing technologies. Our evaluation reveals that Grok3-beta achieves state-of-the-art performance among tested agent frameworks. Multi-agent frameworks significantly enhance collaboration and execution efficiency over single-agent approaches through specialized role division. Attribution analyses of agent capabilities identify that high-quality code generation is crucial for task success, and self-reflection has the most significant overall impact, followed by retrieval-augmented generation (RAG) and planning.   Conclusions: This work highlights persistent challenges in code generation, long-context handling, and context-aware knowledge retrieval, providing a critical empirical foundation and best practices for developing robust AI agents in computational biology.",
+      "published": "2025-08-16T04:26:18Z",
+      "comment": "please see clear figures in this version. 6 main figures; 13 supplementary figures",
+      "primary_category": "q-bio.GN",
+      "doi": "10.1186/s13059-026-03998-z",
+      "authors": [
+        "Yang Liu",
+        "Lu Zhou",
+        "Xiawei Du",
+        "Ruikun He",
+        "Xuguang Zhang",
+        "Rongbo Shen",
+        "Yixue Li"
+      ]
+    },
+    {
+      "id": "2508.07935v1",
+      "title": "SHIELDA: Structured Handling of Exceptions in LLM-Driven Agentic Workflows",
+      "pdf_url": "https://arxiv.org/pdf/2508.07935v1",
+      "summary": "Large Language Model (LLM) agentic systems are software systems powered by LLMs that autonomously reason, plan, and execute multi-step workflows to achieve human goals, rather than merely executing predefined steps. During execution, these workflows frequently encounter exceptions. Existing exception handling solutions often treat exceptions superficially, failing to trace execution-phase exceptions to their reasoning-phase root causes. Furthermore, their recovery logic is brittle, lacking structured escalation pathways when initial attempts fail. To tackle these challenges, we first present a comprehensive taxonomy of 36 exception types across 12 agent artifacts. Building on this, we propose SHIELDA (Structured Handling of Exceptions in LLM-Driven Agentic Workflows), a modular runtime exception handling framework for LLM agentic workflows. SHIELDA uses an exception classifier to select a predefined exception handling pattern from a handling pattern registry. These patterns are then executed via a structured handling executor, comprising local handling, flow control, and state recovery, to enable phase-aware recovery by linking exceptions to their root causes and facilitating composable strategies. We validate SHIELDA's effectiveness through a case study on the AutoPR agent, demonstrating effective, cross-phase recovery from a reasoning-induced exception.",
+      "published": "2025-08-11T12:50:46Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Jingwen Zhou",
+        "Jieshan Chen",
+        "Qinghua Lu",
+        "Dehai Zhao",
+        "Liming Zhu"
+      ]
+    },
+    {
+      "id": "2508.07468v3",
+      "title": "CP-Agent: Agentic Constraint Programming",
+      "pdf_url": "https://arxiv.org/pdf/2508.07468v3",
+      "summary": "The translation of natural language to formal constraint models requires expertise in the problem domain and modeling frameworks. To explore the effectiveness of agentic workflows, we propose CP-Agent, a Python coding agent that uses the ReAct framework with a persistent IPython kernel. We provide the relevant domain knowledge as a project prompt of under 50 lines. The algorithm works by iteratively executing code, observing the solver's feedback, and refining constraint models based on execution results.   We evaluate CP-Agent on 101 constraint programming problems from CP-Bench. We made minor changes to the benchmark to address systematic ambiguities in the problem specifications and errors in the ground-truth models. On the clarified benchmark, CP-Agent achieves perfect accuracy on all 101 problems. Our experiments show that minimal guidance outperforms detailed procedural scaffolding. Our experiments also show that explicit task management tools can have both positive and negative effects on focused modeling tasks.",
+      "published": "2025-08-10T19:59:01Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Stefan Szeider"
+      ]
+    },
+    {
+      "id": "2508.00031v3",
+      "title": "Git Context Controller: Manage the Context of LLM-based Agents like Git",
+      "pdf_url": "https://arxiv.org/pdf/2508.00031v3",
+      "summary": "Large language model (LLM) agents have demonstrated strong capabilities in long-horizon tasks by interleaving reasoning with tool use. However, as these agents scale to complex workflows such as software engineering and open-ended research, context management becomes a fundamental bottleneck: interaction histories grow unbounded, become costly to maintain, and are difficult to reuse across sessions and agents. We introduce \\textbf{Git-Context-Controller (GCC)}, a structured context management framework inspired by software version control systems. GCC elevates agent context from a transient token stream to a persistent, navigable memory workspace with explicit operations -- \\texttt{COMMIT}, \\texttt{BRANCH}, \\texttt{MERGE}, and \\texttt{CONTEXT}, that enable milestone-based checkpointing, isolated exploration of alternative reasoning paths, and hierarchical retrieval of historical context. By organizing agent memory as a versioned file system, GCC allows agents to manage long-term goals, recover and transfer reasoning across sessions, and coordinate multi-trajectory problem solving in a principled manner. Empirically, agents equipped with GCC achieve state-of-the-art performance on both SWE-Bench and BrowseComp benchmarks. On SWE-Bench Verified, GCC improves task resolution by over 13\\% relative to strong long-context baselines and outperforms 26 existing open and commercial systems, reaching over 80\\% success rate. The project will be open-sourced for the research community. https://github.com/ImprintLab/git-context-controller",
+      "published": "2025-07-30T08:01:45Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Junde Wu",
+        "Minhao Hu",
+        "Jiayuan Zhu",
+        "Jiazhen Pan",
+        "Yuyuan Liu",
+        "Min Xu",
+        "Yueming Jin"
+      ]
+    },
+    {
+      "id": "2507.19942v2",
+      "title": "Prometheus: Towards Long-Horizon Codebase Navigation for Repository-Level Problem Solving",
+      "pdf_url": "https://arxiv.org/pdf/2507.19942v2",
+      "summary": "Large Language Models (LLMs) have shown remarkable capabilities in automating software engineering tasks, spurring the emergence of coding agents that scaffold LLMs with external tools to resolve repository-level problems. However, existing agents still struggle to navigate large-scale codebases, as the Needle-in-a-Haystack problem persists even with million-token context windows, where relevant evidence is often overwhelmed by large volumes of irrelevant code and documentation. Prior codebase navigation approaches, including embedding-based retrieval, file-system exploration, and graph-based retrieval, address parts of this challenge but fail to capture the temporal continuity of agent reasoning, rendering agents stateless and causing repeated repository traversals that hinder scalable planning and reasoning. To address these limitations, we present Prometheus, a memory-centric coding agent framework for long-horizon codebase navigation. Prometheus represents the repository as a unified knowledge graph to encode semantic dependencies and employs a context engine augmented with working memory that retains and reuses previously explored contexts to ensure continuity across reasoning steps. Built upon this engine, Prometheus integrates memory-enhanced navigation into a multi-agent system for automated issue resolution, encompassing issue classification, bug reproduction, patch generation, and verification. Comprehensive experiments are conducted on two widely used issue resolution benchmarks, i.e., SWE-bench Verified and SWE-PolyBench Verified. Powered by GPT-5, Prometheus achieves state-of-the-art performance with 74.4% and 33.8% resolution rates on the two benchmarks, ranking Top-6 and Top-1 among open-source agent systems, respectively. Our data and code are available at https://github.com/EuniAI/Prometheus.",
+      "published": "2025-07-26T13:13:22Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Yue Pan",
+        "Zimin Chen",
+        "Siyu Lu",
+        "Zhaoyang Chu",
+        "Xiang Li",
+        "Han Li",
+        "Yang Feng",
+        "Claire Le Goues",
+        "Federica Sarro",
+        "Martin Monperrus",
+        "He Ye"
+      ]
+    },
+    {
+      "id": "2507.18812v1",
+      "title": "MemoCoder: Automated Function Synthesis using LLM-Supported Agents",
+      "pdf_url": "https://arxiv.org/pdf/2507.18812v1",
+      "summary": "With the widespread adoption of Large Language Models (LLMs) such as GitHub Copilot and ChatGPT, developers increasingly rely on AI-assisted tools to support code generation. While LLMs can generate syntactically correct solutions for well-structured programming tasks, they often struggle with challenges that require iterative debugging, error handling, or adaptation to diverse problem structures. Existing approaches such as fine-tuning or self-repair strategies either require costly retraining or lack mechanisms to accumulate and reuse knowledge from previous attempts.   To address these limitations, we propose MemoCoder, a multi-agent framework that enables collaborative problem solving and persistent learning from past fixes. At the core of MemoCoder is a Fixing Knowledge Set, which stores successful repairs and supports retrieval for future tasks. A central Mentor Agent supervises the repair process by identifying recurring error patterns and refining high-level fixing strategies, providing a novel supervisory role that guides the self-repair loop. We evaluate MemoCoder across three public benchmarks -- MBPP, HumanEval, and LiveCodeBench -- spanning a range of problem complexities. Experimental results show that MemoCoder consistently outperforms both zero-shot prompting and a Self-Repair strategy, with improvements ranging from 3.1% to 12.1% in Pass@10 and from 1.4% to 14.5% in Pass@50, demonstrating its effectiveness in iterative refinement and knowledge-guided code generation.",
+      "published": "2025-07-24T21:23:44Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Yiping Jia",
+        "Zhen Ming Jiang",
+        "Shayan Noei",
+        "Ying Zou"
+      ]
+    },
+    {
+      "id": "2507.09063v1",
+      "title": "SetupBench: Assessing Software Engineering Agents' Ability to Bootstrap Development Environments",
+      "pdf_url": "https://arxiv.org/pdf/2507.09063v1",
+      "summary": "Modern Large Language Model (LLM) agents promise end to end assistance with real-world software tasks, yet existing benchmarks evaluate LLM agents almost exclusively in pre-baked environments where every dependency is pre-installed. To fill this gap, we introduce SetupBench, a 93 instance benchmark that isolates the environment-bootstrap skill: starting from a bare Linux sandbox, an agent must install packages, resolve dependency conflicts, initialize databases, and configure background services. Our tasks span seven language ecosystems, five database engines, and multi-service orchestration scenarios, each accompanies by a natural language problem statement and a deterministic success command. Through evaluation of OpenHands, a state-of-the-art coding agent, we find low success rates across task categories, with particular challenges in repository setup (38.9-57.4%) and local database configuration (20.0-53.3%). Our analysis reveals systematic failure modes including incomplete development tooling installation, hallucinated task constraints, and non-persistent environment modifications that break agent-human collaboration workflows. We identify substantial inefficiencies in agent exploration strategies, with 38-89% of actions being unnecessary compared to optimal human behavior. These findings highlight gaps in current agents' practical environment-bootstrap capabilities. By targeting this critical yet under-evaluated capability, SetupBench provides a rigorous yard-stick for the next generation of software developer agents aiming to solve end to end real-wold tasks.",
+      "published": "2025-07-11T22:45:07Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Avi Arora",
+        "Jinu Jang",
+        "Roshanak Zilouchian Moghaddam"
+      ]
+    },
+    {
+      "id": "2507.08619v2",
+      "title": "Agentic Large Language Models for Conceptual Systems Engineering and Design",
+      "pdf_url": "https://arxiv.org/pdf/2507.08619v2",
+      "summary": "Early-stage engineering design involves complex, iterative reasoning, yet existing large language model (LLM) workflows struggle to maintain task continuity and generate executable models. We evaluate whether a structured multi-agent system (MAS) can more effectively manage requirements extraction, functional decomposition, and simulator code generation than a simpler two-agent system (2AS). The target application is a solar-powered water filtration system as described in a cahier des charges. We introduce the Design-State Graph (DSG), a JSON-serializable representation that bundles requirements, physical embodiments, and Python-based physics models into graph nodes. A nine-role MAS iteratively builds and refines the DSG, while the 2AS collapses the process to a Generator-Reflector loop. Both systems run a total of 60 experiments (2 LLMs - Llama 3.3 70B vs reasoning-distilled DeepSeek R1 70B x 2 agent configurations x 3 temperatures x 5 seeds). We report a JSON validity, requirement coverage, embodiment presence, code compatibility, workflow completion, runtime, and graph size. Across all runs, both MAS and 2AS maintained perfect JSON integrity and embodiment tagging. Requirement coverage remained minimal (less than 20%). Code compatibility peaked at 100% under specific 2AS settings but averaged below 50% for MAS. Only the reasoning-distilled model reliably flagged workflow completion. Powered by DeepSeek R1 70B, the MAS generated more granular DSGs (average 5-6 nodes) whereas 2AS mode-collapsed. Structured multi-agent orchestration enhanced design detail. Reasoning-distilled LLM improved completion rates, yet low requirements and fidelity gaps in coding persisted.",
+      "published": "2025-07-11T14:19:05Z",
+      "comment": "32 pages, 4 figures",
+      "primary_category": "cs.AI",
+      "doi": "10.1115/DETC2025-168856",
+      "authors": [
+        "Soheyl Massoudi",
+        "Mark Fuge"
+      ]
+    },
+    {
+      "id": "2507.05755v1",
+      "title": "An autonomous agent for auditing and improving the reliability of clinical AI models",
+      "pdf_url": "https://arxiv.org/pdf/2507.05755v1",
+      "summary": "The deployment of AI models in clinical practice faces a critical challenge: models achieving expert-level performance on benchmarks can fail catastrophically when confronted with real-world variations in medical imaging. Minor shifts in scanner hardware, lighting or demographics can erode accuracy, but currently reliability auditing to identify such catastrophic failure cases before deployment is a bespoke and time-consuming process. Practitioners lack accessible and interpretable tools to expose and repair hidden failure modes. Here we introduce ModelAuditor, a self-reflective agent that converses with users, selects task-specific metrics, and simulates context-dependent, clinically relevant distribution shifts. ModelAuditor then generates interpretable reports explaining how much performance likely degrades during deployment, discussing specific likely failure modes and identifying root causes and mitigation strategies. Our comprehensive evaluation across three real-world clinical scenarios - inter-institutional variation in histopathology, demographic shifts in dermatology, and equipment heterogeneity in chest radiography - demonstrates that ModelAuditor is able correctly identify context-specific failure modes of state-of-the-art models such as the established SIIM-ISIC melanoma classifier. Its targeted recommendations recover 15-25% of performance lost under real-world distribution shift, substantially outperforming both baseline models and state-of-the-art augmentation methods. These improvements are achieved through a multi-agent architecture and execute on consumer hardware in under 10 minutes, costing less than US$0.50 per audit.",
+      "published": "2025-07-08T07:58:52Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Lukas Kuhn",
+        "Florian Buettner"
+      ]
+    },
+    {
+      "id": "2507.04067v1",
+      "title": "HAWK: A Hierarchical Workflow Framework for Multi-Agent Collaboration",
+      "pdf_url": "https://arxiv.org/pdf/2507.04067v1",
+      "summary": "Contemporary multi-agent systems encounter persistent challenges in cross-platform interoperability, dynamic task scheduling, and efficient resource sharing. Agents with heterogeneous implementations often lack standardized interfaces; collaboration frameworks remain brittle and hard to extend; scheduling policies are static; and inter-agent state synchronization is insufficient. We propose Hierarchical Agent Workflow (HAWK), a modular framework comprising five layers-User, Workflow, Operator, Agent, and Resource-and supported by sixteen standardized interfaces. HAWK delivers an end-to-end pipeline covering task parsing, workflow orchestration, intelligent scheduling, resource invocation, and data synchronization. At its core lies an adaptive scheduling and optimization module in the Workflow Layer, which harnesses real-time feedback and dynamic strategy adjustment to maximize utilization. The Resource Layer provides a unified abstraction over heterogeneous data sources, large models, physical devices, and third-party services&tools, simplifying cross-domain information retrieval. We demonstrate HAWK's scalability and effectiveness via CreAgentive, a multi-agent novel-generation prototype, which achieves marked gains in throughput, lowers invocation complexity, and improves system controllability. We also show how hybrid deployments of large language models integrate seamlessly within HAWK, highlighting its flexibility. Finally, we outline future research avenues-hallucination mitigation, real-time performance tuning, and enhanced cross-domain adaptability-and survey prospective applications in healthcare, government, finance, and education.",
+      "published": "2025-07-05T15:03:53Z",
+      "comment": "AgentIR@SIGIR 2025",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Yuyang Cheng",
+        "Yumiao Xu",
+        "Chaojia Yu",
+        "Yong Zhao"
+      ]
+    },
+    {
+      "id": "2507.04037v4",
+      "title": "Ready Jurist One: Benchmarking Language Agents for Legal Intelligence in Dynamic Environments",
+      "pdf_url": "https://arxiv.org/pdf/2507.04037v4",
+      "summary": "The gap between static benchmarks and the dynamic nature of real-world legal practice poses a key barrier to advancing legal intelligence. To this end, we introduce J1-ENVS, the first interactive and dynamic legal environment tailored for LLM-based agents. Guided by legal experts, it comprises six representative scenarios from Chinese legal practices across three levels of environmental complexity. We further introduce J1-EVAL, a fine-grained evaluation framework, designed to assess both task performance and procedural compliance across varying levels of legal proficiency. Extensive experiments on 17 LLM agents reveal that, while many models demonstrate solid legal knowledge, they struggle with procedural execution in dynamic settings. Even the SOTA model, GPT-4o, falls short of 60% overall performance. These findings highlight persistent challenges in achieving dynamic legal intelligence and offer valuable insights to guide future research.",
+      "published": "2025-07-05T13:31:21Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Zheng Jia",
+        "Shengbin Yue",
+        "Wei Chen",
+        "Siyuan Wang",
+        "Yidong Liu",
+        "Zejun Li",
+        "Yun Song",
+        "Zhongyu Wei"
+      ]
+    },
+    {
+      "id": "2507.10562v1",
+      "title": "SAMEP: A Secure Protocol for Persistent Context Sharing Across AI Agents",
+      "pdf_url": "https://arxiv.org/pdf/2507.10562v1",
+      "summary": "Current AI agent architectures suffer from ephemeral memory limitations, preventing effective collaboration and knowledge sharing across sessions and agent boundaries. We introduce SAMEP (Secure Agent Memory Exchange Protocol), a novel framework that enables persistent, secure, and semantically searchable memory sharing among AI agents. Our protocol addresses three critical challenges: (1) persistent context preservation across agent sessions, (2) secure multi-agent collaboration with fine-grained access control, and (3) efficient semantic discovery of relevant historical context. SAMEP implements a distributed memory repository with vector-based semantic search, cryptographic access controls (AES-256-GCM), and standardized APIs compatible with existing agent communication protocols (MCP, A2A). We demonstrate SAMEP's effectiveness across diverse domains including multi-agent software development, healthcare AI with HIPAA compliance, and multi-modal processing pipelines. Experimental results show 73% reduction in redundant computations, 89% improvement in context relevance scores, and complete compliance with regulatory requirements including audit trail generation. SAMEP enables a new paradigm of persistent, collaborative AI agent ecosystems while maintaining security and privacy guarantees.",
+      "published": "2025-07-05T02:20:09Z",
+      "comment": "7 pages, 4 figures, 3 implementation examples. Original work submitted as a preprint",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Hari Masoor"
+      ]
+    },
+    {
+      "id": "2507.00951v3",
+      "title": "Thinking Beyond Tokens: From Brain-Inspired Intelligence to Cognitive Foundations for Artificial General Intelligence and its Societal Impact",
+      "pdf_url": "https://arxiv.org/pdf/2507.00951v3",
+      "summary": "Can machines truly think, reason and act in domains like humans? This enduring question continues to shape the pursuit of Artificial General Intelligence (AGI). Despite the growing capabilities of models such as GPT-4.5, DeepSeek, Claude 3.5 Sonnet, Phi-4, and Grok 3, which exhibit multimodal fluency and partial reasoning, these systems remain fundamentally limited by their reliance on token-level prediction and lack of grounded agency. This paper offers a cross-disciplinary synthesis of AGI development, spanning artificial intelligence, cognitive neuroscience, psychology, generative models, and agent-based systems. We analyze the architectural and cognitive foundations of general intelligence, highlighting the role of modular reasoning, persistent memory, and multi-agent coordination. In particular, we emphasize the rise of Agentic RAG frameworks that combine retrieval, planning, and dynamic tool use to enable more adaptive behavior. We discuss generalization strategies, including information compression, test-time adaptation, and training-free methods, as critical pathways toward flexible, domain-agnostic intelligence. Vision-Language Models (VLMs) are reexamined not just as perception modules but as evolving interfaces for embodied understanding and collaborative task completion. We also argue that true intelligence arises not from scale alone but from the integration of memory and reasoning: an orchestration of modular, interactive, and self-improving components where compression enables adaptive behavior. Drawing on advances in neurosymbolic systems, reinforcement learning, and cognitive scaffolding, we explore how recent architectures begin to bridge the gap between statistical learning and goal-directed cognition. Finally, we identify key scientific, technical, and ethical challenges on the path to AGI.",
+      "published": "2025-07-01T16:52:25Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Rizwan Qureshi",
+        "Ranjan Sapkota",
+        "Abbas Shah",
+        "Amgad Muneer",
+        "Anas Zafar",
+        "Ashmal Vayani",
+        "Maged Shoman",
+        "Abdelrahman B. M. Eldaly",
+        "Kai Zhang",
+        "Ferhat Sadak",
+        "Shaina Raza",
+        "Xinqi Fan",
+        "Ravid Shwartz-Ziv",
+        "Hong Yan",
+        "Vinjia Jain",
+        "Aman Chadha",
+        "Manoj Karkee",
+        "Jia Wu",
+        "Seyedali Mirjalili"
+      ]
+    },
+    {
+      "id": "2506.19290v1",
+      "title": "Skywork-SWE: Unveiling Data Scaling Laws for Software Engineering in LLMs",
+      "pdf_url": "https://arxiv.org/pdf/2506.19290v1",
+      "summary": "Software engineering (SWE) has recently emerged as a crucial testbed for next-generation LLM agents, demanding inherent capabilities in two critical dimensions: sustained iterative problem-solving (e.g., >50 interaction rounds) and long-context dependency resolution (e.g., >32k tokens). However, the data curation process in SWE remains notoriously time-consuming, as it heavily relies on manual annotation for code file filtering and the setup of dedicated runtime environments to execute and validate unit tests. Consequently, most existing datasets are limited to only a few thousand GitHub-sourced instances. To this end, we propose an incremental, automated data-curation pipeline that systematically scales both the volume and diversity of SWE datasets. Our dataset comprises 10,169 real-world Python task instances from 2,531 distinct GitHub repositories, each accompanied by a task specified in natural language and a dedicated runtime-environment image for automated unit-test validation. We have carefully curated over 8,000 successfully runtime-validated training trajectories from our proposed SWE dataset. When fine-tuning the Skywork-SWE model on these trajectories, we uncover a striking data scaling phenomenon: the trained model's performance for software engineering capabilities in LLMs continues to improve as the data size increases, showing no signs of saturation. Notably, our Skywork-SWE model achieves 38.0% pass@1 accuracy on the SWE-bench Verified benchmark without using verifiers or multiple rollouts, establishing a new state-of-the-art (SOTA) among the Qwen2.5-Coder-32B-based LLMs built on the OpenHands agent framework. Furthermore, with the incorporation of test-time scaling techniques, the performance further improves to 47.0% accuracy, surpassing the previous SOTA results for sub-32B parameter models. We release the Skywork-SWE-32B model checkpoint to accelerate future research.",
+      "published": "2025-06-24T03:53:36Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Liang Zeng",
+        "Yongcong Li",
+        "Yuzhen Xiao",
+        "Changshi Li",
+        "Chris Yuhao Liu",
+        "Rui Yan",
+        "Tianwen Wei",
+        "Jujie He",
+        "Xuchen Song",
+        "Yang Liu",
+        "Yahui Zhou"
+      ]
+    },
+    {
+      "id": "2506.14234v1",
+      "title": "Xolver: Multi-Agent Reasoning with Holistic Experience Learning Just Like an Olympiad Team",
+      "pdf_url": "https://arxiv.org/pdf/2506.14234v1",
+      "summary": "Despite impressive progress on complex reasoning, current large language models (LLMs) typically operate in isolation - treating each problem as an independent attempt, without accumulating or integrating experiential knowledge. In contrast, expert problem solvers - such as Olympiad or programming contest teams - leverage a rich tapestry of experiences: absorbing mentorship from coaches, developing intuition from past problems, leveraging knowledge of tool usage and library functionality, adapting strategies based on the expertise and experiences of peers, continuously refining their reasoning through trial and error, and learning from other related problems even during competition. We introduce Xolver, a training-free multi-agent reasoning framework that equips a black-box LLM with a persistent, evolving memory of holistic experience. Xolver integrates diverse experience modalities, including external and self-retrieval, tool use, collaborative interactions, agent-driven evaluation, and iterative refinement. By learning from relevant strategies, code fragments, and abstract reasoning patterns at inference time, Xolver avoids generating solutions from scratch - marking a transition from isolated inference toward experience-aware language agents. Built on both open-weight and proprietary models, Xolver consistently outperforms specialized reasoning agents. Even with lightweight backbones (e.g., QWQ-32B), it often surpasses advanced models including Qwen3-235B, Gemini 2.5 Pro, o3, and o4-mini-high. With o3-mini-high, it achieves new best results on GSM8K (98.1%), AIME'24 (94.4%), AIME'25 (93.7%), Math-500 (99.8%), and LiveCodeBench-V5 (91.6%) - highlighting holistic experience learning as a key step toward generalist agents capable of expert-level reasoning. Code and data are available at https://kagnlp.github.io/xolver.github.io/.",
+      "published": "2025-06-17T06:47:19Z",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Md Tanzib Hosain",
+        "Salman Rahman",
+        "Md Kishor Morol",
+        "Md Rizwan Parvez"
+      ]
+    },
+    {
+      "id": "2506.10175v1",
+      "title": "AURA: A Multi-Agent Intelligence Framework for Knowledge-Enhanced Cyber Threat Attribution",
+      "pdf_url": "https://arxiv.org/pdf/2506.10175v1",
+      "summary": "Effective attribution of Advanced Persistent Threats (APTs) increasingly hinges on the ability to correlate behavioral patterns and reason over complex, varied threat intelligence artifacts. We present AURA (Attribution Using Retrieval-Augmented Agents), a multi-agent, knowledge-enhanced framework for automated and interpretable APT attribution. AURA ingests diverse threat data including Tactics, Techniques, and Procedures (TTPs), Indicators of Compromise (IoCs), malware details, adversarial tools, and temporal information, which are processed through a network of collaborative agents. These agents are designed for intelligent query rewriting, context-enriched retrieval from structured threat knowledge bases, and natural language justification of attribution decisions. By combining Retrieval-Augmented Generation (RAG) with Large Language Models (LLMs), AURA enables contextual linking of threat behaviors to known APT groups and supports traceable reasoning across multiple attack phases. Experiments on recent APT campaigns demonstrate AURA's high attribution consistency, expert-aligned justifications, and scalability. This work establishes AURA as a promising direction for advancing transparent, data-driven, and scalable threat attribution using multi-agent intelligence.",
+      "published": "2025-06-11T21:00:51Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Nanda Rani",
+        "Sandeep Kumar Shukla"
+      ]
+    },
+    {
+      "id": "2506.03546v1",
+      "title": "From Virtual Agents to Robot Teams: A Multi-Robot Framework Evaluation in High-Stakes Healthcare Context",
+      "pdf_url": "https://arxiv.org/pdf/2506.03546v1",
+      "summary": "Advancements in generative models have enabled multi-agent systems (MAS) to perform complex virtual tasks such as writing and code generation, which do not generalize well to physical multi-agent robotic teams. Current frameworks often treat agents as conceptual task executors rather than physically embodied entities, and overlook critical real-world constraints such as spatial context, robotic capabilities (e.g., sensing and navigation). To probe this gap, we reconfigure and stress-test a hierarchical multi-agent robotic team built on the CrewAI framework in a simulated emergency department onboarding scenario. We identify five persistent failure modes: role misalignment; tool access violations; lack of in-time handling of failure reports; noncompliance with prescribed workflows; bypassing or false reporting of task completion. Based on this analysis, we propose three design guidelines emphasizing process transparency, proactive failure recovery, and contextual grounding. Our work informs the development of more resilient and robust multi-agent robotic systems (MARS), including opportunities to extend virtual multi-agent frameworks to the real world.",
+      "published": "2025-06-04T04:05:38Z",
+      "primary_category": "cs.RO",
+      "authors": [
+        "Yuanchen Bai",
+        "Zijian Ding",
+        "Angelique Taylor"
+      ]
+    },
+    {
+      "id": "2505.18279v1",
+      "title": "Collaborative Memory: Multi-User Memory Sharing in LLM Agents with Dynamic Access Control",
+      "pdf_url": "https://arxiv.org/pdf/2505.18279v1",
+      "summary": "Complex tasks are increasingly delegated to ensembles of specialized LLM-based agents that reason, communicate, and coordinate actions-both among themselves and through interactions with external tools, APIs, and databases. While persistent memory has been shown to enhance single-agent performance, most approaches assume a monolithic, single-user context-overlooking the benefits and challenges of knowledge transfer across users under dynamic, asymmetric permissions. We introduce Collaborative Memory, a framework for multi-user, multi-agent environments with asymmetric, time-evolving access controls encoded as bipartite graphs linking users, agents, and resources. Our system maintains two memory tiers: (1) private memory-private fragments visible only to their originating user; and (2) shared memory-selectively shared fragments. Each fragment carries immutable provenance attributes (contributing agents, accessed resources, and timestamps) to support retrospective permission checks. Granular read policies enforce current user-agent-resource constraints and project existing memory fragments into filtered transformed views. Write policies determine fragment retention and sharing, applying context-aware transformations to update the memory. Both policies may be designed conditioned on system, agent, and user-level information. Our framework enables safe, efficient, and interpretable cross-user knowledge sharing, with provable adherence to asymmetric, time-varying policies and full auditability of memory operations.",
+      "published": "2025-05-23T18:14:57Z",
+      "primary_category": "cs.MA",
+      "authors": [
+        "Alireza Rezazadeh",
+        "Zichao Li",
+        "Ange Lou",
+        "Yuying Zhao",
+        "Wei Wei",
+        "Yujia Bao"
+      ]
+    },
+    {
+      "id": "2505.17012v3",
+      "title": "SpatialScore: Towards Comprehensive Evaluation for Spatial Intelligence",
+      "pdf_url": "https://arxiv.org/pdf/2505.17012v3",
+      "summary": "Existing evaluations of multimodal large language models (MLLMs) on spatial intelligence are typically fragmented and limited in scope. In this work, we aim to conduct a holistic assessment of the spatial understanding capabilities of modern MLLMs and propose complementary data-driven and agent-based solutions. Specifically, we make the following contributions: (i) we introduce SpatialScore, to our knowledge, the most comprehensive and diverse benchmark for multimodal spatial intelligence to date. It covers multiple visual data types, input modalities, and question-answering formats, and contains approximately 5K manually verified samples spanning 30 distinct tasks; (ii) using SpatialScore, we extensively evaluate 49 representative MLLMs, revealing persistent challenges and a substantial gap between current models and human-level spatial intelligence; (iii) to advance model capabilities, we construct SpatialCorpus, a large-scale training resource with 331K multimodal QA samples that supports fine-tuning on spatial reasoning tasks and significantly improves the performance of existing models (e.g., Qwen3-VL); (iv) to complement this data-driven route with a training-free paradigm, we develop SpatialAgent, a multi-agent system equipped with 12 specialized spatial perception tools that supports both Plan-Execute and ReAct reasoning, enabling substantial gains in spatial reasoning without additional model training. Extensive experiments and in-depth analyses demonstrate the effectiveness of our benchmark, corpus, and agent framework. We expect these resources to serve as a solid foundation for advancing MLLMs toward human-level spatial intelligence. All data, code, and models will be released to the research community.",
+      "published": "2025-05-22T17:59:03Z",
+      "comment": "Accepted by CVPR 2026 (Highlight); Project Page: https://haoningwu3639.github.io/SpatialScore",
+      "primary_category": "cs.CV",
+      "authors": [
+        "Haoning Wu",
+        "Xiao Huang",
+        "Yaohui Chen",
+        "Ya Zhang",
+        "Yanfeng Wang",
+        "Weidi Xie"
+      ]
+    },
+    {
+      "id": "2505.15155v2",
+      "title": "R&D-Agent-Quant: A Multi-Agent Framework for Data-Centric Factors and Model Joint Optimization",
+      "pdf_url": "https://arxiv.org/pdf/2505.15155v2",
+      "summary": "Financial markets pose fundamental challenges for asset return prediction due to their high dimensionality, non-stationarity, and persistent volatility. Despite advances in large language models and multi-agent systems, current quantitative research pipelines suffer from limited automation, weak interpretability, and fragmented coordination across key components such as factor mining and model innovation. In this paper, we propose R&D-Agent for Quantitative Finance, in short RD-Agent(Q), the first data-centric multi-agent framework designed to automate the full-stack research and development of quantitative strategies via coordinated factor-model co-optimization. RD-Agent(Q) decomposes the quant process into two iterative stages: a Research stage that dynamically sets goal-aligned prompts, formulates hypotheses based on domain priors, and maps them to concrete tasks, and a Development stage that employs a code-generation agent, Co-STEER, to implement task-specific code, which is then executed in real-market backtests. The two stages are connected through a feedback stage that thoroughly evaluates experimental outcomes and informs subsequent iterations, with a multi-armed bandit scheduler for adaptive direction selection. Empirically, RD-Agent(Q) achieves up to 2X higher annualized returns than classical factor libraries using 70% fewer factors, and outperforms state-of-the-art deep time-series models on real markets. Its joint factor-model optimization delivers a strong balance between predictive accuracy and strategy robustness. Our code is available at: https://github.com/microsoft/RD-Agent.",
+      "published": "2025-05-21T06:20:56Z",
+      "comment": "42 pages,11figures, NeurIPS 2025",
+      "primary_category": "q-fin.CP",
+      "authors": [
+        "Yuante Li",
+        "Xu Yang",
+        "Xiao Yang",
+        "Minrui Xu",
+        "Xisen Wang",
+        "Weiqing Liu",
+        "Jiang Bian"
+      ]
+    },
+    {
+      "id": "2505.14569v1",
+      "title": "Agent Context Protocols Enhance Collective Inference",
+      "pdf_url": "https://arxiv.org/pdf/2505.14569v1",
+      "summary": "AI agents have become increasingly adept at complex tasks such as coding, reasoning, and multimodal understanding. However, building generalist systems requires moving beyond individual agents to collective inference -- a paradigm where multi-agent systems with diverse, task-specialized agents complement one another through structured communication and collaboration. Today, coordination is usually handled with imprecise, ad-hoc natural language, which limits complex interaction and hinders interoperability with domain-specific agents. We introduce Agent context protocols (ACPs): a domain- and agent-agnostic family of structured protocols for agent-agent communication, coordination, and error handling. ACPs combine (i) persistent execution blueprints -- explicit dependency graphs that store intermediate agent outputs -- with (ii) standardized message schemas, enabling robust and fault-tolerant multi-agent collective inference. ACP-powered generalist systems reach state-of-the-art performance: 28.3 % accuracy on AssistantBench for long-horizon web assistance and best-in-class multimodal technical reports, outperforming commercial AI systems in human evaluation. ACPs are highly modular and extensible, allowing practitioners to build top-tier generalist agents quickly.",
+      "published": "2025-05-20T16:28:08Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Devansh Bhardwaj",
+        "Arjun Beniwal",
+        "Shreyas Chaudhari",
+        "Ashwin Kalyan",
+        "Tanmay Rajpurohit",
+        "Karthik R. Narasimhan",
+        "Ameet Deshpande",
+        "Vishvak Murahari"
+      ]
+    },
+    {
+      "id": "2505.13546v2",
+      "title": "Prompt Stability Matters: Evaluating and Optimizing Auto-Generated Prompt in General-Purpose Systems",
+      "pdf_url": "https://arxiv.org/pdf/2505.13546v2",
+      "summary": "Automatic prompt generation plays a crucial role in enabling general-purpose multi-agent systems to perform diverse tasks autonomously. Existing methods typically evaluate prompts based on their immediate task performance, overlooking the intrinsic qualities that determine their reliability. This outcome-centric view not only limits interpretability but also fails to account for the inherent stochasticity of large language models (LLMs). In this work, we bring attention to prompt stability-the consistency of model responses across repeated executions-as a key factor for building robust and effective prompt generation systems. To quantify this, we propose semantic stability as a criterion for assessing the response consistency of prompts. Based on the proposed metric, we developed the first stability-aware general-purpose prompt generation system that leverages stability feedback to iteratively enhance both prompt quality and system-level performance. Furthermore, we establish a logical chain between prompt stability and task success by analyzing the structural dependencies within our system, proving stability as a necessary condition for effective system-level execution. Empirical results across general and domain-specific tasks demonstrate that our stability-aware framework improves both accuracy and output consistency. By shifting the focus from one-off results to persistent reliability, our work offers a new perspective on prompt design and contributes practical tools for building more trustworthy general-purpose systems. The UI and source code for our system are publicly available at: https://xucheng63.github.io/MyDataPilot/.",
+      "published": "2025-05-19T03:28:33Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Ke Chen",
+        "Xucheng Yu",
+        "Yufei Zhou",
+        "Haohan Wang"
+      ]
+    },
+    {
+      "id": "2505.10468v5",
+      "title": "AI Agents vs. Agentic AI: A Conceptual Taxonomy, Applications and Challenges",
+      "pdf_url": "https://arxiv.org/pdf/2505.10468v5",
+      "summary": "This review critically distinguishes between AI Agents and Agentic AI, offering a structured, conceptual taxonomy, application mapping, and analysis of opportunities and challenges to clarify their divergent design philosophies and capabilities. We begin by outlining the search strategy and foundational definitions, characterizing AI Agents as modular systems driven and enabled by LLMs and LIMs for task-specific automation. Generative AI is positioned as a precursor providing the foundation, with AI agents advancing through tool integration, prompt engineering, and reasoning enhancements. We then characterize Agentic AI systems, which, in contrast to AI Agents, represent a paradigm shift marked by multi-agent collaboration, dynamic task decomposition, persistent memory, and coordinated autonomy. Through a chronological evaluation of architectural evolution, operational mechanisms, interaction styles, and autonomy levels, we present a comparative analysis across both AI agents and agentic AI paradigms. Application domains enabled by AI Agents such as customer support, scheduling, and data summarization are then contrasted with Agentic AI deployments in research automation, robotic coordination, and medical decision support. We further examine unique challenges in each paradigm including hallucination, brittleness, emergent behavior, and coordination failure, and propose targeted solutions such as ReAct loops, retrieval-augmented generation (RAG), automation coordination layers, and causal modeling. This work aims to provide a roadmap for developing robust, scalable, and explainable AI-driven systems.",
+      "published": "2025-05-15T16:21:33Z",
+      "primary_category": "cs.AI",
+      "journal_ref": "Information Fusion, 2025",
+      "doi": "10.1016/j.inffus.2025.103599",
+      "authors": [
+        "Ranjan Sapkota",
+        "Konstantinos I. Roumeliotis",
+        "Manoj Karkee"
+      ]
+    },
+    {
+      "id": "2505.02133v1",
+      "title": "Enhancing LLM Code Generation: A Systematic Evaluation of Multi-Agent Collaboration and Runtime Debugging for Improved Accuracy, Reliability, and Latency",
+      "pdf_url": "https://arxiv.org/pdf/2505.02133v1",
+      "summary": "The use of large language models (LLMs) for automated code generation has emerged as a significant focus within AI research. As these pretrained models continue to evolve, their ability to understand and generate complex code structures has opened new possibilities for automating intricate programming tasks for the sake of accurate code generation. Although contemporary foundational models demonstrate promoting results, researchers continue to explore optimal post-training strategies to enhance code quality. These include supervised fine-tuning, retrieval-augmented generation (RAG), debugging, and many others. In this paper, we combine two widely used approaches namely multi-agent collaboration and runtime execution information-based debugging, for improving code generation functionality, reliability, and practical applicability. We perform an empirical study in order to extend the evaluation of the individual strategies as well as the proposed composition of the activities of both strategies. Our study use 19 LLMs to examines the performance of individual and the proposed strategies, offering comprehensive insights into how different programming activities compositions and training paradigms influence code generation effectiveness. In particular, we implement a chained system that combines both strategies to assess their combined impact on functional accuracy, code reliability, and generation latency using two benchmark datasets commonly used for code generation. Our findings provide valuable insights for organizations seeking robust AI-driven coding solutions by guiding them in selecting models that can better adapt to complex post-training strategies, ultimately fostering the adoption of more effective and reliable code generation technologies.",
+      "published": "2025-05-04T14:44:27Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Nazmus Ashrafi",
+        "Salah Bouktif",
+        "Mohammed Mediani"
+      ]
+    },
+    {
+      "id": "2504.16939v1",
+      "title": "A Desideratum for Conversational Agents: Capabilities, Challenges, and Future Directions",
+      "pdf_url": "https://arxiv.org/pdf/2504.16939v1",
+      "summary": "Recent advances in Large Language Models (LLMs) have propelled conversational AI from traditional dialogue systems into sophisticated agents capable of autonomous actions, contextual awareness, and multi-turn interactions with users. Yet, fundamental questions about their capabilities, limitations, and paths forward remain open. This survey paper presents a desideratum for next-generation Conversational Agents - what has been achieved, what challenges persist, and what must be done for more scalable systems that approach human-level intelligence. To that end, we systematically analyze LLM-driven Conversational Agents by organizing their capabilities into three primary dimensions: (i) Reasoning - logical, systematic thinking inspired by human intelligence for decision making, (ii) Monitor - encompassing self-awareness and user interaction monitoring, and (iii) Control - focusing on tool utilization and policy following. Building upon this, we introduce a novel taxonomy by classifying recent work on Conversational Agents around our proposed desideratum. We identify critical research gaps and outline key directions, including realistic evaluations, long-term multi-turn reasoning skills, self-evolution capabilities, collaborative and multi-agent task completion, personalization, and proactivity. This work aims to provide a structured foundation, highlight existing limitations, and offer insights into potential future research directions for Conversational Agents, ultimately advancing progress toward Artificial General Intelligence (AGI). We maintain a curated repository of papers at: https://github.com/emrecanacikgoz/awesome-conversational-agents.",
+      "published": "2025-04-07T21:01:25Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Emre Can Acikgoz",
+        "Cheng Qian",
+        "Hongru Wang",
+        "Vardhan Dongre",
+        "Xiusi Chen",
+        "Heng Ji",
+        "Dilek Hakkani-Tür",
+        "Gokhan Tur"
+      ]
+    },
+    {
+      "id": "2503.18666v3",
+      "title": "AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents",
+      "pdf_url": "https://arxiv.org/pdf/2503.18666v3",
+      "summary": "Agents built on LLMs are increasingly deployed across diverse domains, automating complex decision-making and task execution. However, their autonomy introduces safety risks, including security vulnerabilities, legal violations, and unintended harmful actions. Existing mitigation methods, such as model-based safeguards and early enforcement strategies, fall short in robustness, interpretability, and adaptability. To address these challenges, we propose AgentSpec, a lightweight domain-specific language for specifying and enforcing runtime constraints on LLM agents. With AgentSpec, users define structured rules that incorporate triggers, predicates, and enforcement mechanisms, ensuring agents operate within predefined safety boundaries. We implement AgentSpec across multiple domains, including code execution, embodied agents, and autonomous driving, demonstrating its adaptability and effectiveness. Our evaluation shows that AgentSpec successfully prevents unsafe executions in over 90% of code agent cases, eliminates all hazardous actions in embodied agent tasks, and enforces 100% compliance by autonomous vehicles (AVs). Despite its strong safety guarantees, AgentSpec remains computationally lightweight, with overheads in milliseconds. By combining interpretability, modularity, and efficiency, AgentSpec provides a practical and scalable solution for enforcing LLM agent safety across diverse applications. We also automate the generation of rules using LLMs and assess their effectiveness. Our evaluation shows that the rules generated by OpenAI o1 achieve a precision of 95.56% and recall of 70.96% for embodied agents, successfully identify 87.26% of the risky code, and prevent AVs from breaking laws in 5 out of 8 scenarios.",
+      "published": "2025-03-24T13:31:48Z",
+      "comment": "Accepted by the 48th IEEE/ACM International Conference on Software Engineering (ICSE 2026)",
+      "primary_category": "cs.AI",
+      "journal_ref": "Proc. ICSE'26, pages 2938-2950. ACM, 2026",
+      "doi": "10.1145/3744916.3764546",
+      "authors": [
+        "Haoyu Wang",
+        "Christopher M. Poskitt",
+        "Jun Sun"
+      ]
+    },
+    {
+      "id": "2503.11951v3",
+      "title": "SagaLLM: Context Management, Validation, and Transaction Guarantees for Multi-Agent LLM Planning",
+      "pdf_url": "https://arxiv.org/pdf/2503.11951v3",
+      "summary": "This paper introduces SagaLLM, a structured multi-agent architecture designed to address four foundational limitations of current LLM-based planning systems: unreliable self-validation, context loss, lack of transactional safeguards, and insufficient inter-agent coordination. While recent frameworks leverage LLMs for task decomposition and multi-agent communication, they often fail to ensure consistency, rollback, or constraint satisfaction across distributed workflows. SagaLLM bridges this gap by integrating the Saga transactional pattern with persistent memory, automated compensation, and independent validation agents. It leverages LLMs' generative reasoning to automate key tasks traditionally requiring hand-coded coordination logic, including state tracking, dependency analysis, log schema generation, and recovery orchestration. Although SagaLLM relaxes strict ACID guarantees, it ensures workflow-wide consistency and recovery through modular checkpointing and compensable execution. Empirical evaluations across planning domains demonstrate that standalone LLMs frequently violate interdependent constraints or fail to recover from disruptions. In contrast, SagaLLM achieves significant improvements in consistency, validation accuracy, and adaptive coordination under uncertainty, establishing a robust foundation for real-world, scalable LLM-based multi-agent systems.",
+      "published": "2025-03-15T01:43:03Z",
+      "comment": "13 pages, 10 tables, 5 figures",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Edward Y. Chang",
+        "Longling Geng"
+      ]
+    },
+    {
+      "id": "2502.16750v4",
+      "title": "Guardians of the Agentic System: Preventing Many Shots Jailbreak with Agentic System",
+      "pdf_url": "https://arxiv.org/pdf/2502.16750v4",
+      "summary": "The autonomous AI agents using large language models can create undeniable values in all span of the society but they face security threats from adversaries that warrants immediate protective solutions because trust and safety issues arise. Considering the many-shot jailbreaking and deceptive alignment as some of the main advanced attacks, that cannot be mitigated by the static guardrails used during the supervised training, points out a crucial research priority for real world robustness. The combination of static guardrails in dynamic multi-agent system fails to defend against those attacks. We intend to enhance security for LLM-based agents through the development of new evaluation frameworks which identify and counter threats for safe operational deployment. Our work uses three examination methods to detect rogue agents through a Reverse Turing Test and analyze deceptive alignment through multi-agent simulations and develops an anti-jailbreaking system by testing it with GEMINI 1.5 pro and llama-3.3-70B, deepseek r1 models using tool-mediated adversarial scenarios. The detection capabilities are strong such as 94\\% accuracy for GEMINI 1.5 pro yet the system suffers persistent vulnerabilities when under long attacks as prompt length increases attack success rates (ASR) and diversity metrics become ineffective in prediction while revealing multiple complex system faults. The findings demonstrate the necessity of adopting flexible security systems based on active monitoring that can be performed by the agents themselves together with adaptable interventions by system admin as the current models can create vulnerabilities that can lead to the unreliable and vulnerable system. So, in our work, we try to address such situations and propose a comprehensive framework to counteract the security issues.",
+      "published": "2025-02-23T23:35:15Z",
+      "comment": "18 pages, 7 figures",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Saikat Barua",
+        "Mostafizur Rahman",
+        "Md Jafor Sadek",
+        "Rafiul Islam",
+        "Shehenaz Khaled",
+        "Ahmedul Kabir"
+      ]
+    },
+    {
+      "id": "2502.01344v1",
+      "title": "PSSD: Making Large Language Models Self-denial via Human Psyche Structure",
+      "pdf_url": "https://arxiv.org/pdf/2502.01344v1",
+      "summary": "The enhance of accuracy in reasoning results of LLMs arouses the community's interests, wherein pioneering studies investigate post-hoc strategies to rectify potential mistakes. Despite extensive efforts, they are all stuck in a state of resource competition demanding significant time and computing expenses. The cause of the situation lies in the failure of identifying the fundamental feature of the solutions in this line, coined as the self-denial of LLMs. In other words, LLMs should confidently determine the potential existence of mistakes and carefully execute the targeted correction. As the whole procedure conducts within LLMs, supporting and persuasive references are hard to acquire, while the absence of specific steps towards refining hidden mistakes persists even when errors are acknowledged. In response to the challenges, we present PSSD, which refers to and implements the human psyche structure such that three distinct and interconnected roles contribute to human reasoning. Specifically, PSSD leverages the recent multi-agent paradigm, and is further enhanced with three innovatively conceived roles: (1) the intuition-based id role that provides initial attempts based on benign LLMs; (2) the rule-driven superego role that summarizes rules to regulate the above attempts, and returns specific key points as guidance; and (3) the script-centric ego role that absorbs all procedural information to generate executable script for the final answer prediction. Extensive experiments demonstrate that the proposed design not only better enhance reasoning capabilities, but also seamlessly integrate with current models, leading to superior performance.",
+      "published": "2025-02-03T13:37:21Z",
+      "comment": "WWW '25",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Jinzhi Liao",
+        "Zenghua Liao",
+        "Xiang Zhao"
+      ]
+    },
+    {
+      "id": "2412.20977v2",
+      "title": "UnrealZoo: Enriching Photo-realistic Virtual Worlds for Embodied AI",
+      "pdf_url": "https://arxiv.org/pdf/2412.20977v2",
+      "summary": "We introduce UnrealZoo, a collection of over 100 photo-realistic 3D virtual worlds built on Unreal Engine, designed to reflect the complexity and variability of open-world environments. We also provide a rich variety of playable entities, including humans, animals, robots, and vehicles for embodied AI research. We extend UnrealCV with optimized APIs and tools for data collection, environment augmentation, distributed training, and benchmarking. These improvements achieve significant improvements in the efficiency of rendering and communication, enabling advanced applications such as multi-agent interactions. Our experimental evaluation across visual navigation and tracking tasks reveals two key insights: 1) environmental diversity provides substantial benefits for developing generalizable reinforcement learning (RL) agents, and 2) current embodied agents face persistent challenges in open-world scenarios, including navigation in unstructured terrain, adaptation to unseen morphologies, and managing latency in the close-loop control systems for interacting in highly dynamic objects. UnrealZoo thus serves as both a comprehensive testing ground and a pathway toward developing more capable embodied AI systems for real-world deployment.",
+      "published": "2024-12-30T14:31:01Z",
+      "comment": "ICCV 2025 (Highlight), Project page: http://unrealzoo.site/",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Fangwei Zhong",
+        "Kui Wu",
+        "Churan Wang",
+        "Hao Chen",
+        "Hai Ci",
+        "Zhoujun Li",
+        "Yizhou Wang"
+      ]
+    },
+    {
+      "id": "2412.08445v1",
+      "title": "TapeAgents: a Holistic Framework for Agent Development and Optimization",
+      "pdf_url": "https://arxiv.org/pdf/2412.08445v1",
+      "summary": "We present TapeAgents, an agent framework built around a granular, structured log tape of the agent session that also plays the role of the session's resumable state. In TapeAgents we leverage tapes to facilitate all stages of the LLM Agent development lifecycle. The agent reasons by processing the tape and the LLM output to produce new thought and action steps and append them to the tape. The environment then reacts to the agent's actions by likewise appending observation steps to the tape. By virtue of this tape-centred design, TapeAgents can provide AI practitioners with holistic end-to-end support. At the development stage, tapes facilitate session persistence, agent auditing, and step-by-step debugging. Post-deployment, one can reuse tapes for evaluation, fine-tuning, and prompt-tuning; crucially, one can adapt tapes from other agents or use revised historical tapes. In this report, we explain the TapeAgents design in detail. We demonstrate possible applications of TapeAgents with several concrete examples of building monolithic agents and multi-agent teams, of optimizing agent prompts and finetuning the agent's LLM. We present tooling prototypes and report a case study where we use TapeAgents to finetune a Llama-3.1-8B form-filling assistant to perform as well as GPT-4o while being orders of magnitude cheaper. Lastly, our comparative analysis shows that TapeAgents's advantages over prior frameworks stem from our novel design of the LLM agent as a resumable, modular state machine with a structured configuration, that generates granular, structured logs and that can transform these logs into training text -- a unique combination of features absent in previous work.",
+      "published": "2024-12-11T15:09:54Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Dzmitry Bahdanau",
+        "Nicolas Gontier",
+        "Gabriel Huang",
+        "Ehsan Kamalloo",
+        "Rafael Pardinas",
+        "Alex Piché",
+        "Torsten Scholak",
+        "Oleh Shliazhko",
+        "Jordan Prince Tremblay",
+        "Karam Ghanem",
+        "Soham Parikh",
+        "Mitul Tiwari",
+        "Quaizar Vohra"
+      ]
+    },
+    {
+      "id": "2411.15100v3",
+      "title": "XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models",
+      "pdf_url": "https://arxiv.org/pdf/2411.15100v3",
+      "summary": "The applications of LLM Agents are becoming increasingly complex and diverse, leading to a high demand for structured outputs that can be parsed into code, structured function calls, and embodied agent commands. These developments bring significant demands for structured generation in LLM inference. Context-free grammar is a flexible approach to enable structured generation via constrained decoding. However, executing context-free grammar requires going through several stack states over all tokens in vocabulary during runtime, bringing non-negligible overhead for structured generation. In this paper, we propose XGrammar, a flexible and efficient structure generation engine for large language models. XGrammar accelerates context-free grammar execution by dividing the vocabulary into context-independent tokens that can be prechecked and context-dependent tokens that need to be interpreted during runtime. We further build transformations to expand the grammar context and reduce the number of context-independent tokens. Additionally, we build an efficient persistent stack to accelerate the context-dependent token checks. Finally, we co-design the grammar engine with LLM inference engine to overlap grammar computation with GPU executions. Evaluation results show that XGrammar can achieve up to 100x speedup over existing solutions. Combined with an LLM inference engine, it can generate near-zero overhead structure generation in end-to-end low-LLM serving.",
+      "published": "2024-11-22T18:01:37Z",
+      "comment": "MLSys '25",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Yixin Dong",
+        "Charlie F. Ruan",
+        "Yaxing Cai",
+        "Ruihang Lai",
+        "Ziyi Xu",
+        "Yilong Zhao",
+        "Tianqi Chen"
+      ]
+    },
+    {
+      "id": "2408.15538v4",
+      "title": "TrafficGamer: Reliable and Flexible Traffic Simulation for Safety-Critical Scenarios with Game-Theoretic Oracles",
+      "pdf_url": "https://arxiv.org/pdf/2408.15538v4",
+      "summary": "While modern Autonomous Vehicle (AV) systems can develop reliable driving policies under regular traffic conditions, they frequently struggle with safety-critical traffic scenarios. This difficulty primarily arises from the rarity of such scenarios in driving datasets and the complexities associated with predictive modeling of multiple vehicles. Effectively simulating safety-critical traffic situations is therefore a crucial challenge. In this paper, we introduce TrafficGamer, which facilitates game-theoretic traffic simulation by viewing common road driving as a multi-agent game. When we evaluate the empirical performance across various real-world datasets, TrafficGamer ensures both the fidelity, exploitability, and diversity of the simulated scenarios, guaranteeing that they not only statically align with real-world traffic distribution but also efficiently capture equilibria for representing safety-critical scenarios involving multiple agents compared with other methods. Additionally, the results demonstrate that TrafficGamer provides highly flexible simulations across various contexts. Specifically, we demonstrate that the generated scenarios can dynamically adapt to equilibria of varying tightness by configuring risk-sensitive constraints during optimization. We have provided a demo webpage at: https://anonymous.4open.science/api/repo/trafficgamer-demo-1EE0/file/index.html.",
+      "published": "2024-08-28T05:11:16Z",
+      "comment": "2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Guanren Qiao",
+        "Guorui Quan",
+        "Jiawei Yu",
+        "Shujun Jia",
+        "Guiliang Liu"
+      ]
+    },
+    {
+      "id": "2408.13406v2",
+      "title": "Collaboration Dynamics and Reliability Challenges of Multi-Agent LLM Systems in Finite Element Analysis",
+      "pdf_url": "https://arxiv.org/pdf/2408.13406v2",
+      "summary": "Large Language Model (LLM)-based multi-agent systems are increasingly applied to automate computational workflows in science and engineering. However, how inter-agent dynamics influence reasoning quality and verification reliability remains unclear. We study these mechanisms using an AutoGen-based multi-agent framework for linear-elastic Finite Element Analysis (FEA), evaluating seven role configurations across four tasks under a fixed 12-turn conversation limit. From 1,120 controlled trials, we find that collaboration effectiveness depends more on functional complementarity than team size: the three-agent Coder-Executor-Critic configuration uniquely produced physically and visually correct solutions, while adding redundant reviewers reduced success rates. Yet three systematic failure modes persist: (1) affirmation bias, where the Rebuttal agent endorsed rather than challenged outputs (85-92% agreement, including errors); (2) premature consensus caused by redundant reviewers; and (3) a verification-validation gap where executable but physically incorrect code passed undetected. No agent combination successfully validated constitutive relations in complex tasks. Building on theories of functional diversity, role differentiation, and computational validation, we propose actionable design principles: (i) assign complementary agent roles, (ii) enforce multi-level validation (execution, specification, physics), and (iii) prevent early consensus through adversarial or trigger-based interaction control. These findings establish a principled foundation for designing trustworthy LLM collaborations in engineering workflows.",
+      "published": "2024-08-23T23:11:08Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Chuan Tian",
+        "Yilei Zhang"
+      ]
+    },
+    {
+      "id": "2405.02972v1",
+      "title": "Multi-Agent RL-Based Industrial AIGC Service Offloading over Wireless Edge Networks",
+      "pdf_url": "https://arxiv.org/pdf/2405.02972v1",
+      "summary": "Currently, the generative model has garnered considerable attention due to its application in addressing the challenge of scarcity of abnormal samples in the industrial Internet of Things (IoT). However, challenges persist regarding the edge deployment of generative models and the optimization of joint edge AI-generated content (AIGC) tasks. In this paper, we focus on the edge optimization of AIGC task execution and propose GMEL, a generative model-driven industrial AIGC collaborative edge learning framework. This framework aims to facilitate efficient few-shot learning by leveraging realistic sample synthesis and edge-based optimization capabilities. First, a multi-task AIGC computational offloading model is presented to ensure the efficient execution of heterogeneous AIGC tasks on edge servers. Then, we propose an attention-enhanced multi-agent reinforcement learning (AMARL) algorithm aimed at refining offloading policies within the IoT system, thereby supporting generative model-driven edge learning. Finally, our experimental results demonstrate the effectiveness of the proposed algorithm in optimizing the total system latency of the edge-based AIGC task completion.",
+      "published": "2024-05-05T15:31:47Z",
+      "primary_category": "cs.NI",
+      "authors": [
+        "Siyuan Li",
+        "Xi Lin",
+        "Hansong Xu",
+        "Kun Hua",
+        "Xiaomin Jin",
+        "Gaolei Li",
+        "Jianhua Li"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+[
+  {
+    "record_id": "R00401",
+    "arxiv_id": "2507.10562",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Secure memory sharing protocol; no recovery, isolation, verification gate, or attack-defense evaluation"
+  },
+  {
+    "record_id": "R00402",
+    "arxiv_id": "2507.10630",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Measures API call failure rates; whether failure handling or recovery is evaluated unclear"
+  },
+  {
+    "record_id": "R00403",
+    "arxiv_id": "2507.12806",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "General agent evaluation framework; no recovery or security intervention evaluated"
+  },
+  {
+    "record_id": "R00404",
+    "arxiv_id": "2507.13169",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Prompt injection threat landscape overview paper, not original empirical research"
+  },
+  {
+    "record_id": "R00405",
+    "arxiv_id": "2507.14267",
+    "decision": "include",
+    "code": null,
+    "reason": "Multi-tier safety guard verifies agent values at tool-call time"
+  },
+  {
+    "record_id": "R00406",
+    "arxiv_id": "2507.14293",
+    "decision": "include",
+    "code": null,
+    "reason": "Action-risk dataset enabling guardrails against harmful web agent actions"
+  },
+  {
+    "record_id": "R00407",
+    "arxiv_id": "2507.14799",
+    "decision": "include",
+    "code": null,
+    "reason": "Evaluates indirect prompt injection attacks hijacking web agents"
+  },
+  {
+    "record_id": "R00408",
+    "arxiv_id": "2507.15061",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Training data synthesis for information-seeking agents; no recovery or security focus"
+  },
+  {
+    "record_id": "R00409",
+    "arxiv_id": "2507.15219",
+    "decision": "include",
+    "code": null,
+    "reason": "Prompt injection defense detects and removes injected inputs before agent processing"
+  },
+  {
+    "record_id": "R00410",
+    "arxiv_id": "2507.15761",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Smart contract gas optimization agents; no recovery or security evaluation"
+  },
+  {
+    "record_id": "R00411",
+    "arxiv_id": "2507.15885",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Conceptual capability framework for agent design; no original empirical evaluation"
+  },
+  {
+    "record_id": "R00412",
+    "arxiv_id": "2507.15903",
+    "decision": "include",
+    "code": null,
+    "reason": "Watchdog monitor detects and mitigates hallucinations at runtime"
+  },
+  {
+    "record_id": "R00413",
+    "arxiv_id": "2507.16037",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Agentic code translation study; no recovery or security intervention"
+  },
+  {
+    "record_id": "R00414",
+    "arxiv_id": "2507.16044",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Empirical study of MCP server generation; no recovery or security focus"
+  },
+  {
+    "record_id": "R00415",
+    "arxiv_id": "2507.16203",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "SVA generation for hardware security verification, not agent runtime verification"
+  },
+  {
+    "record_id": "R00416",
+    "arxiv_id": "2507.16713",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Robot task planning via real-world experience; no recovery or security"
+  },
+  {
+    "record_id": "R00417",
+    "arxiv_id": "2507.17852",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Lab automation multi-agent architecture; no recovery or security intervention"
+  },
+  {
+    "record_id": "R00418",
+    "arxiv_id": "2507.18812",
+    "decision": "include",
+    "code": null,
+    "reason": "Multi-agent coding framework with debugging and error-handling recovery across attempts"
+  },
+  {
+    "record_id": "R00419",
+    "arxiv_id": "2507.19543",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Workflow adherence via runtime personalization; no recovery or security intervention"
+  },
+  {
+    "record_id": "R00420",
+    "arxiv_id": "2507.19849",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "RL algorithm for multi-turn tool use; no recovery or security"
+  },
+  {
+    "record_id": "R00421",
+    "arxiv_id": "2507.19880",
+    "decision": "include",
+    "code": null,
+    "reason": "Demonstrates cross-tool data exfiltration attacks via malicious MCP servers"
+  },
+  {
+    "record_id": "R00422",
+    "arxiv_id": "2507.19942",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Repository-level codebase navigation; no recovery or security intervention"
+  },
+  {
+    "record_id": "R00423",
+    "arxiv_id": "2507.20395",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Spatial reasoning benchmark via function calling; no recovery or security"
+  },
+  {
+    "record_id": "R00424",
+    "arxiv_id": "2507.20964",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Formal off-switch corrigibility theory; not tool-calling LLM agents"
+  },
+  {
+    "record_id": "R00425",
+    "arxiv_id": "2507.21105",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Multi-agent retrieval framework using A2A and MCP; no recovery or security"
+  },
+  {
+    "record_id": "R00426",
+    "arxiv_id": "2507.21504",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Survey of LLM agent evaluation; not original research"
+  },
+  {
+    "record_id": "R00427",
+    "arxiv_id": "2507.21694",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Testbench generation for chip verification, not agent runtime verification"
+  },
+  {
+    "record_id": "R00428",
+    "arxiv_id": "2507.22358",
+    "decision": "include",
+    "code": null,
+    "reason": "Human oversight and approval gates agent actions at runtime"
+  },
+  {
+    "record_id": "R00429",
+    "arxiv_id": "2508.00031",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Context management framework; no recovery or security intervention"
+  },
+  {
+    "record_id": "R00430",
+    "arxiv_id": "2508.00500",
+    "decision": "include",
+    "code": null,
+    "reason": "Proactive runtime monitoring predicts and prevents agent safety violations"
+  },
+  {
+    "record_id": "R00431",
+    "arxiv_id": "2508.00910",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Runtime-free trajectory synthesis for cybersecurity agent training; no agent attack-defense evaluation"
+  },
+  {
+    "record_id": "R00432",
+    "arxiv_id": "2508.00935",
+    "decision": "include",
+    "code": null,
+    "reason": "Benchmark measures computer-using agents' misuse risks with verifiable sandbox rewards"
+  },
+  {
+    "record_id": "R00433",
+    "arxiv_id": "2508.01012",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "MCP-based EDA flow automation; no recovery or security intervention"
+  },
+  {
+    "record_id": "R00434",
+    "arxiv_id": "2508.01222",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Web data science benchmark; no recovery or security evaluation"
+  },
+  {
+    "record_id": "R00435",
+    "arxiv_id": "2508.01249",
+    "decision": "include",
+    "code": null,
+    "reason": "Program analysis enforces security policies on agent traces against prompt injection"
+  },
+  {
+    "record_id": "R00436",
+    "arxiv_id": "2508.01780",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "MCP tool-use capability benchmark; no recovery or security evaluation"
+  },
+  {
+    "record_id": "R00437",
+    "arxiv_id": "2508.02110",
+    "decision": "include",
+    "code": null,
+    "reason": "Evaluates metadata manipulation attacks inducing agents to invoke malicious tools"
+  },
+  {
+    "record_id": "R00438",
+    "arxiv_id": "2508.02629",
+    "decision": "include",
+    "code": null,
+    "reason": "Perceptual monitoring with iterative repair of failing code policies"
+  },
+  {
+    "record_id": "R00439",
+    "arxiv_id": "2508.03858",
+    "decision": "include",
+    "code": null,
+    "reason": "Runtime governance with real-time monitoring and authorization controls for agents"
+  },
+  {
+    "record_id": "R00440",
+    "arxiv_id": "2508.04604",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Tool-augmented retrieval agent for search; no recovery or security"
+  },
+  {
+    "record_id": "R00441",
+    "arxiv_id": "2508.04664",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Active context management tools; no recovery or security intervention"
+  },
+  {
+    "record_id": "R00442",
+    "arxiv_id": "2508.05152",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Dependency-graph tool retrieval; no recovery or security intervention"
+  },
+  {
+    "record_id": "R00443",
+    "arxiv_id": "2508.05888",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Tool retrieval for enterprise planning; no recovery or security intervention"
+  },
+  {
+    "record_id": "R00444",
+    "arxiv_id": "2508.07468",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Constraint programming agent; no recovery or security intervention"
+  },
+  {
+    "record_id": "R00445",
+    "arxiv_id": "2508.07575",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "MCP tool-use benchmark; no recovery or security evaluation"
+  },
+  {
+    "record_id": "R00446",
+    "arxiv_id": "2508.07602",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Tool selection pruning framework; no recovery or security intervention"
+  },
+  {
+    "record_id": "R00447",
+    "arxiv_id": "2508.07935",
+    "decision": "include",
+    "code": null,
+    "reason": "Structured exception handling traces failures to root causes with recovery escalation"
+  },
+  {
+    "record_id": "R00448",
+    "arxiv_id": "2508.08816",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Multimodal RAG planning and execution; no recovery or security"
+  },
+  {
+    "record_id": "R00449",
+    "arxiv_id": "2508.10043",
+    "decision": "include",
+    "code": null,
+    "reason": "MAESTRO threat modeling confirms DoS and memory poisoning attacks on agents"
+  },
+  {
+    "record_id": "R00450",
+    "arxiv_id": "2508.10052",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Agents perform network security monitoring; no agent attack-defense evaluation"
+  }
+]

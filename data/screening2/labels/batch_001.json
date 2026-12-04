@@ -1,0 +1,352 @@
+[
+  {
+    "record_id": "R01553",
+    "arxiv_id": "2604.26997",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Identity and discovery governance layer; runtime fail-safe mechanism unclear"
+  },
+  {
+    "record_id": "R01555",
+    "arxiv_id": "2604.27143",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Enhances attack capabilities only; no defense or recovery evaluation"
+  },
+  {
+    "record_id": "R01557",
+    "arxiv_id": "2604.27358",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Runtime delegation safety mechanism adjusting safety-efficiency trade-off during execution"
+  },
+  {
+    "record_id": "R01561",
+    "arxiv_id": "2604.27819",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Benchmark evaluates cross-boundary credential propagation, an information-flow-control property"
+  },
+  {
+    "record_id": "R01563",
+    "arxiv_id": "2604.28138",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Checkpoint/restore runtime enables fault tolerance and safe rollback"
+  },
+  {
+    "record_id": "R01565",
+    "arxiv_id": "2604.28157",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Red-teaming attack generation only; no defense or recovery evaluation"
+  },
+  {
+    "record_id": "R01567",
+    "arxiv_id": "2605.00071",
+    "decision": "include",
+    "code": "INC",
+    "reason": "On-chain policy guardrail enforces compliance at payment execution"
+  },
+  {
+    "record_id": "R01568",
+    "arxiv_id": "2605.00081",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Contracts enforce behavioral constraints over agent effect traces"
+  },
+  {
+    "record_id": "R01569",
+    "arxiv_id": "2605.00314",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Static taint auditing of skills verifies dangerous data flows"
+  },
+  {
+    "record_id": "R01571",
+    "arxiv_id": "2605.00424",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Runtime must verify skills before loading; trust enforcement gate"
+  },
+  {
+    "record_id": "R01578",
+    "arxiv_id": "2605.01740",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Proposes runtime structures detecting gate-bypass, audit-forgery, and wrong-target failures"
+  },
+  {
+    "record_id": "R01581",
+    "arxiv_id": "2605.01970",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Benchmark evaluates persistent memory attacks and defenses in agents"
+  },
+  {
+    "record_id": "R01587",
+    "arxiv_id": "2605.02682",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Task-based access control governs dynamic agent tool invocation"
+  },
+  {
+    "record_id": "R01590",
+    "arxiv_id": "2605.03129",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Webpage-level defense steers agents away from PII disclosure"
+  },
+  {
+    "record_id": "R01593",
+    "arxiv_id": "2605.03228",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Safety-focused memory framework defends against long-horizon threats"
+  },
+  {
+    "record_id": "R01594",
+    "arxiv_id": "2605.03242",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Safety judgment benchmark; not clearly fault recovery or fail-safe"
+  },
+  {
+    "record_id": "R01596",
+    "arxiv_id": "2605.03378",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Defense against context-aware prompt injection in tool-using agents"
+  },
+  {
+    "record_id": "R03201",
+    "arxiv_id": "2610.08097",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Evaluates verification designs for detecting and correcting corrupted tool outputs"
+  },
+  {
+    "record_id": "R03202",
+    "arxiv_id": "2610.08773",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Adversarial training defends web agents against adaptive prompt injection"
+  },
+  {
+    "record_id": "R03204",
+    "arxiv_id": "2610.08928",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Runtime verification framework monitors sequential tool interactions against policies"
+  },
+  {
+    "record_id": "R03205",
+    "arxiv_id": "2610.08951",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Red-teaming vulnerability discovery only; no defense or recovery evaluation"
+  },
+  {
+    "record_id": "R03209",
+    "arxiv_id": "2610.09037",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Cost-aware backoff recovers task completion under governor-induced tool failures"
+  },
+  {
+    "record_id": "R03215",
+    "arxiv_id": "2610.09793",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Evaluates MFOTL runtime monitors flagging attack chains on agent benchmarks"
+  },
+  {
+    "record_id": "R03219",
+    "arxiv_id": "2610.09935",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Post-incident attack tracing forensics; no recovery or defense mechanism"
+  },
+  {
+    "record_id": "R03221",
+    "arxiv_id": "2610.10062",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Fault-injection study evaluates agent failure detection, replanning, and recovery"
+  },
+  {
+    "record_id": "R03229",
+    "arxiv_id": "2610.10659",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Delivers security requirements for code generation; no runtime fail-safe"
+  },
+  {
+    "record_id": "R03230",
+    "arxiv_id": "2610.10786",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Plan repair mechanism revises plans when tools fail"
+  },
+  {
+    "record_id": "R03231",
+    "arxiv_id": "2610.10961",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Cross-provider review contract monitors coding agent outputs under fault injection"
+  },
+  {
+    "record_id": "R03232",
+    "arxiv_id": "2610.11030",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Compiles natural-language policies into statically verified tool-call gates"
+  },
+  {
+    "record_id": "R03236",
+    "arxiv_id": "2610.11514",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Benchmark assesses evidential validity of fault-injection tests for agents"
+  },
+  {
+    "record_id": "R03238",
+    "arxiv_id": "2610.11552",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Approval layer checks every action against policy before execution"
+  },
+  {
+    "record_id": "R03239",
+    "arxiv_id": "2610.11600",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Failure attribution modeling; unclear whether recovery mechanism is implemented"
+  },
+  {
+    "record_id": "R03240",
+    "arxiv_id": "2610.11655",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Harness evolution versus weight training; failure-repair mechanism scope unclear"
+  },
+  {
+    "record_id": "R03241",
+    "arxiv_id": "2610.11754",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Deterministic checker verifies executed agent runs against study contracts"
+  },
+  {
+    "record_id": "R03243",
+    "arxiv_id": "2610.12292",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Systematic evaluation exposes fail-open vulnerabilities in guardrail decision models"
+  },
+  {
+    "record_id": "R03244",
+    "arxiv_id": "2610.12375",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Streaming monitor alerts or blocks agents deviating from trajectories"
+  },
+  {
+    "record_id": "R03246",
+    "arxiv_id": "2610.12813",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Formal guardrail makes deterministic allow-refuse decisions before irreversible actions"
+  },
+  {
+    "record_id": "R03247",
+    "arxiv_id": "2610.13534",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Embodied multi-robot benchmark; LLM tool-calling agents unclear"
+  },
+  {
+    "record_id": "R03249",
+    "arxiv_id": "2610.13841",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Snapshot restoration recovers agent progress after failure"
+  },
+  {
+    "record_id": "R03250",
+    "arxiv_id": "2610.13886",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Red-teaming compositional failure discovery; no defense or recovery evaluation"
+  },
+  {
+    "record_id": "R03602",
+    "arxiv_id": "2611.09364",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Runtime verification checks every agent action against safety constraints"
+  },
+  {
+    "record_id": "R03604",
+    "arxiv_id": "2611.10026",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Prompt injection attack benchmark only; no defense or recovery evaluation"
+  },
+  {
+    "record_id": "R03605",
+    "arxiv_id": "2611.10063",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Benchmark measures silent failures and self-verification calibration of agents"
+  },
+  {
+    "record_id": "R03607",
+    "arxiv_id": "2611.10395",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Studies information-flow control enforcement limits and label creep mitigation"
+  },
+  {
+    "record_id": "R03608",
+    "arxiv_id": "2611.10411",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Guardrail constrains tail-risk propagation across multi-step agent workflows"
+  },
+  {
+    "record_id": "R03609",
+    "arxiv_id": "2611.10542",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Backdoor attack study; presence of defense unclear from abstract"
+  },
+  {
+    "record_id": "R03613",
+    "arxiv_id": "2611.11104",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "MCP vulnerability dataset construction; no defense or recovery mechanism"
+  },
+  {
+    "record_id": "R03614",
+    "arxiv_id": "2611.11216",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Replay fidelity evaluation methodology; not a fail-safe mechanism"
+  },
+  {
+    "record_id": "R03615",
+    "arxiv_id": "2611.11266",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Attack benchmark for alignment decay; no defense evaluation"
+  },
+  {
+    "record_id": "R03616",
+    "arxiv_id": "2611.11305",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Runtime intent-graph audit enforces least privilege on tool calls"
+  }
+]

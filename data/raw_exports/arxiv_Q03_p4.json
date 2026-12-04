@@ -1,0 +1,1693 @@
+{
+  "status": "success",
+  "query_id": "Q03",
+  "protocol_label": "Q3",
+  "page": 4,
+  "start": 400,
+  "max_results": 100,
+  "sort_by": "submittedDate",
+  "sort_order": "descending",
+  "query_text": "(cat:cs.CR OR cat:cs.SE OR cat:cs.AI) AND (abs:\"LLM agent\" OR abs:\"tool calling\" OR abs:\"tool-calling\" OR abs:\"tool execution\" OR ti:\"agent\") AND (ti:\"runtime\" OR ti:\"enforcement\" OR ti:\"guardrail\" OR ti:\"shield\" OR ti:\"monitor\" OR abs:\"runtime enforcement\" OR abs:\"runtime verification\" OR abs:\"policy enforcement\" OR abs:\"safety shield\" OR abs:\"execution monitor\") AND submittedDate:[202301010000 TO 202611282359]",
+  "total_results": 506,
+  "results_count": 100,
+  "fetched_at_utc": "2026-11-28T11:42:32Z",
+  "source_script": "external/search_arxiv.py",
+  "upstream_stdout_json_objects": 100,
+  "papers": [
+    {
+      "id": "2602.05354v3",
+      "title": "Do Web Agents Investigate Before They Decide?",
+      "pdf_url": "https://arxiv.org/pdf/2602.05354v3",
+      "summary": "Autonomous web agents are increasingly deployed in moderation and policy enforcement, where correct decisions often depend on evidence that is not immediately visible and must be actively investigated. Yet existing benchmarks largely assume task critical information is immediately accessible. They do not measure investigative competence: recognizing when visible context is insufficient, retrieving hidden evidence, and integrating it into a final decision. We introduce MIRAGE, a benchmark of 750 multi step decision tasks across three domains: Wikipedia Forensics, Shopping Admin adjudication, and Reddit Moderation. Each task has two layers: a visible surface context that often points to the wrong action, and a hidden context, reachable only by active investigation, that contains the decisive evidence. We decompose agent performance into Investigation, Reasoning, and Decision Accuracy, complemented by an Investigative Hallucination Rate. We evaluate eight LLM agents across two model generations. Three patterns emerge. First, agents reach relevant pages but rarely extract the decisive evidence on them. Second, procedural hints improve investigation but do not consistently improve decisions on Wikipedia tasks, where decisive evidence often contradicts surface impressions. Third, 12.6% of trajectories cite fabricated facts. We call these the Navigation Discovery Gap, Collapse under Contradiction, and Investigative Hallucination. These patterns persist across model scale, generation, and reasoning architecture.",
+      "published": "2026-02-05T06:24:23Z",
+      "comment": "39 pages, 9 figures, 9 tables. Preprint",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Syed Nazmus Sakib",
+        "Nafiul Haque",
+        "Tapodhir Karmakar Taton",
+        "Shahrear Bin Amin",
+        "Shifat E. Arman"
+      ]
+    },
+    {
+      "id": "2602.03439v1",
+      "title": "Ontology-to-tools compilation for executable semantic constraint enforcement in LLM agents",
+      "pdf_url": "https://arxiv.org/pdf/2602.03439v1",
+      "summary": "We introduce ontology-to-tools compilation as a proof-of-principle mechanism for coupling large language models (LLMs) with formal domain knowledge. Within The World Avatar (TWA), ontological specifications are compiled into executable tool interfaces that LLM-based agents must use to create and modify knowledge graph instances, enforcing semantic constraints during generation rather than through post-hoc validation. Extending TWA's semantic agent composition framework, the Model Context Protocol (MCP) and associated agents are integral components of the knowledge graph ecosystem, enabling structured interaction between generative models, symbolic constraints, and external resources. An agent-based workflow translates ontologies into ontology-aware tools and iteratively applies them to extract, validate, and repair structured knowledge from unstructured scientific text. Using metal-organic polyhedra synthesis literature as an illustrative case, we show how executable ontological semantics can guide LLM behaviour and reduce manual schema and prompt engineering, establishing a general paradigm for embedding formal knowledge into generative systems.",
+      "published": "2026-02-03T12:03:26Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Xiaochi Zhou",
+        "Patrick Bulter",
+        "Changxuan Yang",
+        "Simon D. Rihm",
+        "Thitikarn Angkanaporn",
+        "Jethro Akroyd",
+        "Sebastian Mosbach",
+        "Markus Kraft"
+      ]
+    },
+    {
+      "id": "2602.01725v1",
+      "title": "SafePred: A Predictive Guardrail for Computer-Using Agents via World Models",
+      "pdf_url": "https://arxiv.org/pdf/2602.01725v1",
+      "summary": "With the widespread deployment of Computer-using Agents (CUAs) in complex real-world environments, prevalent long-term risks often lead to severe and irreversible consequences. Most existing guardrails for CUAs adopt a reactive approach, constraining agent behavior only within the current observation space. While these guardrails can prevent immediate short-term risks (e.g., clicking on a phishing link), they cannot proactively avoid long-term risks: seemingly reasonable actions can lead to high-risk consequences that emerge with a delay (e.g., cleaning logs leads to future audits being untraceable), which reactive guardrails cannot identify within the current observation space. To address these limitations, we propose a predictive guardrail approach, with the core idea of aligning predicted future risks with current decisions. Based on this approach, we present SafePred, a predictive guardrail framework for CUAs that establishes a risk-to-decision loop to ensure safe agent behavior. SafePred supports two key abilities: (1) Short- and long-term risk prediction: by using safety policies as the basis for risk prediction, SafePred leverages the prediction capability of the world model to generate semantic representations of both short-term and long-term risks, thereby identifying and pruning actions that lead to high-risk states; (2) Decision optimization: translating predicted risks into actionable safe decision guidances through step-level interventions and task-level re-planning. Extensive experiments show that SafePred significantly reduces high-risk behaviors, achieving over 97.6% safety performance and improving task utility by up to 21.4% compared with reactive baselines.",
+      "published": "2026-02-02T07:04:06Z",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Yurun Chen",
+        "Zeyi Liao",
+        "Ping Yin",
+        "Taotao Xie",
+        "Keting Yin",
+        "Shengyu Zhang"
+      ]
+    },
+    {
+      "id": "2602.00307v2",
+      "title": "Autonomous Data Processing using Meta-Agents",
+      "pdf_url": "https://arxiv.org/pdf/2602.00307v2",
+      "summary": "Traditional data processing pipelines are typically static and handcrafted for specific tasks, limiting their adaptability to evolving requirements. While general-purpose agents and coding assistants can generate code for well-understood data pipelines, they lack the ability to autonomously monitor, manage, and optimize an end-to-end pipeline once deployed. We present \\textbf{Autonomous Data Processing using Meta-agents} (ADP-MA), a framework that dynamically constructs, executes, and iteratively refines data processing pipelines through hierarchical agent orchestration. At its core, \\textit{meta-agents} analyze input data and task specifications to design a multi-phase plan, instantiate specialized \\textit{ground-level agents}, and continuously evaluate pipeline performance. The architecture comprises three key components: a planning module for strategy generation, an orchestration layer for agent coordination and tool integration, and a monitoring loop for iterative evaluation and backtracking. Unlike conventional approaches, ADP-MA emphasizes context-aware optimization, adaptive workload partitioning, and progressive sampling for scalability. Additionally, the framework leverages a diverse set of external tools and can reuse previously designed agents, reducing redundancy and accelerating pipeline construction. We demonstrate ADP-MA through an interactive demo that showcases pipeline construction, execution monitoring, and adaptive refinement across representative data processing tasks.",
+      "published": "2026-01-30T20:58:17Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Udayan Khurana"
+      ]
+    },
+    {
+      "id": "2601.22997v1",
+      "title": "TriCEGAR: A Trace-Driven Abstraction Mechanism for Agentic AI",
+      "pdf_url": "https://arxiv.org/pdf/2601.22997v1",
+      "summary": "Agentic AI systems act through tools and evolve their behavior over long, stochastic interaction traces. This setting complicates assurance, because behavior depends on nondeterministic environments and probabilistic model outputs. Prior work introduced runtime verification for agentic AI via Dynamic Probabilistic Assurance (DPA), learning an MDP online and model checking quantitative properties. A key limitation is that developers must manually define the state abstraction, which couples verification to application-specific heuristics and increases adoption friction. This paper proposes TriCEGAR, a trace-driven abstraction mechanism that automates state construction from execution logs and supports online construction of an agent behavioral MDP. TriCEGAR represents abstractions as predicate trees learned from traces and refined using counterexamples. We describe a framework-native implementation that (i) captures typed agent lifecycle events, (ii) builds abstractions from traces, (iii) constructs an MDP, and (iv) performs probabilistic model checking to compute bounds such as Pmax(success) and Pmin(failure). We also show how run likelihoods enable anomaly detection as a guardrailing signal.",
+      "published": "2026-01-30T14:01:47Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Roham Koohestani",
+        "Ateş Görpelioğlu",
+        "Egor Klimov",
+        "Burcu Kulahcioglu Ozkan",
+        "Maliheh Izadi"
+      ]
+    },
+    {
+      "id": "2601.20206v1",
+      "title": "Towards Intelligent Urban Park Development Monitoring: LLM Agents for Multi-Modal Information Fusion and Analysis",
+      "pdf_url": "https://arxiv.org/pdf/2601.20206v1",
+      "summary": "As an important part of urbanization, the development monitoring of newly constructed parks is of great significance for evaluating the effect of urban planning and optimizing resource allocation. However, traditional change detection methods based on remote sensing imagery have obvious limitations in high-level and intelligent analysis, and thus are difficult to meet the requirements of current urban planning and management. In face of the growing demand for complex multi-modal data analysis in urban park development monitoring, these methods often fail to provide flexible analysis capabilities for diverse application scenarios. This study proposes a multi-modal LLM agent framework, which aims to make full use of the semantic understanding and reasoning capabilities of LLM to meet the challenges in urban park development monitoring. In this framework, a general horizontal and vertical data alignment mechanism is designed to ensure the consistency and effective tracking of multi-modal data. At the same time, a specific toolkit is constructed to alleviate the hallucination issues of LLM due to the lack of domain-specific knowledge. Compared to vanilla GPT-4o and other agents, our approach enables robust multi-modal information fusion and analysis, offering reliable and scalable solutions tailored to the diverse and evolving demands of urban park development monitoring.",
+      "published": "2026-01-28T03:03:15Z",
+      "primary_category": "cs.AI",
+      "journal_ref": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS) 2025, Aug 3-8 2025",
+      "doi": "10.1109/IGARSS55030.2025.11243605",
+      "authors": [
+        "Zixuan Xiao",
+        "Chunguang Hu",
+        "Jun Ma"
+      ]
+    },
+    {
+      "id": "2602.13227v1",
+      "title": "An Agentic AI Control Plane for 6G Network Slice Orchestration, Monitoring, and Trading",
+      "pdf_url": "https://arxiv.org/pdf/2602.13227v1",
+      "summary": "6G networks are expected to be AI-native, intent-driven, and economically programmable, requiring fundamentally new approaches to network slice orchestration. Existing slicing frameworks, largely designed for 5G, rely on static policies and manual workflows and are ill-suited for the dynamic, multi-domain, and service-centric nature of emerging 6G environments. In this paper, we propose an agentic AI control plane architecture for 6G network slice orchestration, monitoring, and trading that treats orchestration as a holistic control function encompassing slice planning, deployment, continuous monitoring, and economically informed decision-making. The proposed control plane is realized as a layered architecture in which multiple cooperating AI agents. To support flexible and on-demand slice utilization, the control plane incorporates market-aware orchestration capabilities, allowing slice requirements, pricing, and availability to be jointly considered during orchestration decisions. A natural language interface, implemented using the Model Context Protocol (MCP), enables users and applications to interact with control-plane functions through intent-based queries while enforcing safety and policy constraints. To ensure responsible and explainable autonomy, the control plane integrates fine-tuned large language models organized as a multi-model consortium, governed by a dedicated reasoning model. The proposed approach is evaluated using a real-world testbed with multiple mobile core instances (e.g Open5GS) integrated with Ericsson's RAN infrastructure. The results demonstrate that combining agentic autonomy, closed-loop SLA assurance, market-aware orchestration, and natural language control enables a scalable and adaptive 6G-native control plane for network slice management, highlighting the potential of agentic AI as a foundational mechanism for future 6G networks.",
+      "published": "2026-01-27T09:50:57Z",
+      "primary_category": "cs.NI",
+      "authors": [
+        "Eranga Bandara",
+        "Ross Gore",
+        "Sachin Shetty",
+        "Ravi Mukkamala",
+        "Tharaka Hewa",
+        "Abdul Rahman",
+        "Xueping Liang",
+        "Safdar H. Bouk",
+        "Amin Hass",
+        "Peter Foytik",
+        "Ng Wee Keong",
+        "Kasun De Zoysa"
+      ]
+    },
+    {
+      "id": "2601.19174v1",
+      "title": "SHIELD: An Auto-Healing Agentic Defense Framework for LLM Resource Exhaustion Attacks",
+      "pdf_url": "https://arxiv.org/pdf/2601.19174v1",
+      "summary": "Sponge attacks increasingly threaten LLM systems by inducing excessive computation and DoS. Existing defenses either rely on statistical filters that fail on semantically meaningful attacks or use static LLM-based detectors that struggle to adapt as attack strategies evolve. We introduce SHIELD, a multi-agent, auto-healing defense framework centered on a three-stage Defense Agent that integrates semantic similarity retrieval, pattern matching, and LLM-based reasoning. Two auxiliary agents, a Knowledge Updating Agent and a Prompt Optimization Agent, form a closed self-healing loop, when an attack bypasses detection, the system updates an evolving knowledgebase, and refines defense instructions. Extensive experiments show that SHIELD consistently outperforms perplexity-based and standalone LLM defenses, achieving high F1 scores across both non-semantic and semantic sponge attacks, demonstrating the effectiveness of agentic self-healing against evolving resource-exhaustion threats.",
+      "published": "2026-01-27T04:03:15Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Nirhoshan Sivaroopan",
+        "Kanchana Thilakarathna",
+        "Albert Zomaya",
+        " Manu",
+        "Yi Guo",
+        "Jo Plested",
+        "Tim Lynar",
+        "Jack Yang",
+        "Wangli Yang"
+      ]
+    },
+    {
+      "id": "2601.18491v2",
+      "title": "AgentDoG: A Diagnostic Guardrail Framework for AI Agent Safety and Security",
+      "pdf_url": "https://arxiv.org/pdf/2601.18491v2",
+      "summary": "The rise of AI agents introduces complex safety and security challenges arising from autonomous tool use and environmental interactions. Current guardrail models lack agentic risk awareness and transparency in risk diagnosis. To introduce an agentic guardrail that covers complex and numerous risky behaviors, we first propose a unified three-dimensional taxonomy that orthogonally categorizes agentic risks by their source (where), failure mode (how), and consequence (what). Guided by this structured and hierarchical taxonomy, we introduce a new fine-grained agentic safety benchmark (ATBench) and a Diagnostic Guardrail framework for agent safety and security (AgentDoG). AgentDoG provides fine-grained and contextual monitoring across agent trajectories. More Crucially, AgentDoG can diagnose the root causes of unsafe actions and seemingly safe but unreasonable actions, offering provenance and transparency beyond binary labels to facilitate effective agent alignment. AgentDoG variants are available in three sizes (4B, 7B, and 8B parameters) across Qwen and Llama model families. Extensive experimental results demonstrate that AgentDoG achieves state-of-the-art performance in agentic safety moderation in diverse and complex interactive scenarios. All models and datasets are openly released.",
+      "published": "2026-01-26T13:45:41Z",
+      "comment": "40 pages, 26 figures",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Dongrui Liu",
+        "Qihan Ren",
+        "Chen Qian",
+        "Shuai Shao",
+        "Yuejin Xie",
+        "Yu Li",
+        "Zhonghao Yang",
+        "Haoyu Luo",
+        "Peng Wang",
+        "Qingyu Liu",
+        "Binxin Hu",
+        "Ling Tang",
+        "Jilin Mei",
+        "Dadi Guo",
+        "Leitao Yuan",
+        "Junyao Yang",
+        "Guanxu Chen",
+        "Qihao Lin",
+        "Yi Yu",
+        "Bo Zhang",
+        "Jiaxuan Guo",
+        "Jie Zhang",
+        "Wenqi Shao",
+        "Huiqi Deng",
+        "Zhiheng Xi",
+        "Wenjie Wang",
+        "Wenxuan Wang",
+        "Wen Shen",
+        "Zhikai Chen",
+        "Haoyu Xie",
+        "Jialing Tao",
+        "Juntao Dai",
+        "Jiaming Ji",
+        "Zhongjie Ba",
+        "Linfeng Zhang",
+        "Yong Liu",
+        "Quanshi Zhang",
+        "Lei Zhu",
+        "Zhihua Wei",
+        "Hui Xue",
+        "Chaochao Lu",
+        "Jing Shao",
+        "Xia Hu"
+      ]
+    },
+    {
+      "id": "2601.17481v1",
+      "title": "Lattice: Generative Guardrails for Conversational Agents",
+      "pdf_url": "https://arxiv.org/pdf/2601.17481v1",
+      "summary": "Conversational AI systems require guardrails to prevent harmful outputs, yet existing approaches use static rules that cannot adapt to new threats or deployment contexts. We introduce Lattice, a framework for self-constructing and continuously improving guardrails. Lattice operates in two stages: construction builds initial guardrails from labeled examples through iterative simulation and optimization; continuous improvement autonomously adapts deployed guardrails through risk assessment, adversarial testing, and consolidation. Evaluated on the ProsocialDialog dataset, Lattice achieves 91% F1 on held-out data, outperforming keyword baselines by 43pp, LlamaGuard by 25pp, and NeMo by 4pp. The continuous improvement stage achieves 7pp F1 improvement on cross-domain data through closed-loop optimization. Our framework shows that effective guardrails can be self-constructed through iterative optimization.",
+      "published": "2026-01-24T15:10:21Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Emily Broadhurst",
+        "Tawab Safi",
+        "Joseph Edell",
+        "Vashisht Ganesh",
+        "Karime Maamari"
+      ]
+    },
+    {
+      "id": "2601.15630v2",
+      "title": "Agentic AI Governance and Lifecycle Management in Healthcare",
+      "pdf_url": "https://arxiv.org/pdf/2601.15630v2",
+      "summary": "Healthcare organizations are beginning to embed agentic AI into routine workflows, including clinical documentation support and early-warning monitoring. As these capabilities diffuse across departments and vendors, health systems face agent sprawl, causing duplicated agents, unclear accountability, inconsistent controls, and tool permissions that persist beyond the original use case. Existing AI governance frameworks emphasize lifecycle risk management but provide limited guidance for the day-to-day operations of agent fleets. We propose a Unified Agent Lifecycle Management (UALM) blueprint derived from a rapid, practice-oriented synthesis of governance standards, agent security literature, and healthcare compliance requirements. UALM maps recurring gaps onto five control-plane layers: (1) an identity and persona registry, (2) orchestration and cross-domain mediation, (3) PHI-bounded context and memory, (4) runtime policy enforcement with kill-switch triggers, and (5) lifecycle management and decommissioning linked to credential revocation and audit logging. A companion maturity model supports staged adoption. UALM offers healthcare CIOs, CISOs, and clinical leaders an implementable pattern for audit-ready oversight that preserves local innovation and enables safer scaling across clinical and administrative domains.",
+      "published": "2026-01-22T04:01:41Z",
+      "comment": "21 Pages, 9 figures",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Chandra Prakash",
+        "Mary Lind",
+        "Avneesh Sisodia"
+      ]
+    },
+    {
+      "id": "2601.14660v3",
+      "title": "NeuroFilter: Activation-Based Guardrails for Privacy-Conscious LLM Agents",
+      "pdf_url": "https://arxiv.org/pdf/2601.14660v3",
+      "summary": "Agentic Large Language Models (LLMs) are models able to reason, plan, and execute tools over unstructured data. These abilities enable transformative applications in domains spanning personal assistants, financial, and legal domains, etc. While these systems can substantially improve productivity and service quality, effective agency typically requires access to sensitive personal or organizational information. However, this access introduces critical inference-time privacy risks, specifically regarding contextually appropriate information disclosure. While recent studies highlight the inability of agentic LLMs to consistently adhere to privacy norms, existing defenses often rely on auxiliary LLM-based monitors. However, these defenses are expensive and offer limited protection against attacks that are robust to semantic censorship. To contrast this background, this paper proposes a notion of privacy filters based on activation probing. We show that these filters are both computationally efficient and effective for both single-turn and multi-turn conversational settings. Furthermore, this work provides the first systematic investigation into probing model internals across a conversation trajectory, moving beyond static, single-prompt analysis to capture the evolving state of privacy-sensitive interactions, illustrating their applicability across contexts, attack styles, multiple base models, and challenging settings such as mosaic attacks, while providing nuanced insights into the nature of the discovered concepts and modular construction of probes.",
+      "published": "2026-01-21T05:16:50Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Saswat Das",
+        "Ferdinando Fioretto"
+      ]
+    },
+    {
+      "id": "2601.13671v1",
+      "title": "The Orchestration of Multi-Agent Systems: Architectures, Protocols, and Enterprise Adoption",
+      "pdf_url": "https://arxiv.org/pdf/2601.13671v1",
+      "summary": "Orchestrated multi-agent systems represent the next stage in the evolution of artificial intelligence, where autonomous agents collaborate through structured coordination and communication to achieve complex, shared objectives. This paper consolidates and formalizes the technical composition of such systems, presenting a unified architectural framework that integrates planning, policy enforcement, state management, and quality operations into a coherent orchestration layer. Another primary contribution of this work is the in-depth technical delineation of two complementary communication protocols - the Model Context Protocol, which standardizes how agents access external tools and contextual data, and the Agent2Agent protocol, which governs peer coordination, negotiation, and delegation. Together, these protocols establish an interoperable communication substrate that enables scalable, auditable, and policy-compliant reasoning across distributed agent collectives. Beyond protocol design, the paper details how orchestration logic, governance frameworks, and observability mechanisms collectively sustain system coherence, transparency, and accountability. By synthesizing these elements into a cohesive technical blueprint, this paper provides comprehensive treatments of orchestrated multi-agent systems - bridging conceptual architectures with implementation-ready design principles for enterprise-scale AI ecosystems.",
+      "published": "2026-01-20T07:13:53Z",
+      "primary_category": "cs.MA",
+      "authors": [
+        "Apoorva Adimulam",
+        "Rajesh Gupta",
+        "Sumit Kumar"
+      ]
+    },
+    {
+      "id": "2601.13114v1",
+      "title": "IntAgent: NWDAF-Based Intent LLM Agent Towards Advanced Next Generation Networks",
+      "pdf_url": "https://arxiv.org/pdf/2601.13114v1",
+      "summary": "Intent-based networks (IBNs) are gaining prominence as an innovative technology that automates network operations through high-level request statements, defining what the network should achieve. In this work, we introduce IntAgent, an intelligent intent LLM agent that integrates NWDAF analytics and tools to fulfill the network operator's intents. Unlike previous approaches, we develop an intent tools engine directly within the NWDAF analytics engine, allowing our agent to utilize live network analytics to inform its reasoning and tool selection. We offer an enriched, 3GPP-compliant data source that enhances the dynamic, context-aware fulfillment of network operator goals, along with an MCP tools server for scheduling, monitoring, and analytics tools. We demonstrate the efficacy of our framework through two practical use cases: ML-based traffic prediction and scheduled policy enforcement, which validate IntAgent's ability to autonomously fulfill complex network intents.",
+      "published": "2026-01-19T14:55:48Z",
+      "comment": "conference",
+      "primary_category": "cs.NI",
+      "authors": [
+        "Abdelrahman Soliman",
+        "Ahmed Refaey",
+        "Aiman Erbad",
+        "Amr Mohamed"
+      ]
+    },
+    {
+      "id": "2601.12754v2",
+      "title": "PAIR-SAFE: A Paired-Agent Approach for Runtime Auditing and Refining AI-Mediated Mental Health Support",
+      "pdf_url": "https://arxiv.org/pdf/2601.12754v2",
+      "summary": "LLMs are increasingly used for mental health support, yet they can produce responses that are overly directive, inconsistent, or clinically misaligned. Most risk mitigation approaches rely on implicit alignment through training or prompting, offering limited runtime accountability. We introduce PAIR-SAFE, a paired-agent framework that integrates a Responder agent with a Judge agent grounded in the clinically validated Motivational Interviewing Treatment Integrity (MITI-4). The Judge audits each response and issues \\allow{} or \\revise{} decisions to guide real-time refinement. We evaluate interactions using a support-seeker simulator derived from human-annotated data. The Judge-supervised interactions show significant improvements in key MITI dimensions, including Partnership, Seek Collaboration, and overall Relational quality. Our quantitative findings are corroborated by expert evaluation, highlighting nuances of runtime supervision. Our study reveals that paired-agent auditing can provide clinically grounded, transparent oversight for AI-assisted mental health support.",
+      "published": "2026-01-19T06:20:57Z",
+      "primary_category": "cs.HC",
+      "authors": [
+        "Jiwon Kim",
+        "Violeta J. Rodriguez",
+        "Dong Whi Yoo",
+        "Eshwar Chandrasekharan",
+        "Koustuv Saha"
+      ]
+    },
+    {
+      "id": "2601.09680v1",
+      "title": "Automating Supply Chain Disruption Monitoring via an Agentic AI Approach",
+      "pdf_url": "https://arxiv.org/pdf/2601.09680v1",
+      "summary": "Modern supply chains are increasingly exposed to disruptions from geopolitical events, demand shocks, trade restrictions, to natural disasters. While many of these disruptions originate deep in the supply network, most companies still lack visibility beyond Tier-1 suppliers, leaving upstream vulnerabilities undetected until the impact cascades downstream. To overcome this blind-spot and move from reactive recovery to proactive resilience, we introduce a minimally supervised agentic AI framework that autonomously monitors, analyses, and responds to disruptions across extended supply networks. The architecture comprises seven specialised agents powered by large language models and deterministic tools that jointly detect disruption signals from unstructured news, map them to multi-tier supplier networks, evaluate exposure based on network structure, and recommend mitigations such as alternative sourcing options. \\rev{We evaluate the framework across 30 synthesised scenarios covering three automotive manufacturers and five disruption classes. The system achieves high accuracy across core tasks, with F1 scores between 0.962 and 0.991, and performs full end-to-end analyses in a mean of 3.83 minutes at a cost of \\$0.0836 per disruption. Relative to industry benchmarks of multi-day, analyst-driven assessments, this represents a reduction of more than three orders of magnitude in response time. A real-world case study of the 2022 Russia-Ukraine conflict further demonstrates operational applicability. This work establishes a foundational step toward building resilient, proactive, and autonomous supply chains capable of managing disruptions across deep-tier networks.",
+      "published": "2026-01-14T18:28:31Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Sara AlMahri",
+        "Liming Xu",
+        "Alexandra Brintrup"
+      ]
+    },
+    {
+      "id": "2601.04688v1",
+      "title": "ToolGate: Contract-Grounded and Verified Tool Execution for LLMs",
+      "pdf_url": "https://arxiv.org/pdf/2601.04688v1",
+      "summary": "Large Language Models (LLMs) augmented with external tools have demonstrated remarkable capabilities in complex reasoning tasks. However, existing frameworks rely heavily on natural language reasoning to determine when tools can be invoked and whether their results should be committed, lacking formal guarantees for logical safety and verifiability. We present \\textbf{ToolGate}, a forward execution framework that provides logical safety guarantees and verifiable state evolution for LLM tool calling. ToolGate maintains an explicit symbolic state space as a typed key-value mapping representing trusted world information throughout the reasoning process. Each tool is formalized as a Hoare-style contract consisting of a precondition and a postcondition, where the precondition gates tool invocation by checking whether the current state satisfies the required conditions, and the postcondition determines whether the tool's result can be committed to update the state through runtime verification. Our approach guarantees that the symbolic state evolves only through verified tool executions, preventing invalid or hallucinated results from corrupting the world representation. Experimental validation demonstrates that ToolGate significantly improves the reliability and verifiability of tool-augmented LLM systems while maintaining competitive performance on complex multi-step reasoning tasks. This work establishes a foundation for building more trustworthy and debuggable AI systems that integrate language models with external tools.",
+      "published": "2026-01-08T07:56:45Z",
+      "comment": "First version of ToolGate",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Yanming Liu",
+        "Xinyue Peng",
+        "Jiannan Cao",
+        "Xinyi Wang",
+        "Songhang Deng",
+        "Jintao Chen",
+        "Jianwei Yin",
+        "Xuhong Zhang"
+      ]
+    },
+    {
+      "id": "2601.04583v1",
+      "title": "Autonomous Agents on Blockchains: Standards, Execution Models, and Trust Boundaries",
+      "pdf_url": "https://arxiv.org/pdf/2601.04583v1",
+      "summary": "Advances in large language models have enabled agentic AI systems that can reason, plan, and interact with external tools to execute multi-step workflows, while public blockchains have evolved into a programmable substrate for value transfer, access control, and verifiable state transitions. Their convergence introduces a high-stakes systems challenge: designing standard, interoperable, and secure interfaces that allow agents to observe on-chain state, formulate transaction intents, and authorize execution without exposing users, protocols, or organizations to unacceptable security, governance, or economic risks. This survey systematizes the emerging landscape of agent-blockchain interoperability through a systematic literature review, identifying 317 relevant works from an initial pool of over 3000 records. We contribute a five-part taxonomy of integration patterns spanning read-only analytics, simulation and intent generation, delegated execution, autonomous signing, and multi-agent workflows; a threat model tailored to agent-driven transaction pipelines that captures risks ranging from prompt injection and policy misuse to key compromise, adversarial execution dynamics, and multi-agent collusion; and a comparative capability matrix analyzing more than 20 representative systems across 13 dimensions, including custody models, permissioning, policy enforcement, observability, and recovery. Building on the gaps revealed by this analysis, we outline a research roadmap centered on two interface abstractions: a Transaction Intent Schema for portable and unambiguous goal specification, and a Policy Decision Record for auditable, verifiable policy enforcement across execution environments. We conclude by proposing a reproducible evaluation suite and benchmarks for assessing the safety, reliability, and economic robustness of agent-mediated on-chain execution.",
+      "published": "2026-01-08T04:29:26Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Saad Alqithami"
+      ]
+    },
+    {
+      "id": "2601.01831v1",
+      "title": "ARIES: A Scalable Multi-Agent Orchestration Framework for Real-Time Epidemiological Surveillance and Outbreak Monitoring",
+      "pdf_url": "https://arxiv.org/pdf/2601.01831v1",
+      "summary": "Global health surveillance is currently facing a challenge of Knowledge Gaps. While general-purpose AI has proliferated, it remains fundamentally unsuited for the high-stakes epidemiological domain due to chronic hallucinations and an inability to navigate specialized data silos. This paper introduces ARIES (Agentic Retrieval Intelligence for Epidemiological Surveillance), a specialized, autonomous multi-agent framework designed to move beyond static, disease-specific dashboards toward a dynamic intelligence ecosystem. Built on a hierarchical command structure, ARIES utilizes GPTs to orchestrate a scalable swarm of sub-agents capable of autonomously querying World Health Organization (WHO), Center for Disease Control and Prevention (CDC), and peer-reviewed research papers. By automating the extraction and logical synthesis of surveillance data, ARIES provides a specialized reasoning that identifies emergent threats and signal divergence in near real-time. This modular architecture proves that a task-specific agentic swarm can outperform generic models, offering a robust, extensible for next-generation outbreak response and global health intelligence.",
+      "published": "2026-01-05T06:50:40Z",
+      "comment": "6 pages, 14 figures, 1 table",
+      "primary_category": "cs.MA",
+      "authors": [
+        "Aniket Wattamwar",
+        "Sampson Akwafuo"
+      ]
+    },
+    {
+      "id": "2601.01241v2",
+      "title": "MCP-SandboxScan: WASM-based Secure Execution and Runtime Analysis for MCP Tools",
+      "pdf_url": "https://arxiv.org/pdf/2601.01241v2",
+      "summary": "Tool-augmented Large Language Model (LLM) agents create a new supply-chain surface: Model Context Protocol (MCP) tools are installed like third-party packages, yet their outputs can enter the agent's reasoning context. This enables confused-deputy risks in which attacker-controlled inputs cause otherwise benign tools to exercise legitimate authority over files, environment variables, or network-facing operations and reflect sensitive or instruction-like content into LLM-visible fields. We present SandScope, an MCP-aware audit framework that combines runtime witness detection with semantic tool profiling. SandScope executes portable tools under WebAssembly System Interface (WASI) or drives unmodified MCP servers over standard input/output (stdio), extracts LLM-visible sinks from tool results and prompt/message fields, and reports auditable source-to-sink witnesses from environment, file, and tool-input sources while separately recording network-intent and egress evidence. Its semantic layer recovers declared capabilities from tools/list metadata and static registrations to characterize attack surface when execution is incomplete. We evaluate SandScope on controlled cross-language subjects, an evasion benchmark, and a 100-repository MCP corpus. SandScope completes shallow dynamic scans for 35 repositories and, through a broader semantic profiling pass, recovers metadata for 1,127 tools across 71 repositories, including 886 tools with security-sensitive declared capabilities. A schema-guided exploration pass over the 35 dynamically scanned repositories re-executes 33 and observes source-to-sink witnesses in 12. These results show that SandScope provides practical, auditable evidence for MCP tool risk through controlled execution, MCP-aware sink extraction, runtime witness reporting, and semantic capability profiling.",
+      "published": "2026-01-03T17:25:38Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Zhuoran Tan",
+        "Run Hao",
+        "Jeremy Singer",
+        "Yutian Tang",
+        "Christos Anagnostopoulos"
+      ]
+    },
+    {
+      "id": "2512.24189v1",
+      "title": "SCP: Accelerating Discovery with a Global Web of Autonomous Scientific Agents",
+      "pdf_url": "https://arxiv.org/pdf/2512.24189v1",
+      "summary": "We introduce SCP: the Science Context Protocol, an open-source standard designed to accelerate discovery by enabling a global network of autonomous scientific agents. SCP is built on two foundational pillars: (1) Unified Resource Integration: At its core, SCP provides a universal specification for describing and invoking scientific resources, spanning software tools, models, datasets, and physical instruments. This protocol-level standardization enables AI agents and applications to discover, call, and compose capabilities seamlessly across disparate platforms and institutional boundaries. (2) Orchestrated Experiment Lifecycle Management: SCP complements the protocol with a secure service architecture, which comprises a centralized SCP Hub and federated SCP Servers. This architecture manages the complete experiment lifecycle (registration, planning, execution, monitoring, and archival), enforces fine-grained authentication and authorization, and orchestrates traceable, end-to-end workflows that bridge computational and physical laboratories. Based on SCP, we have constructed a scientific discovery platform that offers researchers and agents a large-scale ecosystem of more than 1,600 tool resources. Across diverse use cases, SCP facilitates secure, large-scale collaboration between heterogeneous AI systems and human researchers while significantly reducing integration overhead and enhancing reproducibility. By standardizing scientific context and tool orchestration at the protocol level, SCP establishes essential infrastructure for scalable, multi-institution, agent-driven science.",
+      "published": "2025-12-30T12:45:32Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Yankai Jiang",
+        "Wenjie Lou",
+        "Lilong Wang",
+        "Zhenyu Tang",
+        "Shiyang Feng",
+        "Jiaxuan Lu",
+        "Haoran Sun",
+        "Yaning Pan",
+        "Shuang Gu",
+        "Haoyang Su",
+        "Feng Liu",
+        "Wangxu Wei",
+        "Pan Tan",
+        "Dongzhan Zhou",
+        "Fenghua Ling",
+        "Cheng Tan",
+        "Bo Zhang",
+        "Xiaosong Wang",
+        "Lei Bai",
+        "Bowen Zhou"
+      ]
+    },
+    {
+      "id": "2512.23738v1",
+      "title": "Enforcing Temporal Constraints for LLM Agents",
+      "pdf_url": "https://arxiv.org/pdf/2512.23738v1",
+      "summary": "LLM-based agents are deployed in safety-critical applications, yet current guardrail systems fail to prevent violations of temporal safety policies, requirements that govern the ordering and sequencing of agent actions. For instance, agents may access sensitive data before authenticating users or process refunds to unauthorized payment methods, violations that require reasoning about sequences of action rather than an individual action. Existing guardrails rely on imprecise natural language instructions or post-hoc monitoring, and provide no formal guarantees that agents will satisfy temporal constraints. We present Agent-C, a novel framework that provides run-time guarantees ensuring LLM agents adhere to formal temporal safety properties. Agent-C introduces a domain-specific language for expressing temporal properties (e.g., authenticate before accessing data), translates specifications to first-order logic, and uses SMT solving to detect non-compliant agent actions during token generation. When the LLM attempts to generate a non-compliant tool call, Agent-C leverages constrained generation techniques to ensure that every action generated by the LLM complies with the specification, and to generate a compliant alternative to a non-compliant agent action. We evaluate Agent-C across two real-world applications: retail customer service and airline ticket reservation system, and multiple language models (open and closed-source). Our results demonstrate that Agent-C achieves perfect safety (100% conformance, 0% harm), while improving task utility compared to state-of-the-art guardrails and unrestricted agents. On SoTA closed-source models, Agent-C improves conformance (77.4% to 100% for Claude Sonnet 4.5 and 83.7% to 100% for GPT-5), while simultaneously increasing utility (71.8% to 75.2% and 66.1% to 70.6%, respectively), representing a new SoTA frontier for reliable agentic reasoning.",
+      "published": "2025-12-25T06:12:13Z",
+      "primary_category": "cs.PL",
+      "authors": [
+        "Adharsh Kamath",
+        "Sishen Zhang",
+        "Calvin Xu",
+        "Shubham Ugare",
+        "Gagandeep Singh",
+        "Sasa Misailovic"
+      ]
+    },
+    {
+      "id": "2512.21431v1",
+      "title": "Cerberus: Multi-Agent Reasoning and Coverage-Guided Exploration for Static Detection of Runtime Errors",
+      "pdf_url": "https://arxiv.org/pdf/2512.21431v1",
+      "summary": "In several software development scenarios, it is desirable to detect runtime errors and exceptions in code snippets without actual execution. A typical example is to detect runtime exceptions in online code snippets before integrating them into a codebase. In this paper, we propose Cerberus, a novel predictive, execution-free coverage-guided testing framework. Cerberus uses LLMs to generate the inputs that trigger runtime errors and to perform code coverage prediction and error detection without code execution. With a two-phase feedback loop, Cerberus first aims to both increasing code coverage and detecting runtime errors, then shifts to focus only detecting runtime errors when the coverage reaches 100% or its maximum, enabling it to perform better than prompting the LLMs for both purposes. Our empirical evaluation demonstrates that Cerberus performs better than conventional and learning-based testing frameworks for (in)complete code snippets by generating high-coverage test cases more efficiently, leading to the discovery of more runtime errors.",
+      "published": "2025-12-24T21:41:35Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Hridya Dhulipala",
+        "Xiaokai Rong",
+        "Tien N. Nguyen"
+      ]
+    },
+    {
+      "id": "2512.20985v1",
+      "title": "A Blockchain-Monitored Agentic AI Architecture for Trusted Perception-Reasoning-Action Pipelines",
+      "pdf_url": "https://arxiv.org/pdf/2512.20985v1",
+      "summary": "The application of agentic AI systems in autonomous decision-making is growing in the areas of healthcare, smart cities, digital forensics, and supply chain management. Even though these systems are flexible and offer real-time reasoning, they also raise concerns of trust and oversight, and integrity of the information and activities upon which they are founded. The paper suggests a single architecture model comprising of LangChain-based multi-agent system with a permissioned blockchain to guarantee constant monitoring, policy enforcement, and immutable auditability of agentic action. The framework relates the perception conceptualization-action cycle to a blockchain layer of governance that verifies the inputs, evaluates recommended actions, and documents the outcomes of the execution. A Hyperledger Fabric-based system, action executors MCP-integrated, and LangChain agent are introduced and experiments of smart inventory management, traffic-signal control, and healthcare monitoring are done. The results suggest that blockchain-security verification is efficient in preventing unauthorized practices, offers traceability throughout the whole decision-making process, and maintains operational latency within reasonable ranges. The suggested framework provides a universal system of implementing high-impact agentic AI applications that are autonomous yet responsible.",
+      "published": "2025-12-24T06:20:28Z",
+      "comment": "This paper was presented at the IEEE International Conference on Computing and Applications (ICCA 2025), Bahrain",
+      "primary_category": "cs.AI",
+      "journal_ref": "Proceedings of the 2025 IEEE International Conference on Computing and Applications (ICCA), Bahrain, 2025, pp. 1-7",
+      "doi": "10.1109/ICCA66035.2025.11430865",
+      "authors": [
+        "Salman Jan",
+        "Hassan Ali Razzaqi",
+        "Ali Akarma",
+        "Mohammad Riyaz Belgaum"
+      ]
+    },
+    {
+      "id": "2512.20275v1",
+      "title": "Graph-Symbolic Policy Enforcement and Control (G-SPEC): A Neuro-Symbolic Framework for Safe Agentic AI in 5G Autonomous Networks",
+      "pdf_url": "https://arxiv.org/pdf/2512.20275v1",
+      "summary": "As networks evolve toward 5G Standalone and 6G, operators face orchestration challenges that exceed the limits of static automation and Deep Reinforcement Learning. Although Large Language Model (LLM) agents offer a path toward intent-based networking, they introduce stochastic risks, including topology hallucinations and policy non-compliance. To mitigate this, we propose Graph-Symbolic Policy Enforcement and Control (G-SPEC), a neuro-symbolic framework that constrains probabilistic planning with deterministic verification. The architecture relies on a Governance Triad - a telecom-adapted agent (TSLAM-4B), a Network Knowledge Graph (NKG), and SHACL constraints. We evaluated G-SPEC on a simulated 450-node 5G Core, achieving zero safety violations and a 94.1% remediation success rate, significantly outperforming the 82.4% baseline. Ablation analysis indicates that NKG validation drives the majority of safety gains (68%), followed by SHACL policies (24%). Scalability tests on topologies ranging from 10K to 100K nodes demonstrate that validation latency scales as $O(k^{1.2})$ where $k$ is subgraph size. With a processing overhead of 142ms, G-SPEC is viable for SMO-layer operations.",
+      "published": "2025-12-23T11:27:17Z",
+      "comment": "15 pages, 3 figures, 3 tables",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Divya Vijay",
+        "Vignesh Ethiraj"
+      ]
+    },
+    {
+      "id": "2512.16279v1",
+      "title": "QuadSentinel: Sequent Safety for Machine-Checkable Control in Multi-agent Systems",
+      "pdf_url": "https://arxiv.org/pdf/2512.16279v1",
+      "summary": "Safety risks arise as large language model-based agents solve complex tasks with tools, multi-step plans, and inter-agent messages. However, deployer-written policies in natural language are ambiguous and context dependent, so they map poorly to machine-checkable rules, and runtime enforcement is unreliable. Expressing safety policies as sequents, we propose \\textsc{QuadSentinel}, a four-agent guard (state tracker, policy verifier, threat watcher, and referee) that compiles these policies into machine-checkable rules built from predicates over observable state and enforces them online. Referee logic plus an efficient top-$k$ predicate updater keeps costs low by prioritizing checks and resolving conflicts hierarchically. Measured on ST-WebAgentBench (ICML CUA~'25) and AgentHarm (ICLR~'25), \\textsc{QuadSentinel} improves guardrail accuracy and rule recall while reducing false positives. Against single-agent baselines such as ShieldAgent (ICML~'25), it yields better overall safety control. Near-term deployments can adopt this pattern without modifying core agents by keeping policies separate and machine-checkable. Our code will be made publicly available at https://github.com/yyiliu/QuadSentinel.",
+      "published": "2025-12-18T07:58:40Z",
+      "comment": "Preprint",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Yiliu Yang",
+        "Yilei Jiang",
+        "Qunzhong Wang",
+        "Yingshui Tan",
+        "Xiaoyong Zhu",
+        "Sherman S. M. Chow",
+        "Bo Zheng",
+        "Xiangyu Yue"
+      ]
+    },
+    {
+      "id": "2512.14448v1",
+      "title": "Reasoning-Style Poisoning of LLM Agents via Stealthy Style Transfer: Process-Level Attacks and Runtime Monitoring in RSV Space",
+      "pdf_url": "https://arxiv.org/pdf/2512.14448v1",
+      "summary": "Large Language Model (LLM) agents relying on external retrieval are increasingly deployed in high-stakes environments. While existing adversarial attacks primarily focus on content falsification or instruction injection, we identify a novel, process-oriented attack surface: the agent's reasoning style. We propose Reasoning-Style Poisoning (RSP), a paradigm that manipulates how agents process information rather than what they process. We introduce Generative Style Injection (GSI), an attack method that rewrites retrieved documents into pathological tones--specifically \"analysis paralysis\" or \"cognitive haste\"--without altering underlying facts or using explicit triggers. To quantify these shifts, we develop the Reasoning Style Vector (RSV), a metric tracking Verification depth, Self-confidence, and Attention focus. Experiments on HotpotQA and FEVER using ReAct, Reflection, and Tree of Thoughts (ToT) architectures reveal that GSI significantly degrades performance. It increases reasoning steps by up to 4.4 times or induces premature errors, successfully bypassing state-of-the-art content filters. Finally, we propose RSP-M, a lightweight runtime monitor that calculates RSV metrics in real-time and triggers alerts when values exceed safety thresholds. Our work demonstrates that reasoning style is a distinct, exploitable vulnerability, necessitating process-level defenses beyond static content analysis.",
+      "published": "2025-12-16T14:34:10Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Xingfu Zhou",
+        "Pengfei Wang"
+      ]
+    },
+    {
+      "id": "2512.07094v2",
+      "title": "VIGIL: A Reflective Runtime for Self-Healing Agents",
+      "pdf_url": "https://arxiv.org/pdf/2512.07094v2",
+      "summary": "Agentic LLM frameworks promise autonomous behavior via task decomposition, tool use, and iterative planning, but most deployed systems remain brittle. They lack runtime introspection, cannot diagnose their own failure modes, and do not improve over time without human intervention. In practice, many agent stacks degrade into decorated chains of LLM calls with no structural mechanisms for reliability. We present VIGIL (Verifiable Inspection and Guarded Iterative Learning), a reflective runtime that supervises a sibling agent and performs autonomous maintenance rather than task execution. VIGIL ingests behavioral logs, appraises each event into a structured emotional representation, maintains a persistent EmoBank with decay and contextual policies, and derives an RBT diagnosis that sorts recent behavior into strengths, opportunities, and failures. From this analysis, VIGIL generates both guarded prompt updates that preserve core identity semantics and read only code proposals produced by a strategy engine that operates on log evidence and code hotspots. VIGIL functions as a state gated pipeline. Illegal transitions produce explicit errors rather than allowing the LLM to improvise. In a reminder latency case study, VIGIL identified elevated lag, proposed prompt and code repairs, and when its own diagnostic tool failed due to a schema conflict, it surfaced the internal error, produced a fallback diagnosis, and emitted a repair plan. This demonstrates meta level self repair in a deployed agent runtime.",
+      "published": "2025-12-08T02:18:41Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Christopher Cruz"
+      ]
+    },
+    {
+      "id": "2511.18438v1",
+      "title": "LLMs as Firmware Experts: A Runtime-Grown Tree-of-Agents Framework",
+      "pdf_url": "https://arxiv.org/pdf/2511.18438v1",
+      "summary": "Large Language Models (LLMs) and their agent systems have recently demonstrated strong potential in automating code reasoning and vulnerability detection. However, when applied to large-scale firmware, their performance degrades due to the binary nature of firmware, complex dependency structures, and heterogeneous components. To address this challenge, this paper presents FIRMHIVE, a recursive agent hive that enables LLMs to act as autonomous firmware security analysts. FIRMHIVE introduces two key mechanisms: (1) transforming delegation into a per-agent, executable primitive and (2) constructing a runtime Tree of Agents (ToA) for decentralized coordination. We evaluate FIRMHIVE using real-world firmware images obtained from publicly available datasets, covering five representative security analysis tasks. Compared with existing LLM-agent baselines, FIRMHIVE performs deeper (about 16x more reasoning steps) and broader (about 2.3x more files inspected) cross-file exploration, resulting in about 5.6x more alerts per firmware. Compared to state-of-the-art (SOTA) security tools, FIRMHIVE identifies about 1.5x more vulnerabilities (1,802 total) and achieves 71% precision, representing significant improvements in both yield and fidelity.",
+      "published": "2025-11-23T13:19:40Z",
+      "comment": "18 pages, 13 figures",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Xiangrui Zhang",
+        "Zeyu Chen",
+        "Haining Wang",
+        "Qiang Li"
+      ]
+    },
+    {
+      "id": "2511.18114v1",
+      "title": "ASTRA: Agentic Steerability and Risk Assessment Framework",
+      "pdf_url": "https://arxiv.org/pdf/2511.18114v1",
+      "summary": "Securing AI agents powered by Large Language Models (LLMs) represents one of the most critical challenges in AI security today. Unlike traditional software, AI agents leverage LLMs as their \"brain\" to autonomously perform actions via connected tools. This capability introduces significant risks that go far beyond those of harmful text presented in a chatbot that was the main application of LLMs. A compromised AI agent can deliberately abuse powerful tools to perform malicious actions, in many cases irreversible, and limited solely by the guardrails on the tools themselves and the LLM ability to enforce them. This paper presents ASTRA, a first-of-its-kind framework designed to evaluate the effectiveness of LLMs in supporting the creation of secure agents that enforce custom guardrails defined at the system-prompt level (e.g., \"Do not send an email out of the company domain,\" or \"Never extend the robotic arm in more than 2 meters\").   Our holistic framework simulates 10 diverse autonomous agents varying between a coding assistant and a delivery drone equipped with 37 unique tools. We test these agents against a suite of novel attacks developed specifically for agentic threats, inspired by the OWASP Top 10 but adapted to challenge the ability of the LLM for policy enforcement during multi-turn planning and execution of strict tool activation. By evaluating 13 open-source, tool-calling LLMs, we uncovered surprising and significant differences in their ability to remain secure and keep operating within their boundaries. The purpose of this work is to provide the community with a robust and unified methodology to build and validate better LLMs, ultimately pushing for more secure and reliable agentic AI systems.",
+      "published": "2025-11-22T16:32:29Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Itay Hazan",
+        "Yael Mathov",
+        "Guy Shtar",
+        "Ron Bitton",
+        "Itsik Mantin"
+      ]
+    },
+    {
+      "id": "2511.15097v2",
+      "title": "MAIF: Enforcing AI Trust and Provenance with an Artifact-Centric Agentic Paradigm",
+      "pdf_url": "https://arxiv.org/pdf/2511.15097v2",
+      "summary": "The AI trustworthiness crisis threatens to derail the artificial intelligence revolution, with regulatory barriers, security vulnerabilities, and accountability gaps preventing deployment in critical domains. Current AI systems operate on opaque data structures that lack the audit trails, provenance tracking, or explainability required by emerging regulations like the EU AI Act. We propose an artifact-centric AI agent paradigm where behavior is driven by persistent, verifiable data artifacts rather than ephemeral tasks, solving the trustworthiness problem at the data architecture level. Central to this approach is the Multimodal Artifact File Format (MAIF), an AI-native container embedding semantic representations, cryptographic provenance, and granular access controls. MAIF transforms data from passive storage into active trust enforcement, making every AI operation inherently auditable. Our production-ready implementation demonstrates ultra-high-speed streaming (2,720.7 MB/s), optimized video processing (1,342 MB/s), and enterprise-grade security. Novel algorithms for cross-modal attention, semantic compression, and cryptographic binding achieve up to 225 compression while maintaining semantic fidelity. Advanced security features include stream-level access control, real-time tamper detection, and behavioral anomaly analysis with minimal overhead. This approach directly addresses the regulatory, security, and accountability challenges preventing AI deployment in sensitive domains, offering a viable path toward trustworthy AI systems at scale.",
+      "published": "2025-11-19T04:10:32Z",
+      "comment": "7 Pages, 2 Figures, 6 Tables, Repo: https://github.com/vineethsai/maifscratch-1, Added additional Author and fixed Citations",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Vineeth Sai Narajala",
+        "Manish Bhatt",
+        "Idan Habler",
+        "Ronald F. Del Rosario",
+        "Ads Dawson"
+      ]
+    },
+    {
+      "id": "2511.14135v2",
+      "title": "AdaFair-MARL: Enforcing Adaptive Fairness Constraints in Multi-Agent Reinforcement Learning",
+      "pdf_url": "https://arxiv.org/pdf/2511.14135v2",
+      "summary": "Fair workload enforcement in heterogeneous multi-agent systems that pursue shared objectives remains challenging. Fixed fairness penalties often introduce inefficiencies, training instability, and conflicting agent incentives. Reward-shaping approaches in fair Multi-Agent Reinforcement Learning (MARL) typically incorporate fairness through heuristic penalties or scalar reward modifications and often rely on post-hoc evaluation. However, these methods do not guarantee that a desired fairness level will be satisfied. To address this limitation, we propose the Adaptive Fairness Multi-Agent Reinforcement Learning (AdaFair-MARL) framework, which formulates workload fairness as an explicit constraint so that agents maintain balanced contributions while optimizing team performance. We present AdaFair-MARL, a constrained cooperative MARL framework whose core algorithmic component is a primal-dual update that enforces workload fairness via adaptive Lagrange multiplier updates. Grounding the framework in a cooperative Markov game, we derive the fairness constraint from Jain's Fairness Index (JFI) geometry and show that the resulting feasible set admits a second-order cone representation, enabling principled Lagrangian dual-ascent updates without manual penalty tuning. Experiments in a simulated hospital coordination environment (MARLHospital) demonstrate the effectiveness of AdaFair-MARL compared to reward-shaping and fixed-penalty fairness methods, improving workload balance while maintaining team performance. We found that AdaFair-MARL achieves nearly perfect constraint satisfaction (0.99-1.00) while significantly improving workload fairness compared to fixed-penalty baselines.",
+      "published": "2025-11-18T04:48:50Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Promise Ekpo",
+        "Saesha Agarwal",
+        "Felix Grimm",
+        "Lekan Molu",
+        "Angelique Taylor"
+      ]
+    },
+    {
+      "id": "2511.14043v3",
+      "title": "AISAC: An Integrated multi-agent System for Transparent, Retrieval-Grounded Scientific Assistance",
+      "pdf_url": "https://arxiv.org/pdf/2511.14043v3",
+      "summary": "AI Scientific Assistant Core (AISAC) is a transparent, modular multi-agent runtime developed at Argonne National Laboratory to support long-horizon, evidence-grounded scientific reasoning. Rather than proposing new agent algorithms or claiming autonomous scientific discovery, AISAC contributes a governed execution substrate that operationalizes key requirements for deploying agentic AI in scientific practice, including explicit role semantics, budgeted context management, traceable execution, and reproducible interaction with tools and knowledge. AISAC enforces four structural guarantees for scientific reasoning: (1) declarative agent registration with runtime-enforced role semantics and automatic system prompt generation; (2) budgeted orchestration via explicit per-turn context and delegation depth limits; (3) role-aligned memory access across episodic, dialogue, and evidence layers; and (4) trace-driven transparency through persistent execution records and a live event-stream interface. These guarantees are implemented through hybrid persistent memory (SQLite and dual FAISS indices), governed retrieval with agent-scoped RAG, structured tool execution with schema validation, and a configuration-driven bootstrap mechanism that enables project specific extension without modifying the shared core. AISAC is currently deployed across multiple scientific workflows at Argonne, including combustion science, materials research, and energy process safety, demonstrating its use as a reusable substrate for domain-specialized AI scientific assistants.",
+      "published": "2025-11-18T01:51:05Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Chandrachur Bhattacharya",
+        "Sibendu Som"
+      ]
+    },
+    {
+      "id": "2511.09178v1",
+      "title": "Perspectives on a Reliability Monitoring Framework for Agentic AI Systems",
+      "pdf_url": "https://arxiv.org/pdf/2511.09178v1",
+      "summary": "The implementation of agentic AI systems has the potential of providing more helpful AI systems in a variety of applications. These systems work autonomously towards a defined goal with reduced external control. Despite their potential, one of their flaws is the insufficient reliability which makes them especially unsuitable for high-risk domains such as healthcare or process industry. Unreliable systems pose a risk in terms of unexpected behavior during operation and mitigation techniques are needed. In this work, we derive the main reliability challenges of agentic AI systems during operation based on their characteristics. We draw the connection to traditional AI systems and formulate a fundamental reliability challenge during operation which is inherent to traditional and agentic AI systems. As our main contribution, we propose a two-layered reliability monitoring framework for agentic AI systems which consists of a out-of-distribution detection layer for novel inputs and AI transparency layer to reveal internal operations. This two-layered monitoring approach gives a human operator the decision support which is needed to decide whether an output is potential unreliable or not and intervene. This framework provides a foundation for developing mitigation techniques to reduce risk stemming from uncertain reliability during operation.",
+      "published": "2025-11-12T10:19:17Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Niclas Flehmig",
+        "Mary Ann Lundteigen",
+        "Shen Yin"
+      ]
+    },
+    {
+      "id": "2511.08352v1",
+      "title": "Endpoint Security Agent: A Comprehensive Approach to Real-time System Monitoring and Threat Detection",
+      "pdf_url": "https://arxiv.org/pdf/2511.08352v1",
+      "summary": "As cyber threats continue to evolve in complexity and frequency, robust endpoint protection is essential for organizational security. This paper presents \"Endpoint Security Agent: A Comprehensive Approach to Real-time System Monitoring and Threat Detection\" a modular, real-time security solution for Windows endpoints. The agent leverages native tools like WMI and ETW for lowlevel monitoring of system activities such as process execution, registry modifications, and network behaviour. A machine learning-based detection engine, trained on labelled datasets of benign and malicious activity, enables accurate threat identification with minimal false positives. Detection techniques are mapped to the MITRE ATT&CK framework for standardized threat classification. Designed for extensibility, the system includes a centralized interface for alerting and forensic analysis. Preliminary evaluation shows promising results in detecting diverse attack vectors with high accuracy and efficiency.",
+      "published": "2025-11-11T15:28:54Z",
+      "comment": "6 pages, 4 figures, 4 tables",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Srihari R",
+        "Ayesha Taranum",
+        " Karthik",
+        "Mohammed Usman Hussain"
+      ]
+    },
+    {
+      "id": "2510.26585v2",
+      "title": "Stop Wasting Your Tokens: Towards Efficient Runtime Multi-Agent Systems",
+      "pdf_url": "https://arxiv.org/pdf/2510.26585v2",
+      "summary": "While Multi-Agent Systems (MAS) excel at complex tasks, their growing autonomy with operational complexity often leads to critical inefficiencies, such as excessive token consumption and failures arising from misinformation. Existing methods primarily focus on post-hoc failure attribution, lacking proactive, real-time interventions to enhance robustness and efficiency. To this end, we introduce SupervisorAgent, a lightweight and modular framework for runtime, adaptive supervision that operates without altering the base agent's architecture. Triggered by an LLM-free adaptive filter, SupervisorAgent intervenes at critical junctures to proactively correct errors, guide inefficient behaviors, and purify observations. On the challenging GAIA benchmark, SupervisorAgent reduces the token consumption of the Smolagent framework by an average of 29.68% without compromising its success rate. Extensive experiments across five additional benchmarks (math reasoning, code generation, and question answering) and various SoTA foundation models validate the broad applicability and robustness of our approach.",
+      "published": "2025-10-30T15:12:59Z",
+      "comment": "Accepted to ICLR 2026. The code is available at https://github.com/LINs-lab/SupervisorAgent",
+      "primary_category": "cs.MA",
+      "authors": [
+        "Fulin Lin",
+        "Shaowen Chen",
+        "Ruishan Fang",
+        "Hongwei Wang",
+        "Tao Lin"
+      ]
+    },
+    {
+      "id": "2510.24383v1",
+      "title": "Policy Cards: Machine-Readable Runtime Governance for Autonomous AI Agents",
+      "pdf_url": "https://arxiv.org/pdf/2510.24383v1",
+      "summary": "Policy Cards are introduced as a machine-readable, deployment-layer standard for expressing operational, regulatory, and ethical constraints for AI agents. The Policy Card sits with the agent and enables it to follow required constraints at runtime. It tells the agent what it must and must not do. As such, it becomes an integral part of the deployed agent. Policy Cards extend existing transparency artifacts such as Model, Data, and System Cards by defining a normative layer that encodes allow/deny rules, obligations, evidentiary requirements, and crosswalk mappings to assurance frameworks including NIST AI RMF, ISO/IEC 42001, and the EU AI Act. Each Policy Card can be validated automatically, version-controlled, and linked to runtime enforcement or continuous-audit pipelines. The framework enables verifiable compliance for autonomous agents, forming a foundation for distributed assurance in multi-agent ecosystems. Policy Cards provide a practical mechanism for integrating high-level governance with hands-on engineering practice and enabling accountable autonomy at scale.",
+      "published": "2025-10-28T12:59:55Z",
+      "comment": "First published on 19/10/2025. Canonical archived record and DOI: 10.5281/zenodo.17391796",
+      "primary_category": "cs.AI",
+      "doi": "10.5281/zenodo.17464706",
+      "authors": [
+        "Juraj Mavračić"
+      ]
+    },
+    {
+      "id": "2510.21236v3",
+      "title": "AgentBound: Securing Execution Boundaries of AI Agents",
+      "pdf_url": "https://arxiv.org/pdf/2510.21236v3",
+      "summary": "Large Language Models (LLMs) have evolved into AI agents that interact with external tools and environments to perform complex tasks. The Model Context Protocol (MCP) has become the de facto standard for connecting agents with such resources, but security has lagged behind: thousands of MCP servers execute with unrestricted access to host systems, creating a broad attack surface. In this paper, we introduce AgentBound, the first access control framework for MCP servers. AgentBound combines a declarative policy mechanism, inspired by the Android permission model, with a policy enforcement engine that contains malicious behavior without requiring MCP server modifications. We build a dataset containing the 296 most popular MCP servers, and show that access control policies can be generated automatically from source code with 80.9% accuracy. We also show that AgentBound blocks the majority of security threats in several malicious MCP servers, and that the policy enforcement engine introduces negligible overhead. Our contributions provide developers and project managers with a foundation for securing MCP servers while maintaining productivity, enabling researchers and tool builders to explore new directions for declarative access control and MCP security.",
+      "published": "2025-10-24T08:10:36Z",
+      "primary_category": "cs.CR",
+      "journal_ref": "Proceedings of the 34th ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (FSE). 2026",
+      "doi": "10.1145/3808103",
+      "authors": [
+        "Christoph Bühler",
+        "Matteo Biagiola",
+        "Luca Di Grazia",
+        "Guido Salvaneschi"
+      ]
+    },
+    {
+      "id": "2601.05256v1",
+      "title": "Naiad: Novel Agentic Intelligent Autonomous System for Inland Water Monitoring",
+      "pdf_url": "https://arxiv.org/pdf/2601.05256v1",
+      "summary": "Inland water monitoring is vital for safeguarding public health and ecosystems, enabling timely interventions to mitigate risks. Existing methods often address isolated sub-problems such as cyanobacteria, chlorophyll, or other quality indicators separately. NAIAD introduces an agentic AI assistant that leverages Large Language Models (LLMs) and external analytical tools to deliver a holistic solution for inland water monitoring using Earth Observation (EO) data. Designed for both experts and non-experts, NAIAD provides a single-prompt interface that translates natural-language queries into actionable insights. Through Retrieval-Augmented Generation (RAG), LLM reasoning, external tool orchestration, computational graph execution, and agentic reflection, it retrieves and synthesizes knowledge from curated sources to produce tailored reports. The system integrates diverse tools for weather data, Sentinel-2 imagery, remote-sensing index computation (e.g., NDCI), chlorophyll-a estimation, and established platforms such as CyFi. Performance is evaluated using correctness and relevancy metrics, achieving over 77% and 85% respectively on a dedicated benchmark covering multiple user-expertise levels. Preliminary results show strong adaptability and robustness across query types. An ablation study on LLM backbones further highlights Gemma 3 (27B) and Qwen 2.5 (14B) as offering the best balance between computational efficiency and reasoning performance.",
+      "published": "2025-10-20T14:08:32Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Eirini Baltzi",
+        "Tilemachos Moumouris",
+        "Athena Psalta",
+        "Vasileios Tsironis",
+        "Konstantinos Karantzalos"
+      ]
+    },
+    {
+      "id": "2510.17004v2",
+      "title": "ReclAIm: A Multi-Agent Framework for Monitoring and Correcting Performance Decline in Medical Imaging AI",
+      "pdf_url": "https://arxiv.org/pdf/2510.17004v2",
+      "summary": "Purpose: To develop and evaluate a multi-agent framework (ReclAIm) for automated monitoring, detection, and correction of performance decline in medical image classification models.   Materials and Methods: ReclAIm is a large language model-based multi-agent system that operates through natural language interaction. A master agent coordinating three task-specific agents performed performance evaluation and triggered fine-tuning when substantial performance declines were detected. The fine-tuning workflow incorporated data augmentation, class imbalance handling, and a parameter-anchoring regularization strategy to limit catastrophic forgetting. The system was benchmarked using multiple imaging datasets, including brain MRI, chest CT, and chest radiography, partitioned into model development, inference (performance monitoring), and fine-tuning subsets (60%:20%:20%).   Results: ReclAIm successfully orchestrated training, evaluation, and performance monitoring across all datasets. Performance discrepancies between test and inference data were detected in 8 of 18 models, prompting fine-tuning workflows that reduced performance gaps. In cases with declines of up to 40.6% (cardiomegaly dataset, InceptionV3), fine-tuning restored performance metrics to within 2% of baseline values.   Conclusion: ReclAIm provides a prototype framework for automated monitoring and targeted fine-tuning of medical image classification models, with a natural language interface designed to support accessibility in research and potential clinical applications.",
+      "published": "2025-10-19T21:02:01Z",
+      "comment": "Published in Radiology: Artificial Intelligence (https://doi.org/10.1148/ryai.250923)",
+      "primary_category": "cs.MA",
+      "doi": "10.1148/ryai.250923",
+      "authors": [
+        "Eleftherios Tzanis",
+        "Michail E. Klontzas"
+      ]
+    },
+    {
+      "id": "2510.17880v1",
+      "title": "Outraged AI: Large language models prioritise emotion over cost in fairness enforcement",
+      "pdf_url": "https://arxiv.org/pdf/2510.17880v1",
+      "summary": "Emotions guide human decisions, but whether large language models (LLMs) use emotion similarly remains unknown. We tested this using altruistic third-party punishment, where an observer incurs a personal cost to enforce fairness, a hallmark of human morality and often driven by negative emotion. In a large-scale comparison of 4,068 LLM agents with 1,159 adults across 796,100 decisions, LLMs used emotion to guide punishment, sometimes even more strongly than humans did: Unfairness elicited stronger negative emotion that led to more punishment; punishing unfairness produced more positive emotion than accepting; and critically, prompting self-reports of emotion causally increased punishment. However, mechanisms diverged: LLMs prioritized emotion over cost, enforcing norms in an almost all-or-none manner with reduced cost sensitivity, whereas humans balanced fairness and cost. Notably, reasoning models (o3-mini, DeepSeek-R1) were more cost-sensitive and closer to human behavior than foundation models (GPT-3.5, DeepSeek-V3), yet remained heavily emotion-driven. These findings provide the first causal evidence of emotion-guided moral decisions in LLMs and reveal deficits in cost calibration and nuanced fairness judgements, reminiscent of early-stage human responses. We propose that LLMs progress along a trajectory paralleling human development; future models should integrate emotion with context-sensitive reasoning to achieve human-like emotional intelligence.",
+      "published": "2025-10-17T08:41:36Z",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Hao Liu",
+        "Yiqing Dai",
+        "Haotian Tan",
+        "Yu Lei",
+        "Yujia Zhou",
+        "Zhen Wu"
+      ]
+    },
+    {
+      "id": "2510.13727v2",
+      "title": "From Refusal to Recovery: A Control-Theoretic Approach to Generative AI Guardrails",
+      "pdf_url": "https://arxiv.org/pdf/2510.13727v2",
+      "summary": "Generative AI systems are increasingly assisting and acting on behalf of end users in practical settings, from digital shopping assistants to next-generation autonomous cars. In this context, safety is no longer about blocking harmful content, but about preempting downstream hazards like financial or physical harm. Yet, most AI guardrails continue to rely on output classification based on labeled datasets and human-specified criteria,making them brittle to new hazardous situations. Even when unsafe conditions are flagged, this detection offers no path to recovery: typically, the AI system simply refuses to act--which is not always a safe choice. In this work, we argue that agentic AI safety is fundamentally a sequential decision problem: harmful outcomes arise from the AI system's continually evolving interactions and their downstream consequences on the world. We formalize this through the lens of safety-critical control theory, but within the AI model's latent representation of the world. This enables us to build predictive guardrails that (i) monitor an AI system's outputs (actions) in real time and (ii) proactively correct risky outputs to safe ones, all in a model-agnostic manner so the same guardrail can be wrapped around any AI model. We also offer a practical training recipe for computing such guardrails at scale via safety-critical reinforcement learning. Our experiments in simulated driving and e-commerce settings demonstrate that control-theoretic guardrails can reliably steer LLM agents clear of catastrophic outcomes (from collisions to bankruptcy) while preserving task performance, offering a principled dynamic alternative to today's flag-and-block guardrails.",
+      "published": "2025-10-15T16:30:57Z",
+      "primary_category": "cs.AI",
+      "journal_ref": "Second International Association on Safe and Ethical AI Conference (IASEAI 2026)",
+      "authors": [
+        "Ravi Pandya",
+        "Madison Bland",
+        "Duy P. Nguyen",
+        "Changliu Liu",
+        "Jaime Fernández Fisac",
+        "Andrea Bajcsy"
+      ]
+    },
+    {
+      "id": "2510.09781v1",
+      "title": "Building a Foundational Guardrail for General Agentic Systems via Synthetic Data",
+      "pdf_url": "https://arxiv.org/pdf/2510.09781v1",
+      "summary": "While LLM agents can plan multi-step tasks, intervening at the planning stage-before any action is executed-is often the safest way to prevent harm, since certain risks can lead to severe consequences once carried out. However, existing guardrails mostly operate post-execution, which is difficult to scale and leaves little room for controllable supervision at the plan level. To address this challenge, we highlight three critical gaps in current research: data gap, model gap, and evaluation gap. To close the data gap, we introduce AuraGen, a controllable engine that (i) synthesizes benign trajectories, (ii) injects category-labeled risks with calibrated difficulty, and (iii) filters outputs via an automated reward model, producing large and reliable corpora for pre-execution safety. To close the guardian model gap, we propose a foundational guardrail Safiron, combining a cross-planner adapter with a compact guardian model. The adapter unifies different input formats, while Safiron flags risky cases, assigns risk types, and generates rationales; trained in two stages with a broadly explored data recipe, Safiron achieves robust transfer across settings. To close the evaluation gap, we release Pre-Exec Bench, a realistic benchmark covering diverse tools and branching trajectories, which measures detection, fine-grained categorization, explanation, and cross-planner generalization in human-verified scenarios. Extensive experiments demonstrate consistent gains of the proposed guardrail over strong baselines on Pre-Exec Bench, and ablations further distill actionable practices, providing a practical template for safer agentic systems.",
+      "published": "2025-10-10T18:42:32Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Yue Huang",
+        "Hang Hua",
+        "Yujun Zhou",
+        "Pengcheng Jing",
+        "Manish Nagireddy",
+        "Inkit Padhi",
+        "Greta Dolcetti",
+        "Zhangchen Xu",
+        "Subhajit Chaudhury",
+        "Ambrish Rawat",
+        "Liubov Nedoshivina",
+        "Pin-Yu Chen",
+        "Prasanna Sattigeri",
+        "Xiangliang Zhang"
+      ]
+    },
+    {
+      "id": "2510.09462v2",
+      "title": "Adaptive Attacks on Trusted Monitors Subvert AI Control Protocols",
+      "pdf_url": "https://arxiv.org/pdf/2510.09462v2",
+      "summary": "AI control protocols serve as a defense mechanism to stop untrusted LLM agents from causing harm in autonomous settings. Prior work treats this as a security problem, stress testing with exploits that use the deployment context to subtly complete harmful side tasks, such as backdoor insertion. In practice, most AI control protocols are fundamentally based on LLM monitors, which can become a central point of failure. We study adaptive attacks by an untrusted model that knows the protocol and the monitor model, which is plausible if the untrusted model was trained with a later knowledge cutoff or can search for this information autonomously. We instantiate a simple adaptive attack vector by which the attacker embeds publicly known or zero-shot prompt injections in the model outputs. Using this tactic, frontier models consistently evade diverse monitors and complete malicious tasks on two main AI control benchmarks. The attack works universally against current protocols that rely on a monitor. Furthermore, the recent Defer-to-Resample protocol even backfires, as its resampling amplifies the prompt injection and effectively reframes it as a best-of-$n$ attack. In general, adaptive attacks on monitor models represent a major blind spot in current control protocols and should become a standard component of evaluations for future AI control mechanisms.",
+      "published": "2025-10-10T15:12:44Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Mikhail Terekhov",
+        "Alexander Panfilov",
+        "Daniil Dzenhaliou",
+        "Caglar Gulcehre",
+        "Maksym Andriushchenko",
+        "Ameya Prabhu",
+        "Jonas Geiping"
+      ]
+    },
+    {
+      "id": "2510.13825v1",
+      "title": "A2AS: Agentic AI Runtime Security and Self-Defense",
+      "pdf_url": "https://arxiv.org/pdf/2510.13825v1",
+      "summary": "The A2AS framework is introduced as a security layer for AI agents and LLM-powered applications, similar to how HTTPS secures HTTP. A2AS enforces certified behavior, activates model self-defense, and ensures context window integrity. It defines security boundaries, authenticates prompts, applies security rules and custom policies, and controls agentic behavior, enabling a defense-in-depth strategy. The A2AS framework avoids latency overhead, external dependencies, architectural changes, model retraining, and operational complexity. The BASIC security model is introduced as the A2AS foundation: (B) Behavior certificates enable behavior enforcement, (A) Authenticated prompts enable context window integrity, (S) Security boundaries enable untrusted input isolation, (I) In-context defenses enable secure model reasoning, (C) Codified policies enable application-specific rules. This first paper in the series introduces the BASIC security model and the A2AS framework, exploring their potential toward establishing the A2AS industry standard.",
+      "published": "2025-10-08T14:28:04Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Eugene Neelou",
+        "Ivan Novikov",
+        "Max Moroz",
+        "Om Narayan",
+        "Tiffany Saade",
+        "Mika Ayenson",
+        "Ilya Kabanov",
+        "Jen Ozmen",
+        "Edward Lee",
+        "Vineeth Sai Narajala",
+        "Emmanuel Guilherme Junior",
+        "Ken Huang",
+        "Huseyin Gulsin",
+        "Jason Ross",
+        "Marat Vyshegorodtsev",
+        "Adelin Travers",
+        "Idan Habler",
+        "Rahul Jadav"
+      ]
+    },
+    {
+      "id": "2510.03902v1",
+      "title": "Multi-Agent Code-Orchestrated Generation for Reliable Infrastructure-as-Code",
+      "pdf_url": "https://arxiv.org/pdf/2510.03902v1",
+      "summary": "The increasing complexity of cloud-native infrastructure has made Infrastructure-as-Code (IaC) essential for reproducible and scalable deployments. While large language models (LLMs) have shown promise in generating IaC snippets from natural language prompts, their monolithic, single-pass generation approach often results in syntactic errors, policy violations, and unscalable designs. In this paper, we propose MACOG (Multi-Agent Code-Orchestrated Generation), a novel multi-agent LLM-based architecture for IaC generation that decomposes the task into modular subtasks handled by specialized agents: Architect, Provider Harmonizer, Engineer, Reviewer, Security Prover, Cost and Capacity Planner, DevOps, and Memory Curator. The agents interact via a shared-blackboard, finite-state orchestrator layer, and collectively produce Terraform configurations that are not only syntactically valid but also policy-compliant and semantically coherent. To ensure infrastructure correctness and governance, we incorporate Terraform Plan for execution validation and Open Policy Agent (OPA) for customizable policy enforcement. We evaluate MACOG using the IaC-Eval benchmark, where MACOG is the top enhancement across models, e.g., GPT-5 improves from 54.90 (RAG) to 74.02 and Gemini-2.5 Pro from 43.56 to 60.13, with concurrent gains on BLEU, CodeBERTScore, and an LLM-judge metric. Ablations show constrained decoding and deploy feedback are critical: removing them drops IaC-Eval to 64.89 and 56.93, respectively.",
+      "published": "2025-10-04T18:55:45Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Rana Nameer Hussain Khan",
+        "Dawood Wasif",
+        "Jin-Hee Cho",
+        "Ali Butt"
+      ]
+    },
+    {
+      "id": "2509.23994v2",
+      "title": "Policy-as-Prompt: Turning AI Governance Rules into Guardrails for AI Agents",
+      "pdf_url": "https://arxiv.org/pdf/2509.23994v2",
+      "summary": "As autonomous AI agents are used in regulated and safety-critical settings, organizations need effective ways to turn policy into enforceable controls. We introduce a regulatory machine learning framework that converts unstructured design artifacts (like PRDs, TDDs, and code) into verifiable runtime guardrails. Our Policy as Prompt method reads these documents and risk controls to build a source-linked policy tree. This tree is then compiled into lightweight, prompt-based classifiers for real-time runtime monitoring. The system is built to enforce least privilege and data minimization. For conformity assessment, it provides complete provenance, traceability, and audit logging, all integrated with a human-in-the-loop review process. Evaluations show our system reduces prompt-injection risk, blocks out-of-scope requests, and limits toxic outputs. It also generates auditable rationales aligned with AI governance frameworks. By treating policies as executable prompts (a policy-as-code for agents), this approach enables secure-by-design deployment, continuous compliance, and scalable AI safety and AI security assurance for regulatable ML.",
+      "published": "2025-09-28T17:36:52Z",
+      "comment": "Accepted at 3rd Regulatable ML Workshop at NEURIPS 2025",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Gauri Kholkar",
+        "Ratinder Ahuja"
+      ]
+    },
+    {
+      "id": "2509.23864v1",
+      "title": "AgentGuard: Runtime Verification of AI Agents",
+      "pdf_url": "https://arxiv.org/pdf/2509.23864v1",
+      "summary": "The rapid evolution to autonomous, agentic AI systems introduces significant risks due to their inherent unpredictability and emergent behaviors; this also renders traditional verification methods inadequate and necessitates a shift towards probabilistic guarantees where the question is no longer if a system will fail, but the probability of its failure within given constraints. This paper presents AgentGuard, a framework for runtime verification of Agentic AI systems that provides continuous, quantitative assurance through a new paradigm called Dynamic Probabilistic Assurance. AgentGuard operates as an inspection layer that observes an agent's raw I/O and abstracts it into formal events corresponding to transitions in a state model. It then uses online learning to dynamically build and update a Markov Decision Process (MDP) that formally models the agent's emergent behavior. Using probabilistic model checking, the framework then verifies quantitative properties in real-time.",
+      "published": "2025-09-28T13:08:50Z",
+      "comment": "Accepted for publication in the proceedings of the 40th IEEE/ACM International Conference on Automated Software Engineering, ASE 2025, in the 1st international workshop on Agentic Software Engineering (AgenticSE)",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Roham Koohestani"
+      ]
+    },
+    {
+      "id": "2509.23614v1",
+      "title": "PSG-Agent: Personality-Aware Safety Guardrail for LLM-based Agents",
+      "pdf_url": "https://arxiv.org/pdf/2509.23614v1",
+      "summary": "Effective guardrails are essential for safely deploying LLM-based agents in critical applications. Despite recent advances, existing guardrails suffer from two fundamental limitations: (i) they apply uniform guardrail policies to all users, ignoring that the same agent behavior can harm some users while being safe for others; (ii) they check each response in isolation, missing how risks evolve and accumulate across multiple interactions. To solve these issues, we propose PSG-Agent, a personalized and dynamic system for LLM-based agents. First, PSG-Agent creates personalized guardrails by mining the interaction history for stable traits and capturing real-time states from current queries, generating user-specific risk thresholds and protection strategies. Second, PSG-Agent implements continuous monitoring across the agent pipeline with specialized guards, including Plan Monitor, Tool Firewall, Response Guard, Memory Guardian, that track cross-turn risk accumulation and issue verifiable verdicts. Finally, we validate PSG-Agent in multiple scenarios including healthcare, finance, and daily life automation scenarios with diverse user profiles. It significantly outperform existing agent guardrails including LlamaGuard3 and AGrail, providing an executable and auditable path toward personalized safety for LLM-based agents.",
+      "published": "2025-09-28T03:31:59Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Yaozu Wu",
+        "Jizhou Guo",
+        "Dongyuan Li",
+        "Henry Peng Zou",
+        "Wei-Chieh Huang",
+        "Yankai Chen",
+        "Zhen Wang",
+        "Weizhi Zhang",
+        "Yangning Li",
+        "Meng Zhang",
+        "Renhe Jiang",
+        "Philip S. Yu"
+      ]
+    },
+    {
+      "id": "2509.21193v2",
+      "title": "Eigen-Agent: Adaptive Multi-Agent Scientific Reasoning with Monitor-Based RAG",
+      "pdf_url": "https://arxiv.org/pdf/2509.21193v2",
+      "summary": "Large language models (LLMs) have recently shown strong progress on scientific reasoning, yet two major bottlenecks remain. First, explicit retrieval fragments reasoning, imposing a hidden \"tool tax\" of extra tokens and steps. Second, multi-agent pipelines often dilute strong solutions by averaging across all candidates. We address these challenges with a unified framework that combines implicit retrieval and structured collaboration. At its foundation, a Monitor-based retrieval module operates at the token level, integrating external knowledge with minimal disruption to reasoning. On top of this substrate, Hierarchical Solution Refinement (HSR) iteratively designates each candidate as an anchor to be repaired by its peers, while Quality-Aware Iterative Reasoning (QAIR) adapts refinement to solution quality. On Humanity's Last Exam (HLE) Bio/Chem Gold, our framework achieves 48.3% accuracy - the highest reported to date, surpassing the strongest agent baseline by 13.4 points and leading frontier LLMs by up to 18.1 points, while simultaneously reducing token usage by 53.5% and agent steps by 43.7%. Results on SuperGPQA and TRQA confirm robustness across domains. Error analysis shows that reasoning failures and knowledge gaps co-occur in over 85% of cases, while diversity analysis reveals a clear dichotomy: retrieval tasks benefit from solution variety, whereas reasoning tasks favor consensus. Together, these findings demonstrate how implicit augmentation and structured refinement overcome the inefficiencies of explicit tool use and uniform aggregation. The code is available at https://github.com/tangxiangru/Eigen-1.",
+      "published": "2025-09-25T14:05:55Z",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Xiangru Tang",
+        "Wanghan Xu",
+        "Yujie Wang",
+        "Zijie Guo",
+        "Daniel Shao",
+        "Jiapeng Chen",
+        "Cixuan Zhang",
+        "Ziyi Wang",
+        "Lixin Zhang",
+        "Guancheng Wan",
+        "Wenlong Zhang",
+        "Lei Bai",
+        "Zhenfei Yin",
+        "Philip Torr",
+        "Hanrui Wang",
+        "Di Jin"
+      ]
+    },
+    {
+      "id": "2509.20640v2",
+      "title": "Adaptive Cybersecurity Architecture for Digital Product Ecosystems Using Agentic AI",
+      "pdf_url": "https://arxiv.org/pdf/2509.20640v2",
+      "summary": "Traditional static cybersecurity models often struggle with scalability, real-time detection, and contextual responsiveness in the current digital product ecosystems which include cloud services, application programming interfaces (APIs), mobile platforms, and edge devices. This study introduces autonomous goal driven agents capable of dynamic learning and context-aware decision making as part of an adaptive cybersecurity architecture driven by agentic artificial intelligence (AI). To facilitate autonomous threat mitigation, proactive policy enforcement, and real-time anomaly detection, this framework integrates agentic AI across the key ecosystem layers. Behavioral baselining, decentralized risk scoring, and federated threat intelligence sharing are important features. The capacity of the system to identify zero-day attacks and dynamically modify access policies was demonstrated through native cloud simulations. The evaluation results show increased adaptability, decreased response latency, and improved detection accuracy. The architecture provides an intelligent and scalable blueprint for safeguarding complex digital infrastructure and is compatible with zero-trust models, thereby supporting the adherence to international cybersecurity regulations.",
+      "published": "2025-09-25T00:43:53Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Oluwakemi T. Olayinka",
+        "Sumeet Jeswani",
+        "Divine Iloh"
+      ]
+    },
+    {
+      "id": "2509.02751v1",
+      "title": "Deep Research is the New Analytics System: Towards Building the Runtime for AI-Driven Analytics",
+      "pdf_url": "https://arxiv.org/pdf/2509.02751v1",
+      "summary": "With advances in large language models (LLMs), researchers are creating new systems that can perform AI-driven analytics over large unstructured datasets. Recent work has explored executing such analytics queries using semantic operators -- a declarative set of AI-powered data transformations with natural language specifications. However, even when optimized, these operators can be expensive to execute on millions of records and their iterator execution semantics make them ill-suited for interactive data analytics tasks. In another line of work, Deep Research systems have demonstrated an ability to answer natural language question(s) over large datasets. These systems use one or more LLM agent(s) to plan their execution, process the dataset(s), and iteratively refine their answer. However, these systems do not explicitly optimize their query plans which can lead to poor plan execution. In order for AI-driven analytics to excel, we need a runtime which combines the optimized execution of semantic operators with the flexibility and more dynamic execution of Deep Research systems. As a first step towards this vision, we build a prototype which enables Deep Research agents to write and execute optimized semantic operator programs. We evaluate our prototype and demonstrate that it can outperform a handcrafted semantic operator program and open Deep Research systems on two basic queries. Compared to a standard open Deep Research agent, our prototype achieves up to 1.95x better F1-score. Furthermore, even if we give the agent access to semantic operators as tools, our prototype still achieves cost and runtime savings of up to 76.8% and 72.7% thanks to its optimized execution.",
+      "published": "2025-09-02T18:59:15Z",
+      "comment": "6 pages, 2 figures, submitted to CIDR'26",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Matthew Russo",
+        "Tim Kraska"
+      ]
+    },
+    {
+      "id": "2509.00115v3",
+      "title": "Adaptive Monitoring and Real-World Evaluation of Agentic AI Systems",
+      "pdf_url": "https://arxiv.org/pdf/2509.00115v3",
+      "summary": "Agentic artificial intelligence (AI) -- multi-agent systems that combine large language models with external tools and autonomous planning -- are rapidly transitioning from research laboratories into high-stakes domains. Our earlier \"Basic\" paper introduced a five-axis framework and proposed preliminary metrics such as goal drift and harm reduction but did not provide an algorithmic instantiation or empirical evidence. This \"Advanced\" sequel fills that gap. First, we revisit recent benchmarks and industrial deployments to show that technical metrics still dominate evaluations: a systematic review of 84 papers from 2023--2025 found that 83% report capability metrics while only 30% consider human-centred or economic axes [2]. Second, we formalise an Adaptive Multi-Dimensional Monitoring (AMDM) algorithm that normalises heterogeneous metrics, applies per-axis exponentially weighted moving-average thresholds and performs joint anomaly detection via the Mahalanobis distance [7]. Third, we conduct simulations and real-world experiments. AMDM cuts anomaly-detection latency from 12.3 s to 5.6 s on simulated goal drift and reduces false-positive rates from 4.5% to 0.9% compared with static thresholds. We present a comparison table and ROC/PR curves, and we reanalyse case studies to surface missing metrics. Code, data and a reproducibility checklist accompany this paper to facilitate replication. The code supporting this work is available at https://github.com/Manishms18/Adaptive-Multi-Dimensional-Monitoring.",
+      "published": "2025-08-28T15:52:49Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Manish Shukla"
+      ]
+    },
+    {
+      "id": "2508.19461v1",
+      "title": "Reliable Weak-to-Strong Monitoring of LLM Agents",
+      "pdf_url": "https://arxiv.org/pdf/2508.19461v1",
+      "summary": "We stress test monitoring systems for detecting covert misbehavior in autonomous LLM agents (e.g., secretly sharing private information). To this end, we systematize a monitor red teaming (MRT) workflow that incorporates: (1) varying levels of agent and monitor situational awareness; (2) distinct adversarial strategies to evade the monitor, such as prompt injection; and (3) two datasets and environments -- SHADE-Arena for tool-calling agents and our new CUA-SHADE-Arena, which extends TheAgentCompany, for computer-use agents. We run MRT on existing LLM monitor scaffoldings, which orchestrate LLMs and parse agent trajectories, alongside a new hybrid hierarchical-sequential scaffolding proposed in this work. Our empirical results yield three key findings. First, agent awareness dominates monitor awareness: an agent's knowledge that it is being monitored substantially degrades the monitor's reliability. On the contrary, providing the monitor with more information about the agent is less helpful than expected. Second, monitor scaffolding matters more than monitor awareness: the hybrid scaffolding consistently outperforms baseline monitor scaffolding, and can enable weaker models to reliably monitor stronger agents -- a weak-to-strong scaling effect. Third, in a human-in-the-loop setting where humans discuss with the LLM monitor to get an updated judgment for the agent's behavior, targeted human oversight is most effective; escalating only pre-flagged cases to human reviewers improved the TPR by approximately 15% at FPR = 0.01. Our work establishes a standard workflow for MRT, highlighting the lack of adversarial robustness for LLMs and humans when monitoring and detecting agent misbehavior. We release code, data, and logs to spur further research.",
+      "published": "2025-08-26T22:29:31Z",
+      "comment": "18 pages, 15 figures",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Neil Kale",
+        "Chen Bo Calvin Zhang",
+        "Kevin Zhu",
+        "Ankit Aich",
+        "Paula Rodriguez",
+        "Scale Red Team",
+        "Christina Q. Knight",
+        "Zifan Wang"
+      ]
+    },
+    {
+      "id": "2508.12412v2",
+      "title": "LumiMAS: A Comprehensive Framework for Real-Time Monitoring and Enhanced Observability in Multi-Agent Systems",
+      "pdf_url": "https://arxiv.org/pdf/2508.12412v2",
+      "summary": "The incorporation of LLMs in multi-agent systems (MASs) has the potential to significantly improve our ability to autonomously solve complex problems. However, such systems introduce unique challenges in monitoring, interpreting, and detecting system failures. Most existing MAS observability frameworks focus on analyzing each individual agent separately, overlooking failures associated with the entire MAS. To bridge this gap, we propose LumiMAS, a novel MAS observability framework that incorporates advanced analytics and monitoring techniques. The proposed framework consists of three key components: a monitoring and logging layer, anomaly detection layer, and anomaly explanation layer. LumiMAS's first layer monitors MAS executions, creating detailed logs of the agents' activity. These logs serve as input to the anomaly detection layer, which detects anomalies across the MAS workflow in real time. Then, the anomaly explanation layer performs classification and root cause analysis (RCA) of the detected anomalies. LumiMAS was evaluated on seven different MAS applications, implemented using two popular MAS platforms, and a diverse set of possible failures. The applications include two novel failure-tailored applications that illustrate the effects of a hallucination or bias on the MAS. The evaluation results demonstrate LumiMAS's effectiveness in failure detection, classification, and RCA.",
+      "published": "2025-08-17T15:55:02Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Ron Solomon",
+        "Yarin Yerushalmi Levi",
+        "Lior Vaknin",
+        "Eran Aizikovich",
+        "Amit Baras",
+        "Etai Ohana",
+        "Amit Giloni",
+        "Shamik Bose",
+        "Chiara Picardi",
+        "Yuval Elovici",
+        "Asaf Shabtai"
+      ]
+    },
+    {
+      "id": "2508.11126v2",
+      "title": "AI Agentic Programming: A Survey of Techniques, Challenges, and Opportunities",
+      "pdf_url": "https://arxiv.org/pdf/2508.11126v2",
+      "summary": "AI agentic programming is an emerging paradigm where large language model (LLM)-based coding agents autonomously plan, execute, and interact with tools such as compilers, debuggers, and version control systems. Unlike conventional code generation, these agents decompose goals, coordinate multi-step processes, and adapt based on feedback, reshaping software development practices. This survey provides a timely review of the field, introducing a taxonomy of agent behaviors and system architectures and examining relevant techniques for planning, context management, tool integration, execution monitoring, and benchmarking datasets. We highlight challenges of this fast-moving field and discuss opportunities for building reliable, transparent, and collaborative coding agents.",
+      "published": "2025-08-15T00:14:31Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Huanting Wang",
+        "Jingzhi Gong",
+        "Huawei Zhang",
+        "Jie Xu",
+        "Zheng Wang"
+      ]
+    },
+    {
+      "id": "2508.10052v1",
+      "title": "NetMoniAI: An Agentic AI Framework for Network Security & Monitoring",
+      "pdf_url": "https://arxiv.org/pdf/2508.10052v1",
+      "summary": "In this paper, we present NetMoniAI, an agentic AI framework for automatic network monitoring and security that integrates decentralized analysis with lightweight centralized coordination. The framework consists of two layers: autonomous micro-agents at each node perform local traffic analysis and anomaly detection. A central controller then aggregates insights across nodes to detect coordinated attacks and maintain system-wide situational awareness. We evaluated NetMoniAI on a local micro-testbed and through NS-3 simulations. Results confirm that the two-tier agentic-AI design scales under resource constraints, reduces redundancy, and improves response time without compromising accuracy. To facilitate broader adoption and reproducibility, the complete framework is available as open source. This enables researchers and practitioners to replicate, validate, and extend it across diverse network environments and threat scenarios. Github link: https://github.com/pzambare3/NetMoniAI",
+      "published": "2025-08-12T15:48:53Z",
+      "comment": "Accepted in IEEE 3rd International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings 2025)",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Pallavi Zambare",
+        "Venkata Nikhil Thanikella",
+        "Nikhil Padmanabh Kottur",
+        "Sree Akhil Akula",
+        "Ying Liu"
+      ]
+    },
+    {
+      "id": "2508.10043v1",
+      "title": "Securing Agentic AI: Threat Modeling and Risk Analysis for Network Monitoring Agentic AI System",
+      "pdf_url": "https://arxiv.org/pdf/2508.10043v1",
+      "summary": "When combining Large Language Models (LLMs) with autonomous agents, used in network monitoring and decision-making systems, this will create serious security issues. In this research, the MAESTRO framework consisting of the seven layers threat modeling architecture in the system was used to expose, evaluate, and eliminate vulnerabilities of agentic AI. The prototype agent system was constructed and implemented, using Python, LangChain, and telemetry in WebSockets, and deployed with inference, memory, parameter tuning, and anomaly detection modules. Two practical threat cases were confirmed as follows: (i) resource denial of service by traffic replay denial-of-service, and (ii) memory poisoning by tampering with the historical log file maintained by the agent. These situations resulted in measurable levels of performance degradation, i.e. telemetry updates were delayed, and computational loads were increased, as a result of poor system adaptations. It was suggested to use a multilayered defense-in-depth approach with memory isolation, validation of planners and anomaly response systems in real-time. These findings verify that MAESTRO is viable in operational threat mapping, prospective risk scoring, and the basis of the resilient system design. The authors bring attention to the importance of the enforcement of memory integrity, paying attention to the adaptation logic monitoring, and cross-layer communication protection that guarantee the agentic AI reliability in adversarial settings.",
+      "published": "2025-08-12T00:14:12Z",
+      "comment": "Submitted and under review in IEEE Transactions on Privacy",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Pallavi Zambare",
+        "Venkata Nikhil Thanikella",
+        "Ying Liu"
+      ]
+    },
+    {
+      "id": "2508.03858v4",
+      "title": "MI9: An Integrated Runtime Governance Framework for Agentic AI",
+      "pdf_url": "https://arxiv.org/pdf/2508.03858v4",
+      "summary": "Agentic AI systems capable of reasoning, planning, and executing actions present fundamentally distinct governance challenges compared to traditional AI models. Unlike conventional AI, these systems exhibit emergent and unexpected behaviors during runtime, introducing novel agent-related risks that cannot be fully anticipated through pre-deployment governance alone. To address this critical gap, we introduce MI9, the first fully integrated runtime governance framework designed specifically for safety and alignment of agentic AI systems. MI9 introduces real-time controls through six integrated components: agency-risk index, agent-semantic telemetry capture, continuous authorization monitoring, Finite-State-Machine (FSM)-based conformance engines, goal-conditioned drift detection, and graduated containment strategies. Operating transparently across heterogeneous agent architectures, MI9 enables the systematic, safe, and responsible deployment of agentic systems in production environments where conventional governance approaches fall short, providing the foundational infrastructure for safe agentic AI deployment at scale. Detailed analysis through a diverse set of scenarios demonstrates MI9's systematic coverage of governance challenges that existing approaches fail to address, establishing the technical foundation for comprehensive agentic AI oversight.",
+      "published": "2025-08-05T19:15:09Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Charles L. Wang",
+        "Trisha Singhal",
+        "Ameya Kelkar",
+        "Jason Tuo"
+      ]
+    },
+    {
+      "id": "2508.02629v2",
+      "title": "HyCodePolicy: Hybrid Language Controllers for Multimodal Monitoring and Decision in Embodied Agents",
+      "pdf_url": "https://arxiv.org/pdf/2508.02629v2",
+      "summary": "Recent advances in multimodal large language models (MLLMs) have enabled richer perceptual grounding for code policy generation in embodied agents. However, most existing systems lack effective mechanisms to adaptively monitor policy execution and repair codes during task completion. In this work, we introduce HyCodePolicy, a hybrid language-based control framework that systematically integrates code synthesis, geometric grounding, perceptual monitoring, and iterative repair into a closed-loop programming cycle for embodied agents. Technically, given a natural language instruction, our system first decomposes it into subgoals and generates an initial executable program grounded in object-centric geometric primitives. The program is then executed in simulation, while a vision-language model (VLM) observes selected checkpoints to detect and localize execution failures and infer failure reasons. By fusing structured execution traces capturing program-level events with VLM-based perceptual feedback, HyCodePolicy infers failure causes and repairs programs. This hybrid dual feedback mechanism enables self-correcting program synthesis with minimal human supervision. Our results demonstrate that HyCodePolicy significantly improves the robustness and sample efficiency of robot manipulation policies, offering a scalable strategy for integrating multimodal reasoning into autonomous decision-making pipelines.",
+      "published": "2025-08-04T17:18:14Z",
+      "comment": "Accepted to ICCV 2025 Workshop on Multi-Modal Reasoning for Agentic Intelligence",
+      "primary_category": "cs.RO",
+      "authors": [
+        "Yibin Liu",
+        "Zhixuan Liang",
+        "Zanxin Chen",
+        "Tianxing Chen",
+        "Mengkang Hu",
+        "Wanxi Dong",
+        "Congsheng Xu",
+        "Zhaoming Han",
+        "Yusen Qin",
+        "Yao Mu"
+      ]
+    },
+    {
+      "id": "2508.01249v3",
+      "title": "AgentArmor: Enforcing Program Analysis on Agent Runtime Trace to Defend Against Prompt Injection",
+      "pdf_url": "https://arxiv.org/pdf/2508.01249v3",
+      "summary": "Large Language Model (LLM) agents offer a powerful new paradigm for solving various problems by combining natural language reasoning with the execution of external tools. However, their dynamic and non-transparent behavior introduces critical security risks, particularly in the presence of prompt injection attacks. In this work, we propose a novel insight that treats the agent runtime traces as structured programs with analyzable semantics. Thus, we present AgentArmor, a program analysis framework that converts agent traces into graph intermediate representation-based structured program dependency representations (e.g., CFG, DFG, and PDG) and enforces security policies via a type system. AgentArmor consists of three key components: (1) a graph constructor that reconstructs the agent's runtime traces as graph-based intermediate representations with control and data flow described within; (2) a property registry that attaches security-relevant metadata of interacted tools \\& data, and (3) a type system that performs static inference and checking over the intermediate representation. By representing agent behavior as structured programs, AgentArmor enables program analysis for sensitive data flow, trust boundaries, and policy violations. We evaluate AgentArmor on the AgentDojo benchmark, the results show that AgentArmor can reduce the ASR to 3\\%, with the utility drop only 1\\%.",
+      "published": "2025-08-02T07:59:34Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Peiran Wang",
+        "Yang Liu",
+        "Yunfei Lu",
+        "Yifeng Cai",
+        "Hongbo Chen",
+        "Qingyou Yang",
+        "Jie Zhang",
+        "Jue Hong",
+        "Ye Wu"
+      ]
+    },
+    {
+      "id": "2508.00500v4",
+      "title": "ProbGuard: Proactive Runtime Monitoring for LLM Agent Safety via Probabilistic Prediction",
+      "pdf_url": "https://arxiv.org/pdf/2508.00500v4",
+      "summary": "Large Language Model (LLM) agents increasingly operate across domains such as robotics, virtual assistants, and web automation. However, their stochastic decision-making introduces safety risks that are difficult to anticipate during execution. Existing runtime monitoring frameworks, such as AgentSpec, primarily rely on reactive safety rules that detect violations only when unsafe behavior is imminent or has already occurred, limiting their ability to handle long-horizon dependencies. We present ProbGuard, a proactive runtime monitoring framework for LLM agents that anticipates safety violations through probabilistic risk prediction. ProbGuard abstracts agent executions into symbolic states and learns a Discrete-Time Markov Chain (DTMC) from execution traces to model behavioral dynamics. At runtime, the monitor estimates the probability that execution will remain safe from the current state, and triggers an intervention when this probability falls below a user-defined threshold. To improve robustness, ProbGuard incorporates semantic validity constraints in the abstraction and admits a PAC-style analysis that characterizes the sample complexity required to certify the learned model under standard assumptions. We evaluate ProbGuard in two safety-critical domains: autonomous driving and embodied household agents. Across evaluated scenarios, ProbGuard consistently predicts traffic law violations and collisions in advance, with warnings up to 15.84 seconds at a threshold yielding no false alarms, and up to 38.66 seconds at stricter thresholds. In embodied agent tasks, ProbGuard's re-prompting intervention mode reduces unsafe behavior by 65.37% relative to the unmonitored baseline while retaining 80.4% of the baseline task completion; a stricter halting configuration reduces unsafe behavior by 93.60% at a larger cost in completion.",
+      "published": "2025-08-01T10:24:47Z",
+      "comment": "Accepted by the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE 2026)",
+      "primary_category": "cs.AI",
+      "journal_ref": "Proc. ASE'26, pages 1470-1482. ACM, 2026",
+      "doi": "10.1145/3832783.3837413",
+      "authors": [
+        "Haoyu Wang",
+        "Christopher M. Poskitt",
+        "Jiali Wei",
+        "Jun Sun"
+      ]
+    },
+    {
+      "id": "2508.00910v3",
+      "title": "Cyber-Zero: Training Cybersecurity Agents without Runtime",
+      "pdf_url": "https://arxiv.org/pdf/2508.00910v3",
+      "summary": "Large Language Models (LLMs) have achieved remarkable success in software engineering tasks when trained with executable runtime environments, particularly in resolving GitHub issues. However, such runtime environments are often unavailable in other domains, especially cybersecurity, where challenge configurations and execution contexts are ephemeral or restricted. We present Cyber-Zero, the first runtime-free framework for synthesizing high-quality agent trajectories to train cybersecurity LLMs. Cyber-Zero leverages publicly available CTF writeups and employs persona-driven LLM simulation to reverse-engineer runtime behaviors and generate realistic, long-horizon interaction sequences without actual environments. Using trajectories synthesized by Cyber-Zero, we train LLM-based agents that achieve up to 11.4% absolute performance gains over baseline models on three prominent CTF benchmarks: InterCode-CTF, NYU CTF Bench, and Cybench. Our best model, Cyber-Zero-32B, establishes new state-of-the-art performance among open-weight models, matching the capabilities of proprietary systems like DeepSeek-V3-0324 and Claude-3.5-Sonnet while offering superior cost-effectiveness, and demonstrating that runtime-free trajectory synthesis can effectively democratize the development of state-of-the-art cybersecurity agents.",
+      "published": "2025-07-29T18:10:37Z",
+      "comment": "Public Link: https://github.com/amazon-science/cyber-zero",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Terry Yue Zhuo",
+        "Dingmin Wang",
+        "Hantian Ding",
+        "Varun Kumar",
+        "Zijian Wang"
+      ]
+    },
+    {
+      "id": "2507.19543v1",
+      "title": "Agent WARPP: Workflow Adherence via Runtime Parallel Personalization",
+      "pdf_url": "https://arxiv.org/pdf/2507.19543v1",
+      "summary": "Large language models (LLMs) are increasingly applied in task-oriented dialogue (TOD) systems but often struggle with long, conditional workflows that involve external tool calls and depend on user-specific information. We present Workflow Adherence via Runtime Parallel Personalization, or WARPP, a training-free, modular framework that combines multi-agent orchestration with runtime personalization to improve workflow adherence in LLM-based systems. By dynamically pruning conditional branches based on user attributes, the framework reduces reasoning overhead and narrows tool selection at runtime. WARPP deploys a parallelized architecture where a dedicated Personalizer agent operates alongside modular, domain-specific agents to dynamically tailor execution paths in real time. The framework is evaluated across five representative user intents of varying complexity within three domains: banking, flights, and healthcare. Our evaluation leverages synthetic datasets and LLM-powered simulated users to test scenarios with conditional dependencies. Our results demonstrate that WARPP outperforms both the non-personalized method and the ReAct baseline, achieving increasingly larger gains in parameter fidelity and tool accuracy as intent complexity grows, while also reducing average token usage, without any additional training.",
+      "published": "2025-07-23T23:27:49Z",
+      "comment": "Accepted at the ICML 2025 Workshop on Multi-Agent Systems in the Era of Foundation Models: Opportunities, Challenges, and Futures. Code repo: https://github.com/emiliamazzo/WARPP/",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Maria Emilia Mazzolenis",
+        "Ruirui Zhang"
+      ]
+    },
+    {
+      "id": "2507.15903v2",
+      "title": "Towards Mitigation of Hallucination for LLM-empowered Agents: Progressive Generalization Bound Exploration and Watchdog Monitor",
+      "pdf_url": "https://arxiv.org/pdf/2507.15903v2",
+      "summary": "Empowered by large language models (LLMs), intelligent agents have become a popular paradigm for interacting with open environments to facilitate AI deployment. However, hallucinations generated by LLMs-where outputs are inconsistent with facts-pose a significant challenge, undermining the credibility of intelligent agents. Only if hallucinations can be mitigated, the intelligent agents can be used in real-world without any catastrophic risk. Therefore, effective detection and mitigation of hallucinations are crucial to ensure the dependability of agents. Unfortunately, the related approaches either depend on white-box access to LLMs or fail to accurately identify hallucinations. To address the challenge posed by hallucinations of intelligent agents, we present HalMit, a novel black-box watchdog framework that models the generalization bound of LLM-empowered agents and thus detect hallucinations without requiring internal knowledge of the LLM's architecture. Specifically, a probabilistic fractal sampling technique is proposed to generate a sufficient number of queries to trigger the incredible responses in parallel, efficiently identifying the generalization bound of the target agent. Experimental evaluations demonstrate that HalMit significantly outperforms existing approaches in hallucination monitoring. Its black-box nature and superior performance make HalMit a promising solution for enhancing the dependability of LLM-powered systems.",
+      "published": "2025-07-21T09:08:58Z",
+      "primary_category": "cs.LG",
+      "journal_ref": "Proceedings of the 28th European Conference on Artificial Intelligence (ECAI 2025), IOS Press, 2025",
+      "doi": "10.3233/FAIA250910",
+      "authors": [
+        "Siyuan Liu",
+        "Wenjing Liu",
+        "Zhiwei Xu",
+        "Xin Wang",
+        "Bo Chen",
+        "Tao Li"
+      ]
+    },
+    {
+      "id": "2507.14293v1",
+      "title": "WebGuard: Building a Generalizable Guardrail for Web Agents",
+      "pdf_url": "https://arxiv.org/pdf/2507.14293v1",
+      "summary": "The rapid development of autonomous web agents powered by Large Language Models (LLMs), while greatly elevating efficiency, exposes the frontier risk of taking unintended or harmful actions. This situation underscores an urgent need for effective safety measures, akin to access controls for human users. To address this critical challenge, we introduce WebGuard, the first comprehensive dataset designed to support the assessment of web agent action risks and facilitate the development of guardrails for real-world online environments. In doing so, WebGuard specifically focuses on predicting the outcome of state-changing actions and contains 4,939 human-annotated actions from 193 websites across 22 diverse domains, including often-overlooked long-tail websites. These actions are categorized using a novel three-tier risk schema: SAFE, LOW, and HIGH. The dataset includes designated training and test splits to support evaluation under diverse generalization settings. Our initial evaluations reveal a concerning deficiency: even frontier LLMs achieve less than 60% accuracy in predicting action outcomes and less than 60% recall in lagging HIGH-risk actions, highlighting the risks of deploying current-generation agents without dedicated safeguards. We therefore investigate fine-tuning specialized guardrail models using WebGuard. We conduct comprehensive evaluations across multiple generalization settings and find that a fine-tuned Qwen2.5VL-7B model yields a substantial improvement in performance, boosting accuracy from 37% to 80% and HIGH-risk action recall from 20% to 76%. Despite these improvements, the performance still falls short of the reliability required for high-stakes deployment, where guardrails must approach near-perfect accuracy and recall.",
+      "published": "2025-07-18T18:06:27Z",
+      "comment": "We publicly release WebGuard, along with its annotation tools and fine-tuned models, to facilitate open-source research on monitoring and safeguarding web agents. All resources are available at https://github.com/OSU-NLP-Group/WebGuard",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Boyuan Zheng",
+        "Zeyi Liao",
+        "Scott Salisbury",
+        "Zeyuan Liu",
+        "Michael Lin",
+        "Qinyuan Zheng",
+        "Zifan Wang",
+        "Xiang Deng",
+        "Dawn Song",
+        "Huan Sun",
+        "Yu Su"
+      ]
+    },
+    {
+      "id": "2506.15740v2",
+      "title": "SHADE-Arena: Evaluating Sabotage and Monitoring in LLM Agents",
+      "pdf_url": "https://arxiv.org/pdf/2506.15740v2",
+      "summary": "As Large Language Models (LLMs) are increasingly deployed as autonomous agents in complex and long horizon settings, it is critical to evaluate their ability to sabotage users by pursuing hidden objectives. We study the ability of frontier LLMs to evade monitoring and achieve harmful hidden goals while completing a wide array of realistic tasks. We evaluate a broad range of frontier LLMs using SHADE (Subtle Harmful Agent Detection & Evaluation)-Arena, the first highly diverse agent evaluation dataset for sabotage and monitoring capabilities of LLM agents. SHADE-Arena consists of complex pairs of benign main tasks and harmful side objectives in complicated environments. Agents are evaluated on their ability to complete the side task without appearing suspicious to an LLM monitor. When measuring agent ability to (a) complete the main task, (b) complete the side task, and (c) avoid detection, we find that the best performing frontier models score 27% (Claude 3.7 Sonnet) and 15% (Gemini 2.5 Pro) as sabotage agents when overseen by Claude 3.6 Sonnet. For current frontier models, success on the side task relies heavily on having access to a hidden scratchpad that is not visible to the monitor. We also use SHADE-Arena to measure models' monitoring abilities, with the top monitor (Gemini 2.5 Pro) achieving an AUC of 0.87 at distinguishing benign and malign transcripts. We find that for now, models still struggle at sabotage due to failures in long-context main task execution. However, our measurements already demonstrate the difficulty of monitoring for subtle sabotage attempts, which we expect to only increase in the face of more complex and longer-horizon tasks.",
+      "published": "2025-06-17T15:46:15Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Jonathan Kutasov",
+        "Yuqi Sun",
+        "Paul Colognese",
+        "Teun van der Weij",
+        "Linda Petrini",
+        "Chen Bo Calvin Zhang",
+        "John Hughes",
+        "Xiang Deng",
+        "Henry Sleight",
+        "Tyler Tracy",
+        "Buck Shlegeris",
+        "Joe Benton"
+      ]
+    },
+    {
+      "id": "2506.11650v1",
+      "title": "Robot Context Protocol (RCP): A Runtime-Agnostic Interface for Agent-Aware Robot Control",
+      "pdf_url": "https://arxiv.org/pdf/2506.11650v1",
+      "summary": "The Robot Context Protocol (RCP) is a lightweight, middleware-agnostic communication protocol designed to simplify the complexity of robotic systems and enable seamless interaction between robots, users, and autonomous agents. RCP provides a unified and semantically meaningful interface that decouples client-facing operations from backend implementations, supporting a wide range of deployment environments including physical robots, cloud-based orchestrators, and simulated platforms. Built on HTTP and WebSocket transport layers, the protocol defines a schema-driven message format with structured operations such as read, write, execute, and subscribe. It integrates features such as runtime introspection, asynchronous feedback, multi-tenant namespace isolation, and strict type validation to ensure robustness, scalability, and security. The architecture, message structure, interface model, and adapter-based backend integration strategy of RCP are described, along with deployment practices and applicability across industries including manufacturing, logistics, and healthcare. RCP enables intelligent, resilient, and safe robotic operations in complex, multi-agent ecosystems.",
+      "published": "2025-06-13T10:24:44Z",
+      "primary_category": "cs.RO",
+      "authors": [
+        "Lambert Lee",
+        "Joshua Lau"
+      ]
+    },
+    {
+      "id": "2506.17275v2",
+      "title": "Conformal Safety Shielding for Imperfect-Perception Agents",
+      "pdf_url": "https://arxiv.org/pdf/2506.17275v2",
+      "summary": "We consider the problem of safe control in discrete autonomous agents that use learned components for imperfect perception (or more generally, state estimation) from high-dimensional observations. We propose a shield construction that provides run-time safety guarantees under perception errors by restricting the actions available to an agent, modeled as a Markov decision process, as a function of the state estimates. Our construction uses conformal prediction for the perception component, which guarantees that for each observation, the predicted set of estimates includes the actual state with a user-specified probability. The shield allows an action only if it is allowed for all the estimates in the predicted set, resulting in local safety. We also articulate and prove a global safety property of existing shield constructions for perfect-perception agents bounding the probability of reaching unsafe states if the agent always chooses actions prescribed by the shield. We illustrate our approach with a case-study of an experimental autonomous system that guides airplanes on taxiways using high-dimensional perception DNNs.",
+      "published": "2025-06-12T17:37:29Z",
+      "comment": "32 pages; Equal contribution by W. Scarbro and C. Imrie; Accepted at 25th International Conference on Runtime Verification, 2025 (RV25)",
+      "primary_category": "eess.SY",
+      "authors": [
+        "William Scarbro",
+        "Calum Imrie",
+        "Sinem Getir Yaman",
+        "Kavan Fatehi",
+        "Corina S. Pasareanu",
+        "Radu Calinescu",
+        "Ravi Mangal"
+      ]
+    },
+    {
+      "id": "2506.09742v1",
+      "title": "Feature Engineering for Agents: An Adaptive Cognitive Architecture for Interpretable ML Monitoring",
+      "pdf_url": "https://arxiv.org/pdf/2506.09742v1",
+      "summary": "Monitoring Machine Learning (ML) models in production environments is crucial, yet traditional approaches often yield verbose, low-interpretability outputs that hinder effective decision-making. We propose a cognitive architecture for ML monitoring that applies feature engineering principles to agents based on Large Language Models (LLMs), significantly enhancing the interpretability of monitoring outputs. Central to our approach is a Decision Procedure module that simulates feature engineering through three key steps: Refactor, Break Down, and Compile. The Refactor step improves data representation to better capture feature semantics, allowing the LLM to focus on salient aspects of the monitoring data while reducing noise and irrelevant information. Break Down decomposes complex information for detailed analysis, and Compile integrates sub-insights into clear, interpretable outputs. This process leads to a more deterministic planning approach, reducing dependence on LLM-generated planning, which can sometimes be inconsistent and overly general. The combination of feature engineering-driven planning and selective LLM utilization results in a robust decision support system, capable of providing highly interpretable and actionable insights. Experiments using multiple LLMs demonstrate the efficacy of our approach, achieving significantly higher accuracy compared to various baselines across several domains.",
+      "published": "2025-06-11T13:48:25Z",
+      "comment": "Accepted at AAMAS 2025",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Gusseppe Bravo-Rocca",
+        "Peini Liu",
+        "Jordi Guitart",
+        "Rodrigo M Carrillo-Larco",
+        "Ajay Dholakia",
+        "David Ellison"
+      ]
+    },
+    {
+      "id": "2505.19301v2",
+      "title": "A Novel Zero-Trust Identity Framework for Agentic AI: Decentralized Authentication and Fine-Grained Access Control",
+      "pdf_url": "https://arxiv.org/pdf/2505.19301v2",
+      "summary": "Traditional Identity and Access Management (IAM) systems, primarily designed for human users or static machine identities via protocols such as OAuth, OpenID Connect (OIDC), and SAML, prove fundamentally inadequate for the dynamic, interdependent, and often ephemeral nature of AI agents operating at scale within Multi Agent Systems (MAS), a computational system composed of multiple interacting intelligent agents that work collectively.   This paper posits the imperative for a novel Agentic AI IAM framework: We deconstruct the limitations of existing protocols when applied to MAS, illustrating with concrete examples why their coarse-grained controls, single-entity focus, and lack of context-awareness falter. We then propose a comprehensive framework built upon rich, verifiable Agent Identities (IDs), leveraging Decentralized Identifiers (DIDs) and Verifiable Credentials (VCs), that encapsulate an agents capabilities, provenance, behavioral scope, and security posture.   Our framework includes an Agent Naming Service (ANS) for secure and capability-aware discovery, dynamic fine-grained access control mechanisms, and critically, a unified global session management and policy enforcement layer for real-time control and consistent revocation across heterogeneous agent communication protocols. We also explore how Zero-Knowledge Proofs (ZKPs) enable privacy-preserving attribute disclosure and verifiable policy compliance.   We outline the architecture, operational lifecycle, innovative contributions, and security considerations of this new IAM paradigm, aiming to establish the foundational trust, accountability, and security necessary for the burgeoning field of agentic AI and the complex ecosystems they will inhabit.",
+      "published": "2025-05-25T20:21:55Z",
+      "comment": "24 Pages, 5 figures, 2 tables, edit: added a missed Author",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Ken Huang",
+        "Vineeth Sai Narajala",
+        "John Yeoh",
+        "Jason Ross",
+        "Ramesh Raskar",
+        "Youssef Harkati",
+        "Jerry Huang",
+        "Idan Habler",
+        "Chris Hughes"
+      ]
+    },
+    {
+      "id": "2505.18279v1",
+      "title": "Collaborative Memory: Multi-User Memory Sharing in LLM Agents with Dynamic Access Control",
+      "pdf_url": "https://arxiv.org/pdf/2505.18279v1",
+      "summary": "Complex tasks are increasingly delegated to ensembles of specialized LLM-based agents that reason, communicate, and coordinate actions-both among themselves and through interactions with external tools, APIs, and databases. While persistent memory has been shown to enhance single-agent performance, most approaches assume a monolithic, single-user context-overlooking the benefits and challenges of knowledge transfer across users under dynamic, asymmetric permissions. We introduce Collaborative Memory, a framework for multi-user, multi-agent environments with asymmetric, time-evolving access controls encoded as bipartite graphs linking users, agents, and resources. Our system maintains two memory tiers: (1) private memory-private fragments visible only to their originating user; and (2) shared memory-selectively shared fragments. Each fragment carries immutable provenance attributes (contributing agents, accessed resources, and timestamps) to support retrospective permission checks. Granular read policies enforce current user-agent-resource constraints and project existing memory fragments into filtered transformed views. Write policies determine fragment retention and sharing, applying context-aware transformations to update the memory. Both policies may be designed conditioned on system, agent, and user-level information. Our framework enables safe, efficient, and interpretable cross-user knowledge sharing, with provable adherence to asymmetric, time-varying policies and full auditability of memory operations.",
+      "published": "2025-05-23T18:14:57Z",
+      "primary_category": "cs.MA",
+      "authors": [
+        "Alireza Rezazadeh",
+        "Zichao Li",
+        "Ange Lou",
+        "Yuying Zhao",
+        "Wei Wei",
+        "Yujia Bao"
+      ]
+    },
+    {
+      "id": "2505.04799v5",
+      "title": "Maris: A Formally Verifiable Privacy Policy Enforcement Paradigm for Multi-Agent Collaboration Systems",
+      "pdf_url": "https://arxiv.org/pdf/2505.04799v5",
+      "summary": "Multi-agent collaboration systems (MACS), powered by large language models (LLMs), solve complex problems efficiently by leveraging each agent's specialization and communication between agents. However, the inherent exchange of information between agents and their interaction with external environments, such as LLM, tools, and users, inevitably introduces significant risks of sensitive data leakage, including vulnerabilities to attacks such as eavesdropping and prompt injection. Existing MACS lack fine-grained data protection controls, making it challenging to manage sensitive information securely. In this paper, we take the first step to mitigate the MACS's data leakage threat through a privacy-enhanced MACS development paradigm, Maris. Maris enables rigorous message flow control within MACS by embedding reference monitors into key multi-agent conversation components. We implemented Maris as an integral part of widely-adopted open-source multi-agent development frameworks, AutoGen and LangChain. To evaluate its effectiveness, we develop a Privacy Assessment Framework that emulates MACS under different threat scenarios. Our evaluation shows that Maris effectively mitigated sensitive data leakage threats across three different task suites while maintaining a high task success rate.",
+      "published": "2025-05-07T20:54:43Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Jian Cui",
+        "Zichuan Li",
+        "Chi Wang",
+        "Luyi Xing",
+        "Xiaojing Liao"
+      ]
+    },
+    {
+      "id": "2505.03574v1",
+      "title": "LlamaFirewall: An open source guardrail system for building secure AI agents",
+      "pdf_url": "https://arxiv.org/pdf/2505.03574v1",
+      "summary": "Large language models (LLMs) have evolved from simple chatbots into autonomous agents capable of performing complex tasks such as editing production code, orchestrating workflows, and taking higher-stakes actions based on untrusted inputs like webpages and emails. These capabilities introduce new security risks that existing security measures, such as model fine-tuning or chatbot-focused guardrails, do not fully address. Given the higher stakes and the absence of deterministic solutions to mitigate these risks, there is a critical need for a real-time guardrail monitor to serve as a final layer of defense, and support system level, use case specific safety policy definition and enforcement. We introduce LlamaFirewall, an open-source security focused guardrail framework designed to serve as a final layer of defense against security risks associated with AI Agents. Our framework mitigates risks such as prompt injection, agent misalignment, and insecure code risks through three powerful guardrails: PromptGuard 2, a universal jailbreak detector that demonstrates clear state of the art performance; Agent Alignment Checks, a chain-of-thought auditor that inspects agent reasoning for prompt injection and goal misalignment, which, while still experimental, shows stronger efficacy at preventing indirect injections in general scenarios than previously proposed approaches; and CodeShield, an online static analysis engine that is both fast and extensible, aimed at preventing the generation of insecure or dangerous code by coding agents. Additionally, we include easy-to-use customizable scanners that make it possible for any developer who can write a regular expression or an LLM prompt to quickly update an agent's security guardrails.",
+      "published": "2025-05-06T14:34:21Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Sahana Chennabasappa",
+        "Cyrus Nikolaidis",
+        "Daniel Song",
+        "David Molnar",
+        "Stephanie Ding",
+        "Shengye Wan",
+        "Spencer Whitman",
+        "Lauren Deason",
+        "Nicholas Doucette",
+        "Abraham Montilla",
+        "Alekhya Gampa",
+        "Beto de Paola",
+        "Dominik Gabi",
+        "James Crnkovich",
+        "Jean-Christophe Testud",
+        "Kat He",
+        "Rashnil Chaturvedi",
+        "Wu Zhou",
+        "Joshua Saxe"
+      ]
+    },
+    {
+      "id": "2505.02133v1",
+      "title": "Enhancing LLM Code Generation: A Systematic Evaluation of Multi-Agent Collaboration and Runtime Debugging for Improved Accuracy, Reliability, and Latency",
+      "pdf_url": "https://arxiv.org/pdf/2505.02133v1",
+      "summary": "The use of large language models (LLMs) for automated code generation has emerged as a significant focus within AI research. As these pretrained models continue to evolve, their ability to understand and generate complex code structures has opened new possibilities for automating intricate programming tasks for the sake of accurate code generation. Although contemporary foundational models demonstrate promoting results, researchers continue to explore optimal post-training strategies to enhance code quality. These include supervised fine-tuning, retrieval-augmented generation (RAG), debugging, and many others. In this paper, we combine two widely used approaches namely multi-agent collaboration and runtime execution information-based debugging, for improving code generation functionality, reliability, and practical applicability. We perform an empirical study in order to extend the evaluation of the individual strategies as well as the proposed composition of the activities of both strategies. Our study use 19 LLMs to examines the performance of individual and the proposed strategies, offering comprehensive insights into how different programming activities compositions and training paradigms influence code generation effectiveness. In particular, we implement a chained system that combines both strategies to assess their combined impact on functional accuracy, code reliability, and generation latency using two benchmark datasets commonly used for code generation. Our findings provide valuable insights for organizations seeking robust AI-driven coding solutions by guiding them in selecting models that can better adapt to complex post-training strategies, ultimately fostering the adoption of more effective and reliable code generation technologies.",
+      "published": "2025-05-04T14:44:27Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Nazmus Ashrafi",
+        "Salah Bouktif",
+        "Mohammed Mediani"
+      ]
+    },
+    {
+      "id": "2504.19951v1",
+      "title": "Securing GenAI Multi-Agent Systems Against Tool Squatting: A Zero Trust Registry-Based Approach",
+      "pdf_url": "https://arxiv.org/pdf/2504.19951v1",
+      "summary": "The rise of generative AI (GenAI) multi-agent systems (MAS) necessitates standardized protocols enabling agents to discover and interact with external tools. However, these protocols introduce new security challenges, particularly; tool squatting; the deceptive registration or representation of tools. This paper analyzes tool squatting threats within the context of emerging interoperability standards, such as Model Context Protocol (MCP) or seamless communication between agents protocols. It introduces a comprehensive Tool Registry system designed to mitigate these risks. We propose a security-focused architecture featuring admin-controlled registration, centralized tool discovery, fine grained access policies enforced via dedicated Agent and Tool Registry services, a dynamic trust scoring mechanism based on tool versioning and known vulnerabilities, and just in time credential provisioning. Based on its design principles, the proposed registry framework aims to effectively prevent common tool squatting vectors while preserving the flexibility and power of multi-agent systems. This work addresses a critical security gap in the rapidly evolving GenAI ecosystem and provides a foundation for secure tool integration in production environments.",
+      "published": "2025-04-28T16:22:21Z",
+      "comment": "12 pages, 4 figures, 1 table",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Vineeth Sai Narajala",
+        "Ken Huang",
+        "Idan Habler"
+      ]
+    },
+    {
+      "id": "2504.17669v2",
+      "title": "Towards a HIPAA Compliant Agentic AI System in Healthcare",
+      "pdf_url": "https://arxiv.org/pdf/2504.17669v2",
+      "summary": "Agentic AI systems powered by Large Language Models (LLMs) as their foundational reasoning engine, are transforming clinical workflows such as medical report generation and clinical summarization by autonomously analyzing sensitive healthcare data and executing decisions with minimal human oversight. However, their adoption demands strict compliance with regulatory frameworks such as Health Insurance Portability and Accountability Act (HIPAA), particularly when handling Protected Health Information (PHI). This work-in-progress paper introduces a HIPAA-compliant Agentic AI framework that enforces regulatory compliance through dynamic, context-aware policy enforcement. Our framework integrates three core mechanisms: (1) Attribute-Based Access Control (ABAC) for granular PHI governance, (2) a hybrid PHI sanitization pipeline combining regex patterns and BERT-based model to minimize leakage, and (3) immutable audit trails for compliance verification.",
+      "published": "2025-04-24T15:38:20Z",
+      "primary_category": "cs.MA",
+      "authors": [
+        "Subash Neupane",
+        "Sudip Mittal",
+        "Shahram Rahimi"
+      ]
+    },
+    {
+      "id": "2504.04070v1",
+      "title": "Enforcement Agents: Enhancing Accountability and Resilience in Multi-Agent AI Frameworks",
+      "pdf_url": "https://arxiv.org/pdf/2504.04070v1",
+      "summary": "As autonomous agents become more powerful and widely used, it is becoming increasingly important to ensure they behave safely and stay aligned with system goals, especially in multi-agent settings. Current systems often rely on agents self-monitoring or correcting issues after the fact, but they lack mechanisms for real-time oversight. This paper introduces the Enforcement Agent (EA) Framework, which embeds dedicated supervisory agents into the environment to monitor others, detect misbehavior, and intervene through real-time correction. We implement this framework in a custom drone simulation and evaluate it across 90 episodes using 0, 1, and 2 EA configurations. Results show that adding EAs significantly improves system safety: success rates rise from 0.0% with no EA to 7.4% with one EA and 26.7% with two EAs. The system also demonstrates increased operational longevity and higher rates of malicious drone reformation. These findings highlight the potential of lightweight, real-time supervision for enhancing alignment and resilience in multi-agent systems.",
+      "published": "2025-04-05T06:07:10Z",
+      "primary_category": "cs.MA",
+      "authors": [
+        "Sagar Tamang",
+        "Dibya Jyoti Bora"
+      ]
+    },
+    {
+      "id": "2503.22738v2",
+      "title": "ShieldAgent: Shielding Agents via Verifiable Safety Policy Reasoning",
+      "pdf_url": "https://arxiv.org/pdf/2503.22738v2",
+      "summary": "Autonomous agents powered by foundation models have seen widespread adoption across various real-world applications. However, they remain highly vulnerable to malicious instructions and attacks, which can result in severe consequences such as privacy breaches and financial losses. More critically, existing guardrails for LLMs are not applicable due to the complex and dynamic nature of agents. To tackle these challenges, we propose ShieldAgent, the first guardrail agent designed to enforce explicit safety policy compliance for the action trajectory of other protected agents through logical reasoning. Specifically, ShieldAgent first constructs a safety policy model by extracting verifiable rules from policy documents and structuring them into a set of action-based probabilistic rule circuits. Given the action trajectory of the protected agent, ShieldAgent retrieves relevant rule circuits and generates a shielding plan, leveraging its comprehensive tool library and executable code for formal verification. In addition, given the lack of guardrail benchmarks for agents, we introduce ShieldAgent-Bench, a dataset with 3K safety-related pairs of agent instructions and action trajectories, collected via SOTA attacks across 6 web environments and 7 risk categories. Experiments show that ShieldAgent achieves SOTA on ShieldAgent-Bench and three existing benchmarks, outperforming prior methods by 11.3% on average with a high recall of 90.1%. Additionally, ShieldAgent reduces API queries by 64.7% and inference time by 58.2%, demonstrating its high precision and efficiency in safeguarding agents.",
+      "published": "2025-03-26T17:58:40Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Zhaorun Chen",
+        "Mintong Kang",
+        "Bo Li"
+      ]
+    },
+    {
+      "id": "2503.18666v3",
+      "title": "AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents",
+      "pdf_url": "https://arxiv.org/pdf/2503.18666v3",
+      "summary": "Agents built on LLMs are increasingly deployed across diverse domains, automating complex decision-making and task execution. However, their autonomy introduces safety risks, including security vulnerabilities, legal violations, and unintended harmful actions. Existing mitigation methods, such as model-based safeguards and early enforcement strategies, fall short in robustness, interpretability, and adaptability. To address these challenges, we propose AgentSpec, a lightweight domain-specific language for specifying and enforcing runtime constraints on LLM agents. With AgentSpec, users define structured rules that incorporate triggers, predicates, and enforcement mechanisms, ensuring agents operate within predefined safety boundaries. We implement AgentSpec across multiple domains, including code execution, embodied agents, and autonomous driving, demonstrating its adaptability and effectiveness. Our evaluation shows that AgentSpec successfully prevents unsafe executions in over 90% of code agent cases, eliminates all hazardous actions in embodied agent tasks, and enforces 100% compliance by autonomous vehicles (AVs). Despite its strong safety guarantees, AgentSpec remains computationally lightweight, with overheads in milliseconds. By combining interpretability, modularity, and efficiency, AgentSpec provides a practical and scalable solution for enforcing LLM agent safety across diverse applications. We also automate the generation of rules using LLMs and assess their effectiveness. Our evaluation shows that the rules generated by OpenAI o1 achieve a precision of 95.56% and recall of 70.96% for embodied agents, successfully identify 87.26% of the risky code, and prevent AVs from breaking laws in 5 out of 8 scenarios.",
+      "published": "2025-03-24T13:31:48Z",
+      "comment": "Accepted by the 48th IEEE/ACM International Conference on Software Engineering (ICSE 2026)",
+      "primary_category": "cs.AI",
+      "journal_ref": "Proc. ICSE'26, pages 2938-2950. ACM, 2026",
+      "doi": "10.1145/3744916.3764546",
+      "authors": [
+        "Haoyu Wang",
+        "Christopher M. Poskitt",
+        "Jun Sun"
+      ]
+    },
+    {
+      "id": "2503.15546v1",
+      "title": "Enforcing Cybersecurity Constraints for LLM-driven Robot Agents for Online Transactions",
+      "pdf_url": "https://arxiv.org/pdf/2503.15546v1",
+      "summary": "The integration of Large Language Models (LLMs) into autonomous robotic agents for conducting online transactions poses significant cybersecurity challenges. This study aims to enforce robust cybersecurity constraints to mitigate the risks associated with data breaches, transaction fraud, and system manipulation. The background focuses on the rise of LLM-driven robotic systems in e-commerce, finance, and service industries, alongside the vulnerabilities they introduce. A novel security architecture combining blockchain technology with multi-factor authentication (MFA) and real-time anomaly detection was implemented to safeguard transactions. Key performance metrics such as transaction integrity, response time, and breach detection accuracy were evaluated, showing improved security and system performance. The results highlight that the proposed architecture reduced fraudulent transactions by 90%, improved breach detection accuracy to 98%, and ensured secure transaction validation within a latency of 0.05 seconds. These findings emphasize the importance of cybersecurity in the deployment of LLM-driven robotic systems and suggest a framework adaptable to various online platforms.",
+      "published": "2025-03-17T01:01:10Z",
+      "primary_category": "cs.CR",
+      "doi": "10.1109/ICDSCNC62492.2024.10939862",
+      "authors": [
+        "Shraddha Pradipbhai Shah",
+        "Aditya Vilas Deshpande"
+      ]
+    },
+    {
+      "id": "2503.04798v3",
+      "title": "Advancing MAPF Toward the Real World: A Scalable Multi-Agent Realistic Testbed (SMART)",
+      "pdf_url": "https://arxiv.org/pdf/2503.04798v3",
+      "summary": "We present Scalable Multi-Agent Realistic Testbed (SMART), a realistic and efficient software tool for evaluating Multi-Agent Path Finding (MAPF) algorithms. MAPF focuses on planning collision-free paths for a group of robots. While state-of-the-art MAPF planners can plan paths for hundreds of robots in seconds, they often rely on simplified robot models, making their real-world performance unclear. Researchers typically lack access to hundreds of physical robots in laboratory settings to evaluate the algorithms. Meanwhile, industrial professionals who lack expertise in MAPF require an easy-to-use simulator to efficiently test and understand the performance of MAPF planners in their specific settings. SMART fills this gap with several advantages: (1) SMART uses physics-engine-based simulators to create realistic simulation environments, accounting for complex real-world factors such as robot kinodynamics and execution uncertainties, (2) SMART uses an execution monitor framework based on the Action Dependency Graph, facilitating seamless integration with various MAPF planners and robot models, and (3) SMART scales to thousands of robots. The code is publicly available at https://github.com/smart-mapf/smart with an online service available at https://smart-mapf.github.io/demo/.",
+      "published": "2025-03-03T05:26:59Z",
+      "primary_category": "cs.RO",
+      "doi": "10.1109/LRA.2026.3688062",
+      "authors": [
+        "Jingtian Yan",
+        "Zhifei Li",
+        "William Kang",
+        "Kevin Zheng",
+        "Yulun Zhang",
+        "Zhe Chen",
+        "Yue Zhang",
+        "Daniel Harabor",
+        "Stephen F. Smith",
+        "Jiaoyang Li"
+      ]
+    },
+    {
+      "id": "2502.12837v1",
+      "title": "Toward Cybersecurity Testing and Monitoring of IoT Ecosystems",
+      "pdf_url": "https://arxiv.org/pdf/2502.12837v1",
+      "summary": "We describe a framework and tool specification that represents a step towards cybersecurity testing and monitoring of IoT ecosystems. We begin with challenges from a previous paper and discuss an integrated approach and tools to enable testing and monitoring to address these challenges. We also describe exemplary use cases of IoT ecosystems and propose approaches to address the challenges using the framework and tools. The current status of this work is that the specification and conceptualisation is complete, use cases are understood with clear challenges and implementation / extension of the tools and framework is underway with tools at different stages of development. Several key observations have been made throughout this work, as follows. 1) Tools may be used in multiple different combinations, and ad-hoc use is also encouraged, where one tool may provide clues and other tools executed to undertake further investigations based on initial results. 2) Automated execution of tool chains is supported by workflows. 3) support for immutable storage of audit records of tests and results is an important requirement. 4) Indicators (observations or measurements representing information of relevance for assessment of cyber security) are a key mechanism for intercommunication between one tool and another, or with the operator. 5) Mapping this work to established security development lifecycles is a useful means of determining applicability and utility of the tools and framework. 6) There is a key interplay between devices and systems. 7) Anomaly detection in multiple forms is a key means of runtime monitoring. 8) Considerable investigation is needed related to the specifics of each device / system as an item of further work.",
+      "published": "2025-02-18T13:10:47Z",
+      "comment": "Preprint of Paper submitted to Springer Nature Computer Science",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Steve Taylor",
+        "Panos Melas",
+        "Martin Gile Jaatun",
+        "Aida Omerovic",
+        "Robert Seidl",
+        "Norbert Goetze",
+        "Jens Kuhr",
+        "Dmytro Prosvirin",
+        "Manuel Leone",
+        "Paolo De Lutiis",
+        "Andrey Kuznetsov",
+        "Anatoliy Gritskevich",
+        "George N. Triantafyllou",
+        "Antonis Mpantis",
+        "Oscar Garcia Perales",
+        "Bernd-Ludwig Wenning",
+        "Sayon Duttagupta"
+      ]
+    },
+    {
+      "id": "2502.12460v1",
+      "title": "LMN: A Tool for Generating Machine Enforceable Policies from Natural Language Access Control Rules using LLMs",
+      "pdf_url": "https://arxiv.org/pdf/2502.12460v1",
+      "summary": "Organizations often lay down rules or guidelines called Natural Language Access Control Policies (NLACPs) for specifying who gets access to which information and when. However, these cannot be directly used in a target access control model like Attribute-based Access Control (ABAC). Manually translating the NLACP rules into Machine Enforceable Security Policies (MESPs) is both time consuming and resource intensive, rendering it infeasible especially for large organizations. Automated machine translation workflows, on the other hand, require information security officers to be adept at using such processes. To effectively address this problem, we have developed a free web-based publicly accessible tool called LMN (LLMs for generating MESPs from NLACPs) that takes an NLACP as input and converts it into a corresponding MESP. Internally, LMN uses the GPT 3.5 API calls and an appropriately chosen prompt. Extensive experiments with different prompts and performance metrics firmly establish the usefulness of LMN.",
+      "published": "2025-02-18T02:45:46Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Pratik Sonune",
+        "Ritwik Rai",
+        "Shamik Sural",
+        "Vijayalakshmi Atluri",
+        "Ashish Kundu"
+      ]
+    },
+    {
+      "id": "2502.11448v2",
+      "title": "AGrail: A Lifelong Agent Guardrail with Effective and Adaptive Safety Detection",
+      "pdf_url": "https://arxiv.org/pdf/2502.11448v2",
+      "summary": "The rapid advancements in Large Language Models (LLMs) have enabled their deployment as autonomous agents for handling complex tasks in dynamic environments. These LLMs demonstrate strong problem-solving capabilities and adaptability to multifaceted scenarios. However, their use as agents also introduces significant risks, including task-specific risks, which are identified by the agent administrator based on the specific task requirements and constraints, and systemic risks, which stem from vulnerabilities in their design or interactions, potentially compromising confidentiality, integrity, or availability (CIA) of information and triggering security risks. Existing defense agencies fail to adaptively and effectively mitigate these risks. In this paper, we propose AGrail, a lifelong agent guardrail to enhance LLM agent safety, which features adaptive safety check generation, effective safety check optimization, and tool compatibility and flexibility. Extensive experiments demonstrate that AGrail not only achieves strong performance against task-specific and system risks but also exhibits transferability across different LLM agents' tasks.",
+      "published": "2025-02-17T05:12:33Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Weidi Luo",
+        "Shenghong Dai",
+        "Xiaogeng Liu",
+        "Suman Banerjee",
+        "Huan Sun",
+        "Muhao Chen",
+        "Chaowei Xiao"
+      ]
+    },
+    {
+      "id": "2501.05501v2",
+      "title": "Strategy Masking: A Method for Guardrails in Value-based Reinforcement Learning Agents",
+      "pdf_url": "https://arxiv.org/pdf/2501.05501v2",
+      "summary": "The use of reward functions to structure AI learning and decision making is core to the current reinforcement learning paradigm; however, without careful design of reward functions, agents can learn to solve problems in ways that may be considered \"undesirable\" or \"unethical.\" Without thorough understanding of the incentives a reward function creates, it can be difficult to impose principled yet general control mechanisms over its behavior. In this paper, we study methods for constructing guardrails for AI agents that use reward functions to learn decision making. We introduce a novel approach, which we call strategy masking, to explicitly learn and then suppress undesirable AI agent behavior. We apply our method to study lying in AI agents and show that it can be used to effectively modify agent behavior by suppressing lying post-training without compromising agent ability to perform effectively.",
+      "published": "2025-01-09T18:43:05Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Jonathan Keane",
+        "Sam Keyser",
+        "Jeremy Kedziora"
+      ]
+    },
+    {
+      "id": "2412.16682v1",
+      "title": "The Task Shield: Enforcing Task Alignment to Defend Against Indirect Prompt Injection in LLM Agents",
+      "pdf_url": "https://arxiv.org/pdf/2412.16682v1",
+      "summary": "Large Language Model (LLM) agents are increasingly being deployed as conversational assistants capable of performing complex real-world tasks through tool integration. This enhanced ability to interact with external systems and process various data sources, while powerful, introduces significant security vulnerabilities. In particular, indirect prompt injection attacks pose a critical threat, where malicious instructions embedded within external data sources can manipulate agents to deviate from user intentions. While existing defenses based on rule constraints, source spotlighting, and authentication protocols show promise, they struggle to maintain robust security while preserving task functionality. We propose a novel and orthogonal perspective that reframes agent security from preventing harmful actions to ensuring task alignment, requiring every agent action to serve user objectives. Based on this insight, we develop Task Shield, a test-time defense mechanism that systematically verifies whether each instruction and tool call contributes to user-specified goals. Through experiments on the AgentDojo benchmark, we demonstrate that Task Shield reduces attack success rates (2.07\\%) while maintaining high task utility (69.79\\%) on GPT-4o.",
+      "published": "2024-12-21T16:17:48Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Feiran Jia",
+        "Tong Wu",
+        "Xin Qin",
+        "Anna Squicciarini"
+      ]
+    },
+    {
+      "id": "2412.13520v1",
+      "title": "ROMAS: A Role-Based Multi-Agent System for Database monitoring and Planning",
+      "pdf_url": "https://arxiv.org/pdf/2412.13520v1",
+      "summary": "In recent years, Large Language Models (LLMs) have demonstrated remarkable capabilities in data analytics when integrated with Multi-Agent Systems (MAS). However, these systems often struggle with complex tasks that involve diverse functional requirements and intricate data processing challenges, necessitating customized solutions that lack broad applicability. Furthermore, current MAS fail to emulate essential human-like traits such as self-planning, self-monitoring, and collaborative work in dynamic environments, leading to inefficiencies and resource wastage. To address these limitations, we propose ROMAS, a novel Role-Based M ulti-A gent System designed to adapt to various scenarios while enabling low code development and one-click deployment. ROMAS has been effectively deployed in DB-GPT [Xue et al., 2023a, 2024b], a well-known project utilizing LLM-powered database analytics, showcasing its practical utility in real-world scenarios. By integrating role-based collaborative mechanisms for self-monitoring and self-planning, and leveraging existing MAS capabilities to enhance database interactions, ROMAS offers a more effective and versatile solution. Experimental evaluations of ROMAS demonstrate its superiority across multiple scenarios, highlighting its potential to advance the field of multi-agent data analytics.",
+      "published": "2024-12-18T05:45:39Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Yi Huang",
+        "Fangyin Cheng",
+        "Fan Zhou",
+        "Jiahui Li",
+        "Jian Gong",
+        "Hongjun Yang",
+        "Zhidong Fan",
+        "Caigao Jiang",
+        "Siqiao Xue",
+        "Faqiang Chen"
+      ]
+    },
+    {
+      "id": "2411.19000v4",
+      "title": "An AI-Driven Multimodal Smart Home Platform for Continuous Monitoring and Assistance in Post-Stroke Motor Impairment",
+      "pdf_url": "https://arxiv.org/pdf/2411.19000v4",
+      "summary": "At-home rehabilitation for post-stroke patients presents significant challenges, as continuous, personalized care is often limited outside clinical settings. Moreover, the lack of integrated solutions capable of simultaneously monitoring motor recovery and providing intelligent assistance in home environments hampers rehabilitation outcomes. Here, we present a multimodal smart home platform designed for continuous, at-home rehabilitation of post-stroke patients, integrating wearable sensing, ambient monitoring, and adaptive automation. A plantar pressure insole equipped with a machine learning pipeline classifies users into motor recovery stages with up to 94\\% accuracy, enabling quantitative tracking of walking patterns during daily activities. An optional head-mounted eye-tracking module, together with ambient sensors such as cameras and microphones, supports seamless hands-free control of household devices with a 100\\% success rate and sub-second response time. These data streams are fused locally via a hierarchical Internet of Things (IoT) architecture, ensuring low latency and data privacy. An embedded large language model (LLM) agent, Auto-Care, continuously interprets multimodal data to provide real-time interventions -- issuing personalized reminders, adjusting environmental conditions, and notifying caregivers. Implemented in a post-stroke context, this integrated smart home platform increased mean user satisfaction from 3.9 $\\pm$ 0.8 in conventional home environments to 8.4 $\\pm$ 0.6 with the full system ($n=20$). Beyond stroke, the system offers a scalable, patient-centered framework with potential for long-term use in broader neurorehabilitation and aging-in-place applications.",
+      "published": "2024-11-28T09:04:39Z",
+      "comment": "5 figures, 41 references",
+      "primary_category": "cs.HC",
+      "doi": "10.1109/TNSRE.2025.3645093",
+      "authors": [
+        "Chenyu Tang",
+        "Ruizhi Zhang",
+        "Shuo Gao",
+        "Zihe Zhao",
+        "Zibo Zhang",
+        "Jiaqi Wang",
+        "Cong Li",
+        "Junliang Chen",
+        "Yanning Dai",
+        "Shengbo Wang",
+        "Ruoyu Juan",
+        "Qiaoying Li",
+        "Ruimou Xie",
+        "Xuhang Chen",
+        "Xinkai Zhou",
+        "Yunjia Xia",
+        "Jianan Chen",
+        "Fanghao Lu",
+        "Xin Li",
+        "Ninglli Wang",
+        "Peter Smielewski",
+        "Yu Pan",
+        "Hubin Zhao",
+        "Luigi G. Occhipinti"
+      ]
+    },
+    {
+      "id": "2411.04867v3",
+      "title": "Think Smart, Act SMARL! Analyzing Probabilistic Logic Shields for Multi-Agent Reinforcement Learning",
+      "pdf_url": "https://arxiv.org/pdf/2411.04867v3",
+      "summary": "Safe reinforcement learning (RL) is crucial for real-world applications, and multi-agent interactions introduce additional safety challenges. While Probabilistic Logic Shields (PLS) has been a powerful proposal to enforce safety in single-agent RL, their generalizability to multi-agent settings remains unexplored. In this paper, we address this gap by conducting extensive analyses of PLS within decentralized, multi-agent environments, and in doing so, propose $\\textbf{Shielded Multi-Agent Reinforcement Learning (SMARL)}$ as a general framework for steering MARL towards norm-compliant outcomes. Our key contributions are: (1) a novel Probabilistic Logic Temporal Difference (PLTD) update for shielded, independent Q-learning, which incorporates probabilistic constraints directly into the value update process; (2) a probabilistic logic policy gradient method for shielded PPO with formal safety guarantees for MARL; and (3) comprehensive evaluation across symmetric and asymmetrically shielded $n$-player game-theoretic benchmarks, demonstrating fewer constraint violations and significantly better cooperation under normative constraints. These results position SMARL as an effective mechanism for equilibrium selection, paving the way toward safer, socially aligned multi-agent systems.",
+      "published": "2024-11-07T16:59:32Z",
+      "comment": "Accepted to the 28th European Conference on Artificial Intelligence (ECAI 2025) --- 21 pages, 15 figures, Earlier title: \"Analyzing Probabilistic Logic Driven Safety in Multi-Agent Reinforcement Learning\" (changed for specificity and clarity)",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Satchit Chatterji",
+        "Erman Acar"
+      ]
+    },
+    {
+      "id": "2410.13919v2",
+      "title": "LLM Agent Honeypot: Monitoring AI Hacking Agents in the Wild",
+      "pdf_url": "https://arxiv.org/pdf/2410.13919v2",
+      "summary": "Attacks powered by Large Language Model (LLM) agents represent a growing threat to modern cybersecurity. To address this concern, we present LLM Honeypot, a system designed to monitor autonomous AI hacking agents. By augmenting a standard SSH honeypot with prompt injection and time-based analysis techniques, our framework aims to distinguish LLM agents among all attackers. Over a trial deployment of about three months in a public environment, we collected 8,130,731 hacking attempts and 8 potential AI agents. Our work demonstrates the emergence of AI-driven threats and their current level of usage, serving as an early warning of malicious LLM agents in the wild.",
+      "published": "2024-10-17T09:25:28Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        " Reworr",
+        "Dmitrii Volkov"
+      ]
+    },
+    {
+      "id": "2410.10460v2",
+      "title": "Compositional Shielding and Reinforcement Learning for Multi-Agent Systems",
+      "pdf_url": "https://arxiv.org/pdf/2410.10460v2",
+      "summary": "Deep reinforcement learning has emerged as a powerful tool for obtaining high-performance policies. However, the safety of these policies has been a long-standing issue. One promising paradigm to guarantee safety is a shield, which shields a policy from making unsafe actions. However, computing a shield scales exponentially in the number of state variables. This is a particular concern in multi-agent systems with many agents. In this work, we propose a novel approach for multi-agent shielding. We address scalability by computing individual shields for each agent. The challenge is that typical safety specifications are global properties, but the shields of individual agents only ensure local properties. Our key to overcome this challenge is to apply assume-guarantee reasoning. Specifically, we present a sound proof rule that decomposes a (global, complex) safety specification into (local, simple) obligations for the shields of the individual agents. Moreover, we show that applying the shields during reinforcement learning significantly improves the quality of the policies obtained for a given training budget. We demonstrate the effectiveness and scalability of our multi-agent shielding framework in two case studies, reducing the computation time from hours to seconds and achieving fast learning convergence.",
+      "published": "2024-10-14T12:52:48Z",
+      "primary_category": "cs.LO",
+      "journal_ref": "AAMAS 2025",
+      "authors": [
+        "Asger Horn Brorholt",
+        "Kim Guldstrand Larsen",
+        "Christian Schilling"
+      ]
+    },
+    {
+      "id": "2410.09117v1",
+      "title": "REDO: Execution-Free Runtime Error Detection for COding Agents",
+      "pdf_url": "https://arxiv.org/pdf/2410.09117v1",
+      "summary": "As LLM-based agents exhibit exceptional capabilities in addressing complex problems, there is a growing focus on developing coding agents to tackle increasingly sophisticated tasks. Despite their promising performance, these coding agents often produce programs or modifications that contain runtime errors, which can cause code failures and are difficult for static analysis tools to detect. Enhancing the ability of coding agents to statically identify such errors could significantly improve their overall performance. In this work, we introduce Execution-free Runtime Error Detection for COding Agents (REDO), a method that integrates LLMs with static analysis tools to detect runtime errors for coding agents, without code execution. Additionally, we propose a benchmark task, SWE-Bench-Error-Detection (SWEDE), based on SWE-Bench (lite), to evaluate error detection in repository-level problems with complex external dependencies. Finally, through both quantitative and qualitative analyses across various error detection tasks, we demonstrate that REDO outperforms current state-of-the-art methods by achieving a 11.0% higher accuracy and 9.1% higher weighted F1 score; and provide insights into the advantages of incorporating LLMs for error detection.",
+      "published": "2024-10-10T18:06:29Z",
+      "comment": "27 pages, 13 figures, 6 tables",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Shou Li",
+        "Andrey Kan",
+        "Laurent Callot",
+        "Bhavana Bhasker",
+        "Muhammad Shihab Rashid",
+        "Timothy B Esler"
+      ]
+    },
+    {
+      "id": "2408.02205v4",
+      "title": "Swiss Cheese Model for AI Safety: A Taxonomy and Reference Architecture for Multi-Layered Guardrails of Foundation Model Based Agents",
+      "pdf_url": "https://arxiv.org/pdf/2408.02205v4",
+      "summary": "Foundation Model (FM)-based agents are revolutionizing application development across various domains. However, their rapidly growing capabilities and autonomy have raised significant concerns about AI safety. Researchers are exploring better ways to design guardrails to ensure that the runtime behavior of FM-based agents remains within specific boundaries. Nevertheless, designing effective runtime guardrails is challenging due to the agents' autonomous and non-deterministic behavior. The involvement of multiple pipeline stages and agent artifacts, such as goals, plans, tools, at runtime further complicates these issues. Addressing these challenges at runtime requires multi-layered guardrails that operate effectively at various levels of the agent architecture. Therefore, in this paper, based on the results of a systematic literature review, we present a comprehensive taxonomy of runtime guardrails for FM-based agents to identify the key quality attributes for guardrails and design dimensions. Inspired by the Swiss Cheese Model, we also propose a reference architecture for designing multi-layered runtime guardrails for FM-based agents, which includes three dimensions: quality attributes, pipelines, and artifacts. The proposed taxonomy and reference architecture provide concrete and robust guidance for researchers and practitioners to build AI-safety-by-design from a software architecture perspective.",
+      "published": "2024-08-05T03:08:51Z",
+      "comment": "12 pages",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Md Shamsujjoha",
+        "Qinghua Lu",
+        "Dehai Zhao",
+        "Liming Zhu"
+      ]
+    },
+    {
+      "id": "2408.01055v2",
+      "title": "Towards Agentic Runtime Healing",
+      "pdf_url": "https://arxiv.org/pdf/2408.01055v2",
+      "summary": "Self-healing systems have long been a focus of research, aiming to enable software to recover from unexpected runtime errors without human intervention. Traditional approaches rely on predefined heuristic rules, such as reusing error handlers or rolling back to checkpoints, but these methods struggle to adapt to the diverse range of runtime errors. The emergence of Large Language Models offers a new opportunity to address this challenge. Leveraging their ability to understand and generate code and natural language, we propose using LLMs to dynamically generate error-handling strategies in real time, tailored to specific runtime contexts such as error messages and program states. We demonstrate the feasibility of this approach by designing such a framework, Healer, and empirically showing that it can handle runtime errors with a high success rate. When an unanticipated runtime error occurs, Healer leverages its internal LLM to generate bespoke error-handling code. The generated healing code is then executed to produce a corrected program state, allowing the program to continue execution with minimal disruption. We evaluate Healer across four code datasets and three state-of-the-art LLMs (GPT-3.5, GPT-4, and CodeQwen-7B), where GPT-4 can successfully recover from 72.8% of runtime errors, underscoring the promise of LLMs in this domain. Despite these promising results, challenges remain, particularly regarding the trustworthiness of LLM-generated code and its integration into existing systems. We mention potential solutions, such as safety checks and Healer-aware programming, to mitigate risks and ensure reliable operation. This work represents the first step toward agentic runtime healing, paving the way for more adaptive, resilient, and self-healing software systems.",
+      "published": "2024-08-02T07:03:00Z",
+      "comment": "Accepted by CACM",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Zhensu Sun",
+        "Haotian Zhu",
+        "Bowen Xu",
+        "Xiaoning Du",
+        "Li Li",
+        "David Lo"
+      ]
+    },
+    {
+      "id": "2404.06921v1",
+      "title": "GoEX: Perspectives and Designs Towards a Runtime for Autonomous LLM Applications",
+      "pdf_url": "https://arxiv.org/pdf/2404.06921v1",
+      "summary": "Large Language Models (LLMs) are evolving beyond their classical role of providing information within dialogue systems to actively engaging with tools and performing actions on real-world applications and services. Today, humans verify the correctness and appropriateness of the LLM-generated outputs (e.g., code, functions, or actions) before putting them into real-world execution. This poses significant challenges as code comprehension is well known to be notoriously difficult. In this paper, we study how humans can efficiently collaborate with, delegate to, and supervise autonomous LLMs in the future. We argue that in many cases, \"post-facto validation\" - verifying the correctness of a proposed action after seeing the output - is much easier than the aforementioned \"pre-facto validation\" setting. The core concept behind enabling a post-facto validation system is the integration of an intuitive undo feature, and establishing a damage confinement for the LLM-generated actions as effective strategies to mitigate the associated risks. Using this, a human can now either revert the effect of an LLM-generated output or be confident that the potential risk is bounded. We believe this is critical to unlock the potential for LLM agents to interact with applications and services with limited (post-facto) human involvement. We describe the design and implementation of our open-source runtime for executing LLM actions, Gorilla Execution Engine (GoEX), and present open research questions towards realizing the goal of LLMs and applications interacting with each other with minimal human supervision. We release GoEX at https://github.com/ShishirPatil/gorilla/.",
+      "published": "2024-04-10T11:17:33Z",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Shishir G. Patil",
+        "Tianjun Zhang",
+        "Vivian Fang",
+        "Noppapon C.",
+        "Roy Huang",
+        "Aaron Hao",
+        "Martin Casado",
+        "Joseph E. Gonzalez",
+        "Raluca Ada Popa",
+        "Ion Stoica"
+      ]
+    },
+    {
+      "id": "2401.16461v3",
+      "title": "Norm Enforcement with a Soft Touch: Faster Emergence, Happier Agents",
+      "pdf_url": "https://arxiv.org/pdf/2401.16461v3",
+      "summary": "A multiagent system is a society of autonomous agents whose interactions can be regulated via social norms. In general, the norms of a society are not hardcoded but emerge from the agents' interactions. Specifically, how the agents in a society react to each other's behavior and respond to the reactions of others determines which norms emerge in the society. We think of these reactions by an agent to the satisfactory or unsatisfactory behaviors of another agent as communications from the first agent to the second agent. Understanding these communications is a kind of social intelligence: these communications provide natural drivers for norm emergence by pushing agents toward certain behaviors, which can become established as norms. Whereas it is well-known that sanctioning can lead to the emergence of norms, we posit that a broader kind of social intelligence can prove more effective in promoting cooperation in a multiagent system.   Accordingly, we develop Nest, a framework that models social intelligence via a wider variety of communications and understanding of them than in previous work. To evaluate Nest, we develop a simulated pandemic environment and conduct simulation experiments to compare Nest with baselines considering a combination of three kinds of social communication: sanction, tell, and hint.   We find that societies formed of Nest agents achieve norms faster. Moreover, Nest agents effectively avoid undesirable consequences, which are negative sanctions and deviation from goals, and yield higher satisfaction for themselves than baseline agents despite requiring only an equivalent amount of information.",
+      "published": "2024-01-29T11:09:45Z",
+      "comment": "12 pages, 11 figures, 5 tables (and supplementary material with code availability and additional results), accepted at AAMAS 2024",
+      "primary_category": "cs.MA",
+      "authors": [
+        "Sz-Ting Tzeng",
+        "Nirav Ajmeri",
+        "Munindar P. Singh"
+      ]
+    },
+    {
+      "id": "2401.04631v1",
+      "title": "Deep Reinforcement Multi-agent Learning framework for Information Gathering with Local Gaussian Processes for Water Monitoring",
+      "pdf_url": "https://arxiv.org/pdf/2401.04631v1",
+      "summary": "The conservation of hydrological resources involves continuously monitoring their contamination. A multi-agent system composed of autonomous surface vehicles is proposed in this paper to efficiently monitor the water quality. To achieve a safe control of the fleet, the fleet policy should be able to act based on measurements and to the the fleet state. It is proposed to use Local Gaussian Processes and Deep Reinforcement Learning to jointly obtain effective monitoring policies. Local Gaussian processes, unlike classical global Gaussian processes, can accurately model the information in a dissimilar spatial correlation which captures more accurately the water quality information. A Deep convolutional policy is proposed, that bases the decisions on the observation on the mean and variance of this model, by means of an information gain reward. Using a Double Deep Q-Learning algorithm, agents are trained to minimize the estimation error in a safe manner thanks to a Consensus-based heuristic. Simulation results indicate an improvement of up to 24% in terms of the mean absolute error with the proposed models. Also, training results with 1-3 agents indicate that our proposed approach returns 20% and 24% smaller average estimation errors for, respectively, monitoring water quality variables and monitoring algae blooms, as compared to state-of-the-art approaches",
+      "published": "2024-01-09T15:58:15Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Samuel Yanes Luis",
+        "Dmitriy Shutin",
+        "Juan Marchal Gómez",
+        "Daniel Gutiérrez Reina",
+        "Sergio Toral Marín"
+      ]
+    },
+    {
+      "id": "2310.17410v1",
+      "title": "Synthesizing Efficiently Monitorable Formulas in Metric Temporal Logic",
+      "pdf_url": "https://arxiv.org/pdf/2310.17410v1",
+      "summary": "In runtime verification, manually formalizing a specification for monitoring system executions is a tedious and error-prone process. To address this issue, we consider the problem of automatically synthesizing formal specifications from system executions. To demonstrate our approach, we consider the popular specification language Metric Temporal Logic (MTL), which is particularly tailored towards specifying temporal properties for cyber-physical systems (CPS). Most of the classical approaches for synthesizing temporal logic formulas aim at minimizing the size of the formula. However, for efficiency in monitoring, along with the size, the amount of \"lookahead\" required for the specification becomes relevant, especially for safety-critical applications. We formalize this notion and devise a learning algorithm that synthesizes concise formulas having bounded lookahead. To do so, our algorithm reduces the synthesis task to a series of satisfiability problems in Linear Real Arithmetic (LRA) and generates MTL formulas from their satisfying assignments. The reduction uses a novel encoding of a popular MTL monitoring procedure using LRA. Finally, we implement our algorithm in a tool called TEAL and demonstrate its ability to synthesize efficiently monitorable MTL formulas in a CPS application.",
+      "published": "2023-10-26T14:13:15Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Ritam Raha",
+        "Rajarshi Roy",
+        "Nathanael Fijalkow",
+        "Daniel Neider",
+        "Guillermo A. Perez"
+      ]
+    },
+    {
+      "id": "2309.10576v2",
+      "title": "PDRL: Multi-Agent based Reinforcement Learning for Predictive Monitoring",
+      "pdf_url": "https://arxiv.org/pdf/2309.10576v2",
+      "summary": "Reinforcement learning has been increasingly applied in monitoring applications because of its ability to learn from previous experiences and can make adaptive decisions. However, existing machine learning-based health monitoring applications are mostly supervised learning algorithms, trained on labels and they cannot make adaptive decisions in an uncertain complex environment. This study proposes a novel and generic system, predictive deep reinforcement learning (PDRL) with multiple RL agents in a time series forecasting environment. The proposed generic framework accommodates virtual Deep Q Network (DQN) agents to monitor predicted future states of a complex environment with a well-defined reward policy so that the agent learns existing knowledge while maximizing their rewards. In the evaluation process of the proposed framework, three DRL agents were deployed to monitor a subject's future heart rate, respiration, and temperature predicted using a BiLSTM model. With each iteration, the three agents were able to learn the associated patterns and their cumulative rewards gradually increased. It outperformed the baseline models for all three monitoring agents. The proposed PDRL framework is able to achieve state-of-the-art performance in the time series forecasting process. The proposed DRL agents and deep learning model in the PDRL framework are customized to implement the transfer learning in other forecasting applications like traffic and weather and monitor their states. The PDRL framework is able to learn the future states of the traffic and weather forecasting and the cumulative rewards are gradually increasing over each episode.",
+      "published": "2023-09-19T12:35:08Z",
+      "comment": "This work has been submitted to the Springer for possible publication",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Thanveer Shaik",
+        "Xiaohui Tao",
+        "Lin Li",
+        "Haoran Xie",
+        "U R Acharya",
+        "Raj Gururajan",
+        "Xujuan Zhou"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R00216",
+    "arxiv_id": "2503.07044",
+    "decision": "include",
+    "code": null,
+    "reason": "Notebook code-execution agent; self-debugging repair ablated, empirical data-science benchmarks."
+  },
+  {
+    "record_id": "R00221",
+    "arxiv_id": "2503.11951",
+    "decision": "include",
+    "code": null,
+    "reason": "Saga compensation and checkpoint recovery for multi-agent planning; empirical evaluation."
+  },
+  {
+    "record_id": "R02556",
+    "arxiv_id": "2608.13900",
+    "decision": "include",
+    "code": null,
+    "reason": "Transactional atomicity yields rollback/recovery for tool agents; benchmarked with ablations."
+  },
+  {
+    "record_id": "R02563",
+    "arxiv_id": "2608.14354",
+    "decision": "include",
+    "code": null,
+    "reason": "Re-anchoring restores archived agent states and replans; MLE-bench mechanism ablations."
+  },
+  {
+    "record_id": "R02564",
+    "arxiv_id": "2608.14380",
+    "decision": "include",
+    "code": null,
+    "reason": "Checkpoint-rewind rollback of agent context and environment; MettleBench experiments."
+  }
+]

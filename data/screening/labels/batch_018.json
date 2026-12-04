@@ -1,0 +1,352 @@
+[
+ {
+  "record_id": "R00851",
+  "arxiv_id": "2601.03555",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "RL reward design for training tool-using models; no recovery or safety focus"
+ },
+ {
+  "record_id": "R00852",
+  "arxiv_id": "2601.03624",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Design-pattern architecture paper; unclear whether recovery or verification patterns covered"
+ },
+ {
+  "record_id": "R00853",
+  "arxiv_id": "2601.04285",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "Rules-based air-traffic agent; not an LLM tool-calling agent"
+ },
+ {
+  "record_id": "R00854",
+  "arxiv_id": "2601.04416",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "Conceptual analysis of human expert error; no LLM agents"
+ },
+ {
+  "record_id": "R00855",
+  "arxiv_id": "2601.04566",
+  "decision": "include",
+  "code": null,
+  "reason": "Evaluates backdoor attacks propagating across tool-using agent workflow stages"
+ },
+ {
+  "record_id": "R00856",
+  "arxiv_id": "2601.04583",
+  "decision": "exclude",
+  "code": "E1",
+  "reason": "Survey systematizing agent-blockchain interoperability; secondary literature, not original research"
+ },
+ {
+  "record_id": "R00857",
+  "arxiv_id": "2601.04688",
+  "decision": "include",
+  "code": null,
+  "reason": "Hoare-style contract verification gates LLM tool calls at runtime"
+ },
+ {
+  "record_id": "R00858",
+  "arxiv_id": "2601.04736",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "Conversational multimodal safety alignment; no tool-calling agents involved"
+ },
+ {
+  "record_id": "R00859",
+  "arxiv_id": "2601.04795",
+  "decision": "include",
+  "code": null,
+  "reason": "Defends tool-calling agents against indirect prompt injection via tool-result parsing"
+ },
+ {
+  "record_id": "R00860",
+  "arxiv_id": "2601.04819",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "Drawing-understanding benchmark for vision models; not tool-calling agents"
+ },
+ {
+  "record_id": "R00861",
+  "arxiv_id": "2601.05101",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Cross-lingual tool-calling capability benchmark; no recovery or safety intervention"
+ },
+ {
+  "record_id": "R00862",
+  "arxiv_id": "2601.05111",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Likely survey of agentic evaluation; truncated abstract, contribution type unclear"
+ },
+ {
+  "record_id": "R00863",
+  "arxiv_id": "2601.05215",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Memory-focused Minecraft benchmark; repair attempts logged, not recovery intervention"
+ },
+ {
+  "record_id": "R00864",
+  "arxiv_id": "2601.05256",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Water-monitoring application; no recovery, isolation, verification, or safety evaluation"
+ },
+ {
+  "record_id": "R00865",
+  "arxiv_id": "2601.05366",
+  "decision": "include",
+  "code": null,
+  "reason": "Diagnostic benchmark of tool-calling execution failure modes; tool-failure evaluation"
+ },
+ {
+  "record_id": "R00866",
+  "arxiv_id": "2601.05467",
+  "decision": "include",
+  "code": null,
+  "reason": "Secure transpilation and sandboxed execution isolate LLM-generated code"
+ },
+ {
+  "record_id": "R00867",
+  "arxiv_id": "2601.05755",
+  "decision": "include",
+  "code": null,
+  "reason": "Verify-before-commit runtime gates defend agents against tool-stream injection"
+ },
+ {
+  "record_id": "R00868",
+  "arxiv_id": "2601.06112",
+  "decision": "include",
+  "code": null,
+  "reason": "Benchmarks agent fault tolerance under controlled tool and API failures"
+ },
+ {
+  "record_id": "R00869",
+  "arxiv_id": "2601.06188",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "Distributed constraint optimization algorithms; not LLM tool-calling agents"
+ },
+ {
+  "record_id": "R00870",
+  "arxiv_id": "2601.06235",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "AI-glasses application system; no recovery or safety intervention"
+ },
+ {
+  "record_id": "R00871",
+  "arxiv_id": "2601.06301",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Web-scraping capability benchmark; no recovery or safety focus"
+ },
+ {
+  "record_id": "R00872",
+  "arxiv_id": "2601.06606",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Context engineering for data-science automation; no recovery or safety focus"
+ },
+ {
+  "record_id": "R00873",
+  "arxiv_id": "2601.06676",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Interactive clarification benchmark for research agents; no recovery or safety"
+ },
+ {
+  "record_id": "R00874",
+  "arxiv_id": "2601.06733",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "Resilience framework for non-LLM multi-agent communication networks"
+ },
+ {
+  "record_id": "R00875",
+  "arxiv_id": "2601.06818",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Hallucination attribution benchmark; diagnosis only, no recovery or safety"
+ },
+ {
+  "record_id": "R00876",
+  "arxiv_id": "2601.07072",
+  "decision": "include",
+  "code": null,
+  "reason": "Indirect prompt injection attack evaluation on retrieval-reliant LLM systems"
+ },
+ {
+  "record_id": "R00877",
+  "arxiv_id": "2601.07148",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Temporal reasoning benchmark with tool use; no recovery or safety"
+ },
+ {
+  "record_id": "R00878",
+  "arxiv_id": "2601.07190",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Context compression and memory management; no recovery or safety focus"
+ },
+ {
+  "record_id": "R00879",
+  "arxiv_id": "2601.07264",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Calibration analysis of tool-use agents; no recovery or safety"
+ },
+ {
+  "record_id": "R00880",
+  "arxiv_id": "2601.07342",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Agents diagnose external infrastructure faults; not agent fault recovery"
+ },
+ {
+  "record_id": "R00881",
+  "arxiv_id": "2601.07376",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Training infrastructure for agentic RL; no recovery or safety focus"
+ },
+ {
+  "record_id": "R00882",
+  "arxiv_id": "2601.07395",
+  "decision": "include",
+  "code": null,
+  "reason": "Evaluates implicit tool-poisoning attacks on MCP-based tool-calling agents"
+ },
+ {
+  "record_id": "R00883",
+  "arxiv_id": "2601.07504",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Development platform for agent workflow evaluation; no recovery or safety"
+ },
+ {
+  "record_id": "R00884",
+  "arxiv_id": "2601.07528",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "Bilingual question-answering benchmark; no tool-calling agents"
+ },
+ {
+  "record_id": "R00885",
+  "arxiv_id": "2601.07782",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Tool-retrieval query planning; no recovery or safety focus"
+ },
+ {
+  "record_id": "R00886",
+  "arxiv_id": "2601.07880",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Identity-posture task benchmark; no attack-defense or recovery evaluation"
+ },
+ {
+  "record_id": "R00887",
+  "arxiv_id": "2601.08012",
+  "decision": "include",
+  "code": null,
+  "reason": "Proposes verifiable safe tool use with runtime safety guarantees"
+ },
+ {
+  "record_id": "R00888",
+  "arxiv_id": "2601.08196",
+  "decision": "include",
+  "code": null,
+  "reason": "Temporal-logic oracle verification of tool-invocation regulatory compliance; runtime verification"
+ },
+ {
+  "record_id": "R00889",
+  "arxiv_id": "2601.08276",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "History-aware tool routing; no recovery or safety focus"
+ },
+ {
+  "record_id": "R00890",
+  "arxiv_id": "2601.09032",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "General capability evaluation in RL environment; no recovery or safety"
+ },
+ {
+  "record_id": "R00891",
+  "arxiv_id": "2601.09393",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "White-box observability benchmark; unclear whether fault or recovery metrics included"
+ },
+ {
+  "record_id": "R00892",
+  "arxiv_id": "2601.09680",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Monitors external supply disruptions; recovery is domain-level, not agent fault recovery"
+ },
+ {
+  "record_id": "R00893",
+  "arxiv_id": "2601.09883",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Information-flow orchestration paradigm; no recovery or safety focus"
+ },
+ {
+  "record_id": "R00894",
+  "arxiv_id": "2601.09923",
+  "decision": "include",
+  "code": null,
+  "reason": "Architectural isolation defends computer-use agents against prompt injection"
+ },
+ {
+  "record_id": "R00895",
+  "arxiv_id": "2601.10173",
+  "decision": "include",
+  "code": null,
+  "reason": "Reasoning-based safety alignment defends agents against indirect prompt injection"
+ },
+ {
+  "record_id": "R00896",
+  "arxiv_id": "2601.10355",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Tool-use trajectory synthesis pipeline; no recovery or safety focus"
+ },
+ {
+  "record_id": "R00897",
+  "arxiv_id": "2601.10440",
+  "decision": "include",
+  "code": null,
+  "reason": "Learned runtime access-control policies govern and constrain agent tool calls"
+ },
+ {
+  "record_id": "R00898",
+  "arxiv_id": "2601.10712",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "RL reward design for tool-integrated reasoning; no recovery or safety"
+ },
+ {
+  "record_id": "R00899",
+  "arxiv_id": "2601.10758",
+  "decision": "include",
+  "code": null,
+  "reason": "Controlled attack study on malicious-artifact adoption across agent domains"
+ },
+ {
+  "record_id": "R00900",
+  "arxiv_id": "2601.10820",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Planner-guided multi-agent feature engineering; no recovery or safety focus"
+ }
+]

@@ -1,0 +1,352 @@
+[
+ {
+  "record_id": "R03117",
+  "arxiv_id": "2610.00787",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Governance protocol for halt resolution, not recovery mechanism"
+ },
+ {
+  "record_id": "R03118",
+  "arxiv_id": "2610.00885",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Auditing and verification framework, no recovery mechanism"
+ },
+ {
+  "record_id": "R03122",
+  "arxiv_id": "2610.01138",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Action settlement arbitration, not failure recovery"
+ },
+ {
+  "record_id": "R03125",
+  "arxiv_id": "2610.01349",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Provenance-based capability enforcement, isolation only"
+ },
+ {
+  "record_id": "R03127",
+  "arxiv_id": "2610.02038",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Repair-timescale agent for long-horizon failures, empirical irrigation evaluation"
+ },
+ {
+  "record_id": "R03133",
+  "arxiv_id": "2610.02456",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "microVM sandbox usability work, isolation only"
+ },
+ {
+  "record_id": "R03134",
+  "arxiv_id": "2610.02569",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Resource authorization via digital twin, no recovery"
+ },
+ {
+  "record_id": "R03136",
+  "arxiv_id": "2610.02861",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Defense-in-depth containment architecture, isolation only"
+ },
+ {
+  "record_id": "R03137",
+  "arxiv_id": "2610.02928",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Mutation analysis of monitor suites, monitoring only"
+ },
+ {
+  "record_id": "R03138",
+  "arxiv_id": "2610.02994",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Core failure-management layer recovering agent failures, empirical"
+ },
+ {
+  "record_id": "R03140",
+  "arxiv_id": "2610.03089",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Dual-LLM architectural defense, isolation only"
+ },
+ {
+  "record_id": "R03142",
+  "arxiv_id": "2610.03213",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Per-call intent oversight, monitoring only"
+ },
+ {
+  "record_id": "R03144",
+  "arxiv_id": "2610.03434",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Runtime functional guardrail, no recovery mechanism"
+ },
+ {
+  "record_id": "R03145",
+  "arxiv_id": "2610.03448",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Detector benchmark evaluation only, no mechanism"
+ },
+ {
+  "record_id": "R03147",
+  "arxiv_id": "2610.03938",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Safety failure measurement study, no recovery defense"
+ },
+ {
+  "record_id": "R02273",
+  "arxiv_id": "2607.14570",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Structural monitoring approach, monitoring only"
+ },
+ {
+  "record_id": "R02276",
+  "arxiv_id": "2607.14754",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "MCP security detection system, no recovery mechanism"
+ },
+ {
+  "record_id": "R02278",
+  "arxiv_id": "2607.14903",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Multi-agent environment recovery for rehosting failures"
+ },
+ {
+  "record_id": "R02281",
+  "arxiv_id": "2607.15257",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Loop-breaking shared state; recovery contribution and evaluation unclear"
+ },
+ {
+  "record_id": "R02283",
+  "arxiv_id": "2607.15367",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Adaptive recovery loop on step failure, deployed system"
+ },
+ {
+  "record_id": "R02290",
+  "arxiv_id": "2607.16215",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Closed-loop remediation repairs failing outputs, extensive evaluation"
+ },
+ {
+  "record_id": "R02298",
+  "arxiv_id": "2607.17012",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Schema-bound instrument validation, no recovery mechanism"
+ },
+ {
+  "record_id": "R02299",
+  "arxiv_id": "2607.17044",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Reliability attribution study, not a recovery mechanism"
+ },
+ {
+  "record_id": "R01505",
+  "arxiv_id": "2604.19657",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Confidentiality execution environment, isolation only"
+ },
+ {
+  "record_id": "R01530",
+  "arxiv_id": "2604.23374",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Taint tracking information-flow control, no recovery"
+ },
+ {
+  "record_id": "R01533",
+  "arxiv_id": "2604.23646",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Separation-of-powers architectural enforcement, isolation only"
+ },
+ {
+  "record_id": "R01534",
+  "arxiv_id": "2604.23990",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Runtime evaluation framework, repair not core contribution"
+ },
+ {
+  "record_id": "R01536",
+  "arxiv_id": "2604.24118",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Semantic privilege separation defense, isolation only"
+ },
+ {
+  "record_id": "R01537",
+  "arxiv_id": "2604.24203",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "TEE attested auditing, no recovery mechanism"
+ },
+ {
+  "record_id": "R01539",
+  "arxiv_id": "2604.24477",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Anomaly monitoring benchmarking platform, no mechanism"
+ },
+ {
+  "record_id": "R01540",
+  "arxiv_id": "2604.24572",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Infrastructure architecture for reliability, no recovery mechanism"
+ },
+ {
+  "record_id": "R01542",
+  "arxiv_id": "2604.24686",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Viability-theory runtime governance framework, monitoring only"
+ },
+ {
+  "record_id": "R01543",
+  "arxiv_id": "2604.24826",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Guardrail product comparison, evaluation only"
+ },
+ {
+  "record_id": "R01544",
+  "arxiv_id": "2604.25135",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Failure-aware framework; whether recovery mechanism is core unclear"
+ },
+ {
+  "record_id": "R01547",
+  "arxiv_id": "2604.25555",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Zero-trust semantic gateway, authorization only"
+ },
+ {
+  "record_id": "R01548",
+  "arxiv_id": "2604.25562",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Screenshot injection detection, no recovery mechanism"
+ },
+ {
+  "record_id": "R01549",
+  "arxiv_id": "2604.25737",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Multi-agent decomposition reliability study, not recovery mechanism"
+ },
+ {
+  "record_id": "R01550",
+  "arxiv_id": "2604.26274",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Behavioral anomaly firewall, monitoring only"
+ },
+ {
+  "record_id": "R03255",
+  "arxiv_id": "2610.14488",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Empty title and abstract, insufficient evidence"
+ },
+ {
+  "record_id": "R03256",
+  "arxiv_id": "2610.14795",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Signed trajectory verification, tamper protection not recovery"
+ },
+ {
+  "record_id": "R03258",
+  "arxiv_id": "2610.14810",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Authorization contract control plane, prevention not recovery"
+ },
+ {
+  "record_id": "R03270",
+  "arxiv_id": "2610.15884",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Retry evaluation benchmark, no mechanism proposed"
+ },
+ {
+  "record_id": "R03272",
+  "arxiv_id": "2610.15991",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Revocation outcome monitor, monitoring only"
+ },
+ {
+  "record_id": "R01912",
+  "arxiv_id": "2606.03024",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Skill permission framework, no recovery mechanism"
+ },
+ {
+  "record_id": "R01922",
+  "arxiv_id": "2606.03895",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Capability-controlled runtime substrate, isolation only"
+ },
+ {
+  "record_id": "R01924",
+  "arxiv_id": "2606.04104",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Action certificate governance model, no recovery"
+ },
+ {
+  "record_id": "R01925",
+  "arxiv_id": "2606.04141",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Credential exfiltration detection, no recovery mechanism"
+ },
+ {
+  "record_id": "R01926",
+  "arxiv_id": "2606.04193",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Tamper-evident receipts for auditing, no recovery"
+ },
+ {
+  "record_id": "R01934",
+  "arxiv_id": "2606.04769",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "MCP inconsistency measurement study, detection only"
+ },
+ {
+  "record_id": "R01936",
+  "arxiv_id": "2606.04874",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Planning diagnostic benchmark, no mechanism"
+ }
+]

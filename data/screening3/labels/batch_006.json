@@ -1,0 +1,352 @@
+[
+ {
+  "record_id": "R00596",
+  "arxiv_id": "2510.05442",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Adversarial training defense against prompt injection; prevention, no recovery"
+ },
+ {
+  "record_id": "R02204",
+  "arxiv_id": "2607.06273",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Runtime diagnosis and guided recovery repairs failed trajectories; tau-bench evaluation"
+ },
+ {
+  "record_id": "R02206",
+  "arxiv_id": "2607.06624",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Production trajectory review benchmark; evaluation only, no recovery mechanism"
+ },
+ {
+  "record_id": "R02208",
+  "arxiv_id": "2607.07368",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Distributed attacks versus monitoring; attack and monitoring study, no recovery"
+ },
+ {
+  "record_id": "R02209",
+  "arxiv_id": "2607.07405",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Read-only pre-execution gates prevent policy-violating writes; prevention, no recovery"
+ },
+ {
+  "record_id": "R02210",
+  "arxiv_id": "2607.07461",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Vulnerability analysis plus tool-description mitigation; prevention, no recovery"
+ },
+ {
+  "record_id": "R02213",
+  "arxiv_id": "2607.07774",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Pre-execution gating judge for scope; guardrail, not recovery"
+ },
+ {
+  "record_id": "R02217",
+  "arxiv_id": "2607.08147",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Contextual least-privilege confinement defense; isolation, no recovery"
+ },
+ {
+  "record_id": "R02219",
+  "arxiv_id": "2607.08395",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Semantic token-flow interception firewall; guardrail, not recovery"
+ },
+ {
+  "record_id": "R02223",
+  "arxiv_id": "2607.09016",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Skill logical-relation benchmark; evaluation only, no recovery mechanism"
+ },
+ {
+  "record_id": "R02225",
+  "arxiv_id": "2607.09175",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Scoped verification of context updates before acceptance; prevention, not recovery"
+ },
+ {
+  "record_id": "R02230",
+  "arxiv_id": "2607.09770",
+  "decision": "exclude",
+  "code": "E9",
+  "reason": "Verification protocol for adaptive controllers; framework, not recovery mechanism"
+ },
+ {
+  "record_id": "R02231",
+  "arxiv_id": "2607.10059",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Abstention benchmark; evaluation only, no recovery mechanism"
+ },
+ {
+  "record_id": "R02233",
+  "arxiv_id": "2607.10490",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Prompt injection benchmark for network operations; evaluation only, no mechanism"
+ },
+ {
+  "record_id": "R02239",
+  "arxiv_id": "2607.11098",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Fault-injection reproduction workbench; testing tool, not recovery mechanism"
+ },
+ {
+  "record_id": "R02243",
+  "arxiv_id": "2607.11226",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Gateway runtime checks and constraint patches; prevention, no recovery mechanism"
+ },
+ {
+  "record_id": "R01270",
+  "arxiv_id": "2603.20340",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Fault localization and minimal local repair of skills; VisualWebArena experiments"
+ },
+ {
+  "record_id": "R01271",
+  "arxiv_id": "2603.20356",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Static pre-deployment verification of workflow graphs; no runtime recovery"
+ },
+ {
+  "record_id": "R01272",
+  "arxiv_id": "2603.20449",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "SMT solver enforcement of policy compliance; prevention, not recovery"
+ },
+ {
+  "record_id": "R01273",
+  "arxiv_id": "2603.20625",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Replay-or-fork mitigation for rollback attacks; guardrail, not recovery mechanism"
+ },
+ {
+  "record_id": "R01292",
+  "arxiv_id": "2603.23791",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Hybrid edge-cloud prompt injection defense; guardrail, no recovery"
+ },
+ {
+  "record_id": "R01295",
+  "arxiv_id": "2603.24414",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Real-time safety skills and watchers; monitoring, not recovery"
+ },
+ {
+  "record_id": "R01297",
+  "arxiv_id": "2603.24703",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "MCP adapters and benchmark with recovery scenarios; no mechanism proposed"
+ },
+ {
+  "record_id": "R01299",
+  "arxiv_id": "2603.24775",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Verifiable delegation identity protocol; access control, not recovery"
+ },
+ {
+  "record_id": "R03501",
+  "arxiv_id": "2610.38799",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Cross-boundary runtime injection attack; attack only, no recovery defense"
+ },
+ {
+  "record_id": "R03505",
+  "arxiv_id": "2610.39109",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Proof-carrying message attestation protocol; verification, not recovery"
+ },
+ {
+  "record_id": "R03506",
+  "arxiv_id": "2610.39155",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Least-privilege task asset identification; isolation, no recovery"
+ },
+ {
+  "record_id": "R03510",
+  "arxiv_id": "2610.39532",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Propagation-scoped privacy authorization policies; prevention, not recovery"
+ },
+ {
+  "record_id": "R03512",
+  "arxiv_id": "2610.39758",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Tool-output sanitization against injection; prevention, not recovery"
+ },
+ {
+  "record_id": "R03513",
+  "arxiv_id": "2610.40071",
+  "decision": "exclude",
+  "code": "E1",
+  "reason": "Agentic provenance governance position paper; conceptual, no empirical evaluation"
+ },
+ {
+  "record_id": "R03514",
+  "arxiv_id": "2610.40444",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Trajectory executability evaluation protocol; recovery metrics only, no mechanism"
+ },
+ {
+  "record_id": "R03516",
+  "arxiv_id": "2610.40714",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Privacy planning and sharing-gate defense; prevention, not recovery"
+ },
+ {
+  "record_id": "R03517",
+  "arxiv_id": "2610.40975",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Privilege-visibility empirical study; least-privilege mitigation, no recovery"
+ },
+ {
+  "record_id": "R03518",
+  "arxiv_id": "2610.40981",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Elastic authority acquisition model; access control, not recovery"
+ },
+ {
+  "record_id": "R03520",
+  "arxiv_id": "2610.41191",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Conflict-aware evidence verification study; robustness evaluation, no recovery"
+ },
+ {
+  "record_id": "R03521",
+  "arxiv_id": "2610.41397",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Cross-interface authorization protocol; access control, not recovery"
+ },
+ {
+  "record_id": "R03522",
+  "arxiv_id": "2610.41453",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Evidence-guided recovery from ambiguous tool outcomes and partial execution; empirical study"
+ },
+ {
+  "record_id": "R03525",
+  "arxiv_id": "2610.41564",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Verify-backtrack loop recovers failed preconditions via planning-state revision; benchmarked"
+ },
+ {
+  "record_id": "R03526",
+  "arxiv_id": "2610.41803",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Detector evaluation audit for hijacked agents; monitoring benchmark, no mechanism"
+ },
+ {
+  "record_id": "R03529",
+  "arxiv_id": "2610.41998",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Adversarial preference training against injection; prevention, no recovery"
+ },
+ {
+  "record_id": "R03534",
+  "arxiv_id": "2611.00729",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Capability-based runtime authorization wrapper; access control, not recovery"
+ },
+ {
+  "record_id": "R03535",
+  "arxiv_id": "2611.01001",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Symbolic pre-execution safety checks; guardrail, not recovery"
+ },
+ {
+  "record_id": "R03536",
+  "arxiv_id": "2611.01265",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Boundary contracts restrict editable artifacts; access control, no recovery"
+ },
+ {
+  "record_id": "R03540",
+  "arxiv_id": "2611.01449",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Governs scientific reporting decisions; filtering and governance, not recovery"
+ },
+ {
+  "record_id": "R03542",
+  "arxiv_id": "2611.01930",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Harness protocol fixes return observation; prevention of false success, not recovery"
+ },
+ {
+  "record_id": "R03544",
+  "arxiv_id": "2611.01976",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Tool-update supply-chain attack; attack evaluation only, no recovery defense"
+ },
+ {
+  "record_id": "R03548",
+  "arxiv_id": "2611.02300",
+  "decision": "exclude",
+  "code": "E9",
+  "reason": "Governance framework; recovery one control domain, not core contribution"
+ },
+ {
+  "record_id": "R03549",
+  "arxiv_id": "2611.02332",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Lean-verified pre-execution guardrail; call repair ancillary to denial handling"
+ },
+ {
+  "record_id": "R03550",
+  "arxiv_id": "2611.02484",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "EHR preprocessing agent benchmark; evaluation only, no recovery mechanism"
+ },
+ {
+  "record_id": "R03301",
+  "arxiv_id": "2610.18408",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Injection probe monitors and matched negatives; detection, not recovery"
+ }
+]

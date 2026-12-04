@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R03049",
+    "arxiv_id": "2609.34879",
+    "decision": "include",
+    "code": "I",
+    "reason": "Diffusion-guided search repairing failed tool-call sequences; empirical Agent-Diff recovery evaluation."
+  },
+  {
+    "record_id": "R01783",
+    "arxiv_id": "2605.22781",
+    "decision": "include",
+    "code": "I",
+    "reason": "OS-level sandbox checkpoint/rollback mechanism for agents; SWE-bench and RL rollout evaluation."
+  },
+  {
+    "record_id": "R01416",
+    "arxiv_id": "2604.10842",
+    "decision": "include",
+    "code": "I",
+    "reason": "MCP durable-write recovery layers for coding agents; quantitative baseline and benchmark evaluation."
+  },
+  {
+    "record_id": "R01447",
+    "arxiv_id": "2604.13759",
+    "decision": "unclear",
+    "code": "U",
+    "reason": "Monitoring-centric feasibility study; tool-calling agent setting and recovery mechanism insufficiently evidenced."
+  },
+  {
+    "record_id": "R03360",
+    "arxiv_id": "2610.23342",
+    "decision": "include",
+    "code": "I",
+    "reason": "Training-free validation-and-repair layer for drifted tool interfaces; benchmark recovery evaluation."
+  }
+]

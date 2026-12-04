@@ -1,0 +1,352 @@
+[
+ {
+  "record_id": "R01501",
+  "arxiv_id": "2604.19012",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Multi-agent LLM vulnerability detection evaluated on security benchmarks"
+ },
+ {
+  "record_id": "R01502",
+  "arxiv_id": "2604.19026",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "Agent payment currency design; no tool-calling agent experiments"
+ },
+ {
+  "record_id": "R01503",
+  "arxiv_id": "2604.19354",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Tool-calling agents evaluated on CTF security challenges in isolated environments"
+ },
+ {
+  "record_id": "R01504",
+  "arxiv_id": "2604.19633",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Financial reasoning benchmark; no recovery, isolation, or security intervention"
+ },
+ {
+  "record_id": "R01505",
+  "arxiv_id": "2604.19657",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Execution environment isolates agent from private data; execution isolation guarantee"
+ },
+ {
+  "record_id": "R01506",
+  "arxiv_id": "2604.19756",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Trajectory-driven workflow generation for efficiency; error reuse, not recovery"
+ },
+ {
+  "record_id": "R01507",
+  "arxiv_id": "2604.19793",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Tool-sequence recommendation; no recovery, isolation, or security intervention"
+ },
+ {
+  "record_id": "R01508",
+  "arxiv_id": "2604.19818",
+  "decision": "exclude",
+  "code": "E1",
+  "reason": "Bounded evidence synthesis over existing sources; secondary review"
+ },
+ {
+  "record_id": "R01509",
+  "arxiv_id": "2604.19821",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Prompt optimization for tool selection; no recovery or security intervention"
+ },
+ {
+  "record_id": "R01510",
+  "arxiv_id": "2604.20133",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Skill evolution framework; no recovery, isolation, or security intervention"
+ },
+ {
+  "record_id": "R01511",
+  "arxiv_id": "2604.20136",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "Video semantic memory correction; no tool-calling agent execution"
+ },
+ {
+  "record_id": "R01512",
+  "arxiv_id": "2604.20148",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Tool adaptation mechanisms compared; no recovery or security intervention"
+ },
+ {
+  "record_id": "R01513",
+  "arxiv_id": "2604.20179",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Tool-augmented agents detect and confirm taint-style vulnerabilities; security evaluation"
+ },
+ {
+  "record_id": "R01514",
+  "arxiv_id": "2604.20728",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "POMDP robot shielding; not LLM tool-calling agents"
+ },
+ {
+  "record_id": "R01515",
+  "arxiv_id": "2604.20779",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Failure-mode dataset without intervention; fit to recovery scope unclear"
+ },
+ {
+  "record_id": "R01516",
+  "arxiv_id": "2604.20906",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "Bioinformatics workflow platform; not an LLM tool-calling agent study"
+ },
+ {
+  "record_id": "R01517",
+  "arxiv_id": "2604.20911",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Empirical security evaluation of agent constraint compliance under context pressure"
+ },
+ {
+  "record_id": "R01518",
+  "arxiv_id": "2604.20994",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Function hijacking attacks against function-calling agents; security attack evaluation"
+ },
+ {
+  "record_id": "R01519",
+  "arxiv_id": "2604.21477",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Security testing framework for MCP tool servers; multi-vector attack evaluation"
+ },
+ {
+  "record_id": "R01520",
+  "arxiv_id": "2604.21816",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Schema loading efficiency optimization; no recovery or security intervention"
+ },
+ {
+  "record_id": "R01521",
+  "arxiv_id": "2604.22748",
+  "decision": "exclude",
+  "code": "E1",
+  "reason": "Taxonomy position paper on world models; no original empirical study"
+ },
+ {
+  "record_id": "R01522",
+  "arxiv_id": "2604.22820",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Cyclic workflow permits subtask retry; failure-recovery evaluation unclear"
+ },
+ {
+  "record_id": "R01523",
+  "arxiv_id": "2604.22871",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "Red-teams LLM outputs; not a tool-calling agent evaluation"
+ },
+ {
+  "record_id": "R01524",
+  "arxiv_id": "2604.22937",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "Verifier synthesis for LLM outputs; no tool-calling agents"
+ },
+ {
+  "record_id": "R01525",
+  "arxiv_id": "2604.23088",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Code quality assessment agents; no recovery or security intervention"
+ },
+ {
+  "record_id": "R01526",
+  "arxiv_id": "2604.23124",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "Requirements negotiation agents without tool calling; no recovery or security"
+ },
+ {
+  "record_id": "R01527",
+  "arxiv_id": "2604.23179",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "Multi-robot reinforcement learning monitoring; not LLM agents"
+ },
+ {
+  "record_id": "R01528",
+  "arxiv_id": "2604.23285",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Pre-provisioning test derivation; no runtime gate, recovery, or security"
+ },
+ {
+  "record_id": "R01529",
+  "arxiv_id": "2604.23338",
+  "decision": "exclude",
+  "code": "E1",
+  "reason": "Systematic survey of agent security threats and defenses; secondary work"
+ },
+ {
+  "record_id": "R01530",
+  "arxiv_id": "2604.23374",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Taint tracking defends agents against prompt injection and unauthorized tool execution"
+ },
+ {
+  "record_id": "R01531",
+  "arxiv_id": "2604.23455",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Failure-diagnosis benchmark; unclear fit to fault-recovery scope"
+ },
+ {
+  "record_id": "R01532",
+  "arxiv_id": "2604.23581",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Failure evaluation and attribution framework; no recovery mechanism; scope unclear"
+ },
+ {
+  "record_id": "R01533",
+  "arxiv_id": "2604.23646",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Isolated authorization and execution layers enforce runtime safety for agents"
+ },
+ {
+  "record_id": "R01534",
+  "arxiv_id": "2604.23990",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Runtime failure evaluation with repair and regression testing for deployed agents"
+ },
+ {
+  "record_id": "R01535",
+  "arxiv_id": "2604.24026",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Skill representation formalism; no recovery, isolation, or security intervention"
+ },
+ {
+  "record_id": "R01536",
+  "arxiv_id": "2604.24118",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Semantic privilege separation defends tool-calling agents against prompt injection"
+ },
+ {
+  "record_id": "R01537",
+  "arxiv_id": "2604.24203",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "TEE attested reasoning for auditing; isolation relevance unclear"
+ },
+ {
+  "record_id": "R01538",
+  "arxiv_id": "2604.24218",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Co-evolutionary verification inside agent loop; verification-gate relevance unclear"
+ },
+ {
+  "record_id": "R01539",
+  "arxiv_id": "2604.24477",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Benchmark platform for anomaly detection against multi-agent prompt-infection attacks"
+ },
+ {
+  "record_id": "R01540",
+  "arxiv_id": "2604.24572",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Reliability governance infrastructure proposed; concrete mechanisms unclear from abstract"
+ },
+ {
+  "record_id": "R01541",
+  "arxiv_id": "2604.24579",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Reliability measurement methodology; no recovery, isolation, or security intervention"
+ },
+ {
+  "record_id": "R01542",
+  "arxiv_id": "2604.24686",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Runtime governance enforces risk bounds on autonomous agent actions"
+ },
+ {
+  "record_id": "R01543",
+  "arxiv_id": "2604.24826",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Comparative evaluation of guardrails against agent security threats"
+ },
+ {
+  "record_id": "R01544",
+  "arxiv_id": "2604.25135",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Failure-aware framework targets error accumulation; recovery mechanism unclear"
+ },
+ {
+  "record_id": "R01545",
+  "arxiv_id": "2604.25161",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "Embodied VLN failure attribution; not tool-calling LLM agents"
+ },
+ {
+  "record_id": "R01546",
+  "arxiv_id": "2604.25318",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Cutscene generation agent; no recovery or security intervention"
+ },
+ {
+  "record_id": "R01547",
+  "arxiv_id": "2604.25555",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Zero-trust MCP gateway enforces policy authorization for agent tool execution"
+ },
+ {
+  "record_id": "R01548",
+  "arxiv_id": "2604.25562",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Prompt injection detection defense for screenshot-based web agents"
+ },
+ {
+  "record_id": "R01549",
+  "arxiv_id": "2604.25737",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Verifier agent executes tests gating code edits; runtime verification"
+ },
+ {
+  "record_id": "R01550",
+  "arxiv_id": "2604.26274",
+  "decision": "include",
+  "code": "INC",
+  "reason": "Runtime firewall enforces benign tool-call patterns; security benchmark evaluation"
+ }
+]

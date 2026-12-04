@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+*.pyc
+
+*.log
+*_done
+.DS_Store
+.env
+.env.*
+.pytest_cache/
+data/fulltext/
+data/fulltext_batches/

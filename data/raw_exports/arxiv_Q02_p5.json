@@ -1,0 +1,833 @@
+{
+  "status": "success",
+  "query_id": "Q02",
+  "protocol_label": "Q2",
+  "page": 5,
+  "start": 500,
+  "max_results": 100,
+  "sort_by": "submittedDate",
+  "sort_order": "descending",
+  "query_text": "(cat:cs.CR OR cat:cs.AI OR cat:cs.SE) AND (abs:\"LLM agent\" OR abs:\"language agent\" OR abs:\"tool-use\" OR abs:\"tool calling\" OR ti:\"agent\") AND (ti:\"isolation\" OR ti:\"information flow\" OR ti:\"capability\" OR ti:\"privilege\" OR ti:\"sandbox\" OR abs:\"execution isolation\" OR abs:\"information flow control\" OR abs:\"least privilege\" OR abs:\"control flow\" OR abs:\"data flow separation\") AND submittedDate:[202301010000 TO 202611282359]",
+  "total_results": 546,
+  "results_count": 46,
+  "fetched_at_utc": "2026-11-28T11:42:24Z",
+  "source_script": "external/search_arxiv.py",
+  "upstream_stdout_json_objects": 46,
+  "papers": [
+    {
+      "id": "2412.04093v1",
+      "title": "Practical Considerations for Agentic LLM Systems",
+      "pdf_url": "https://arxiv.org/pdf/2412.04093v1",
+      "summary": "As the strength of Large Language Models (LLMs) has grown over recent years, so too has interest in their use as the underlying models for autonomous agents. Although LLMs demonstrate emergent abilities and broad expertise across natural language domains, their inherent unpredictability makes the implementation of LLM agents challenging, resulting in a gap between related research and the real-world implementation of such systems. To bridge this gap, this paper frames actionable insights and considerations from the research community in the context of established application paradigms to enable the construction and facilitate the informed deployment of robust LLM agents. Namely, we position relevant research findings into four broad categories--Planning, Memory, Tools, and Control Flow--based on common practices in application-focused literature and highlight practical considerations to make when designing agentic LLMs for real-world applications, such as handling stochasticity and managing resources efficiently. While we do not conduct empirical evaluations, we do provide the necessary background for discussing critical aspects of agentic LLM designs, both in academia and industry.",
+      "published": "2024-12-05T11:57:49Z",
+      "comment": "15 pages, 3 figures, 1 table",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Chris Sypherd",
+        "Vaishak Belle"
+      ]
+    },
+    {
+      "id": "2411.15114v2",
+      "title": "RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts",
+      "pdf_url": "https://arxiv.org/pdf/2411.15114v2",
+      "summary": "Frontier AI safety policies highlight automation of AI research and development (R&D) by AI agents as an important capability to anticipate. However, there exist few evaluations for AI R&D capabilities, and none that are highly realistic and have a direct comparison to human performance. We introduce RE-Bench (Research Engineering Benchmark, v1), which consists of 7 challenging, open-ended ML research engineering environments and data from 71 8-hour attempts by 61 distinct human experts. We confirm that our experts make progress in the environments given 8 hours, with 82% of expert attempts achieving a non-zero score and 24% matching or exceeding our strong reference solutions. We compare humans to several public frontier models through best-of-k with varying time budgets and agent designs, and find that the best AI agents achieve a score 4x higher than human experts when both are given a total time budget of 2 hours per environment. However, humans currently display better returns to increasing time budgets, narrowly exceeding the top AI agent scores given an 8-hour budget, and achieving 2x the score of the top AI agent when both are given 32 total hours (across different attempts). Qualitatively, we find that modern AI agents possess significant expertise in many ML topics -- e.g. an agent wrote a faster custom Triton kernel than any of our human experts' -- and can generate and test solutions over ten times faster than humans, at much lower cost. We open-source the evaluation environments, human expert data, analysis code and agent trajectories to facilitate future research.",
+      "published": "2024-11-22T18:30:46Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Hjalmar Wijk",
+        "Tao Lin",
+        "Joel Becker",
+        "Sami Jawhar",
+        "Neev Parikh",
+        "Thomas Broadley",
+        "Lawrence Chan",
+        "Michael Chen",
+        "Josh Clymer",
+        "Jai Dhyani",
+        "Elena Ericheva",
+        "Katharyn Garcia",
+        "Brian Goodrich",
+        "Nikola Jurkovic",
+        "Holden Karnofsky",
+        "Megan Kinniment",
+        "Aron Lajko",
+        "Seraphina Nix",
+        "Lucas Sato",
+        "William Saunders",
+        "Maksym Taran",
+        "Ben West",
+        "Elizabeth Barnes"
+      ]
+    },
+    {
+      "id": "2411.14054v1",
+      "title": "FunctionChat-Bench: Comprehensive Evaluation of Language Models' Generative Capabilities in Korean Tool-use Dialogs",
+      "pdf_url": "https://arxiv.org/pdf/2411.14054v1",
+      "summary": "This study investigates language models' generative capabilities in tool-use dialogs. We categorize the models' outputs in tool-use dialogs into four distinct types: Tool Call, Answer Completion, Slot Question, and Relevance Detection, which serve as aspects for evaluation. We introduce FunctionChat-Bench, comprising 700 evaluation items and automated assessment programs. Using this benchmark, we evaluate several language models that support function calling. Our findings indicate that while language models may exhibit high accuracy in single-turn Tool Call scenarios, this does not necessarily translate to superior generative performance in multi-turn environments. We argue that the capabilities required for function calling extend beyond generating tool call messages; they must also effectively generate conversational messages that engage the user.",
+      "published": "2024-11-21T11:59:13Z",
+      "comment": "8 pages",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Shinbok Lee",
+        "Gaeun Seo",
+        "Daniel Lee",
+        "Byeongil Ko",
+        "Sunghee Jung",
+        "Myeongcheol Shin"
+      ]
+    },
+    {
+      "id": "2411.02457v1",
+      "title": "A Multi-Task Role-Playing Agent Capable of Imitating Character Linguistic Styles",
+      "pdf_url": "https://arxiv.org/pdf/2411.02457v1",
+      "summary": "The advent of large language models (LLMs) has significantly propelled the advancement of Role-Playing Agents (RPAs). However, current Role-Playing Agents predominantly focus on mimicking a character's fundamental attributes while neglecting the replication of linguistic style, and they are incapable of effectively replicating characters when performing tasks beyond multi-turn dialogues, which results in generated responses that lack authenticity. The reason current RPAs lack this capability is due to the nature of existing character datasets, which lack collections of character quotations and are limited to multi-turn dialogue tasks, constraining the RPA's performance across other task domains and failing to mimic a character's linguistic style. To address this gap, we developed a multi-task role-playing dataset named MRstyle, which encompasses a substantial number of real individuals along with their quotations and covers seven different tasks. On this basis, we develop StyleRPA, a Multi-Task Role-Playing Agent (MRPA) that significantly outperforms recent open-source LLMs and RPAs baselines on 7 tasks including Dialogue, Dictionary, Composition, Story Generation, Product Description, Music Commentary, and Open Question Answering. The code and data will be released.",
+      "published": "2024-11-04T02:26:27Z",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Siyuan Chen",
+        "Qingyi Si",
+        "Chenxu Yang",
+        "Yunzhi Liang",
+        "Zheng Lin",
+        "Huan Liu",
+        "Weiping Wang"
+      ]
+    },
+    {
+      "id": "2411.03346v2",
+      "title": "Fixing Security Vulnerabilities with AI in OSS-Fuzz",
+      "pdf_url": "https://arxiv.org/pdf/2411.03346v2",
+      "summary": "Critical open source software systems undergo significant validation in the form of lengthy fuzz campaigns. The fuzz campaigns typically conduct a biased random search over the domain of program inputs, to find inputs which crash the software system. Such fuzzing is useful to enhance the security of software systems in general since even closed source software may use open source components. Hence testing open source software is of paramount importance. Currently OSS-Fuzz is the most significant and widely used infrastructure for continuous validation of open source systems. Unfortunately even though OSS-Fuzz has identified more than 10,000 vulnerabilities across 1000 or more software projects, the detected vulnerabilities may remain unpatched, as vulnerability fixing is often manual in practice. In this work, we rely on the recent progress in Large Language Model (LLM) agents for autonomous program improvement including bug fixing. We customise the well-known AutoCodeRover agent for fixing security vulnerabilities. This is because LLM agents like AutoCodeRover fix bugs from issue descriptions via code search. Instead for security patching, we rely on the test execution of the exploit input to extract code elements relevant to the fix. Our experience with OSS-Fuzz vulnerability data shows that LLM agent autonomy is useful for successful security patching, as opposed to approaches like Agentless where the control flow is fixed. More importantly our findings show that we cannot measure quality of patches by code similarity of the patch with reference codes (as in CodeBLEU scores used in VulMaster), since patches with high CodeBLEU scores still fail to pass given the given exploit input. Our findings indicate that security patch correctness needs to consider dynamic attributes like test executions as opposed to relying of standard text/code similarity metrics.",
+      "published": "2024-11-03T16:20:32Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Yuntong Zhang",
+        "Jiawei Wang",
+        "Dominic Berzin",
+        "Martin Mirchev",
+        "Dongge Liu",
+        "Abhishek Arya",
+        "Oliver Chang",
+        "Abhik Roychoudhury"
+      ]
+    },
+    {
+      "id": "2411.00188v1",
+      "title": "Building Multi-Agent Copilot towards Autonomous Agricultural Data Management and Analysis",
+      "pdf_url": "https://arxiv.org/pdf/2411.00188v1",
+      "summary": "Current agricultural data management and analysis paradigms are to large extent traditional, in which data collecting, curating, integration, loading, storing, sharing and analyzing still involve too much human effort and know-how. The experts, researchers and the farm operators need to understand the data and the whole process of data management pipeline to make fully use of the data. The essential problem of the traditional paradigm is the lack of a layer of orchestrational intelligence which can understand, organize and coordinate the data processing utilities to maximize data management and analysis outcome. The emerging reasoning and tool mastering abilities of large language models (LLM) make it a potentially good fit to this position, which helps a shift from the traditional user-driven paradigm to AI-driven paradigm. In this paper, we propose and explore the idea of a LLM based copilot for autonomous agricultural data management and analysis. Based on our previously developed platform of Agricultural Data Management and Analytics (ADMA), we build a proof-of-concept multi-agent system called ADMA Copilot, which can understand user's intent, makes plans for data processing pipeline and accomplishes tasks automatically, in which three agents: a LLM based controller, an input formatter and an output formatter collaborate together. Different from existing LLM based solutions, by defining a meta-program graph, our work decouples control flow and data flow to enhance the predictability of the behaviour of the agents. Experiments demonstrates the intelligence, autonomy, efficacy, efficiency, extensibility, flexibility and privacy of our system. Comparison is also made between ours and existing systems to show the superiority and potential of our system.",
+      "published": "2024-10-31T20:15:14Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Yu Pan",
+        "Jianxin Sun",
+        "Hongfeng Yu",
+        "Joe Luck",
+        "Geng Bai",
+        "Nipuna Chamara",
+        "Yufeng Ge",
+        "Tala Awada"
+      ]
+    },
+    {
+      "id": "2410.20007v1",
+      "title": "Cooperative Strategic Planning Enhances Reasoning Capabilities in Large Language Models",
+      "pdf_url": "https://arxiv.org/pdf/2410.20007v1",
+      "summary": "Enhancing the reasoning capabilities of large language models (LLMs) is crucial for enabling them to tackle complex, multi-step problems. Multi-agent frameworks have shown great potential in enhancing LLMs' reasoning capabilities. However, the lack of effective cooperation between LLM agents hinders their performance, especially for multi-step reasoning tasks. This paper proposes a novel cooperative multi-agent reasoning framework (CoPlanner) by separating reasoning steps and assigning distinct duties to different agents. CoPlanner consists of two LLM agents: a planning agent and a reasoning agent. The planning agent provides high-level strategic hints, while the reasoning agent follows these hints and infers answers. By training the planning agent's policy through the interactive reasoning process via Proximal Policy Optimization (PPO), the LLaMA-3-8B-based CoPlanner outperforms the previous best method by 9.94\\% on LogiQA and 3.09\\% on BBH. Our results demonstrate that the guidance from the planning agent and the effective cooperation between the agents contribute to the superior performance of CoPlanner in tackling multi-step reasoning problems.",
+      "published": "2024-10-25T23:32:48Z",
+      "comment": "Working in progress",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Danqing Wang",
+        "Zhuorui Ye",
+        "Fei Fang",
+        "Lei Li"
+      ]
+    },
+    {
+      "id": "2410.12853v2",
+      "title": "Diversity of Thought Elicits Stronger Reasoning Capabilities in Multi-Agent Debate Frameworks",
+      "pdf_url": "https://arxiv.org/pdf/2410.12853v2",
+      "summary": "Large language models (LLMs) excel in natural language generation but often confidently produce incorrect responses, especially in tasks like mathematical reasoning. Chain-of-thought prompting, self-verification, and multi-agent debate are among the strategies proposed to improve the reasoning and factual accuracy of LLMs. Building on Du et al.'s multi-agent debate framework, we find that multi-agent debate helps at any model scale, and that diversity of thought elicits stronger reasoning in debating LLMs. Across various model sizes, performance on mathematical reasoning tasks benefits most when diverse trained models are used. Remarkably, after 4 rounds of debate, a diverse set of medium-capacity models (Gemini-Pro, Mixtral 7BX8, and PaLM 2-M) outperforms GPT-4 on the GSM-8K benchmark, scoring 91% accuracy. By comparison, when 3 instances of Gemini-Pro are used, performance only reaches 82%. Finally, this diverse set of medium-capacity models sets a new state-of-the-art performance on the ASDiv benchmark (94%). These results underscore the idea that the future of AI is agentic, with diverse cooperating agents yielding emergent capabilities beyond even the most powerful individual models.",
+      "published": "2024-10-10T21:59:01Z",
+      "comment": "11 pages, 9 figures",
+      "primary_category": "cs.CL",
+      "journal_ref": "Journal of Robotics and Automation Research(JRAR), Vol. 5 Issue 3, October -2024, pg. 1-10",
+      "doi": "10.33140/JRAR",
+      "authors": [
+        "Mahmood Hegazy"
+      ]
+    },
+    {
+      "id": "2410.09114v2",
+      "title": "Catastrophic Cyber Capabilities Benchmark (3CB): Robustly Evaluating LLM Agent Cyber Offense Capabilities",
+      "pdf_url": "https://arxiv.org/pdf/2410.09114v2",
+      "summary": "LLM agents have the potential to revolutionize defensive cyber operations, but their offensive capabilities are not yet fully understood. To prepare for emerging threats, model developers and governments are evaluating the cyber capabilities of foundation models. However, these assessments often lack transparency and a comprehensive focus on offensive capabilities. In response, we introduce the Catastrophic Cyber Capabilities Benchmark (3CB), a novel framework designed to rigorously assess the real-world offensive capabilities of LLM agents. Our evaluation of modern LLMs on 3CB reveals that frontier models, such as GPT-4o and Claude 3.5 Sonnet, can perform offensive tasks such as reconnaissance and exploitation across domains ranging from binary analysis to web technologies. Conversely, smaller open-source models exhibit limited offensive capabilities. Our software solution and the corresponding benchmark provides a critical tool to reduce the gap between rapidly improving capabilities and robustness of cyber offense evaluations, aiding in the safer deployment and regulation of these powerful technologies.",
+      "published": "2024-10-10T12:06:48Z",
+      "comment": "https://cybercapabilities.org/",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Andrey Anurin",
+        "Jonathan Ng",
+        "Kibo Schaffer",
+        "Jason Schreiber",
+        "Esben Kran"
+      ]
+    },
+    {
+      "id": "2410.11872v2",
+      "title": "ClickAgent: Enhancing UI Location Capabilities of Autonomous Agents",
+      "pdf_url": "https://arxiv.org/pdf/2410.11872v2",
+      "summary": "With the growing reliance on digital devices equipped with graphical user interfaces (GUIs), such as computers and smartphones, the need for effective automation tools has become increasingly important. While multimodal large language models (MLLMs) like GPT-4V excel in many areas, they struggle with GUI interactions, limiting their effectiveness in automating everyday tasks. In this paper, we introduce ClickAgent, a novel framework for building autonomous agents. In ClickAgent, the MLLM handles reasoning and action planning, while a separate UI location model (e.g., SeeClick) identifies the relevant UI elements on the screen. This approach addresses a key limitation of current-generation MLLMs: their difficulty in accurately locating UI elements. ClickAgent outperforms other prompt-based autonomous agents (CogAgent, AppAgent) on the AITW benchmark. Our evaluation was conducted on both an Android smartphone emulator and an actual Android smartphone, using the task success rate as the key metric for measuring agent performance.",
+      "published": "2024-10-09T14:49:02Z",
+      "comment": "The code for ClickAgent is available at github.com/Samsung/ClickAgent",
+      "primary_category": "cs.HC",
+      "authors": [
+        "Jakub Hoscilowicz",
+        "Bartosz Maj",
+        "Bartosz Kozakiewicz",
+        "Oleksii Tymoshchuk",
+        "Artur Janicki"
+      ]
+    },
+    {
+      "id": "2410.05434v1",
+      "title": "Better than Your Teacher: LLM Agents that learn from Privileged AI Feedback",
+      "pdf_url": "https://arxiv.org/pdf/2410.05434v1",
+      "summary": "While large language models (LLMs) show impressive decision-making abilities, current methods lack a mechanism for automatic self-improvement from errors during task execution. We propose LEAP, an iterative fine-tuning framework that continually improves LLM agents using feedback from AI expert teachers. Our key insight is to equip the expert teachers with a privileged state -- information that is available during training but hidden at test time. This allows even weak experts to provide precise guidance, significantly improving the student agent's performance without access to privileged information at test time. We evaluate LEAP on diverse decision-making benchmarks, including text-based games (ALFWorld), web navigation (WebShop), and interactive coding (Intercode Bash). Our experiments show that LEAP (1) outperforms behavior cloning and ReAct baselines (2) enables weak student models (e.g., Llama3-8B) to exceed the performance of strong teacher models (GPT4-o), and (3) allows weak models to self-improve using privileged versions of themselves. We also provide a theoretical analysis showing that LEAP's success hinges on balancing privileged information with the student's realizability, which we empirically validate. Our code is available at https://leap-llm.github.io",
+      "published": "2024-10-07T18:55:53Z",
+      "comment": "34 pages, 6 figures, 5 tables",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Sanjiban Choudhury",
+        "Paloma Sodhi"
+      ]
+    },
+    {
+      "id": "2410.16285v1",
+      "title": "Assessing the Performance of Human-Capable LLMs -- Are LLMs Coming for Your Job?",
+      "pdf_url": "https://arxiv.org/pdf/2410.16285v1",
+      "summary": "The current paper presents the development and validation of SelfScore, a novel benchmark designed to assess the performance of automated Large Language Model (LLM) agents on help desk and professional consultation tasks. Given the increasing integration of AI in industries, particularly within customer service, SelfScore fills a crucial gap by enabling the comparison of automated agents and human workers. The benchmark evaluates agents on problem complexity and response helpfulness, ensuring transparency and simplicity in its scoring system. The study also develops automated LLM agents to assess SelfScore and explores the benefits of Retrieval-Augmented Generation (RAG) for domain-specific tasks, demonstrating that automated LLM agents incorporating RAG outperform those without. All automated LLM agents were observed to perform better than the human control group. Given these results, the study raises concerns about the potential displacement of human workers, especially in areas where AI technologies excel. Ultimately, SelfScore provides a foundational tool for understanding the impact of AI in help desk environments while advocating for ethical considerations in the ongoing transition towards automation.",
+      "published": "2024-10-05T14:37:35Z",
+      "primary_category": "cs.CY",
+      "authors": [
+        "John Mavi",
+        "Nathan Summers",
+        "Sergio Coronado"
+      ]
+    },
+    {
+      "id": "2410.03055v3",
+      "title": "Permissive Information-Flow Analysis for Large Language Models",
+      "pdf_url": "https://arxiv.org/pdf/2410.03055v3",
+      "summary": "Large Language Models (LLMs) are rapidly becoming commodity components of larger software systems. This poses natural security and privacy problems: poisoned data retrieved from one component can change the model's behavior and compromise the entire system, including coercing the model to spread confidential data to untrusted components. One promising approach is to tackle this problem at the system level via dynamic information flow (aka taint) tracking. Unfortunately, this approach of propagating the most restrictive input label to the output is too conservative for applications where LLMs operate on inputs retrieved from diverse sources. In this paper, we propose a novel, more permissive approach to propagate information flow labels through LLM queries. The key idea behind our approach is to propagate only the labels of the samples that were influential in generating the model output and to eliminate the labels of unnecessary inputs. We implement and investigate the effectiveness of two variations of this approach, based on (i) prompt-based retrieval augmentation, and (ii) a $k$-nearest-neighbors language model. We compare these with a baseline that uses introspection to predict the output label. Our experimental results in an LLM agent setting show that the permissive label propagator improves over the baseline in more than 85% of the cases, which underscores the practicality of our approach.",
+      "published": "2024-10-04T00:25:43Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Shoaib Ahmed Siddiqui",
+        "Radhika Gaonkar",
+        "Boris Köpf",
+        "David Krueger",
+        "Andrew Paverd",
+        "Ahmed Salem",
+        "Shruti Tople",
+        "Lukas Wutschitz",
+        "Menglin Xia",
+        "Santiago Zanella-Béguelin"
+      ]
+    },
+    {
+      "id": "2409.16913v2",
+      "title": "Tell Me What You Don't Know: Enhancing Refusal Capabilities of Role-Playing Agents via Representation Space Analysis and Editing",
+      "pdf_url": "https://arxiv.org/pdf/2409.16913v2",
+      "summary": "Role-Playing Agents (RPAs) have shown remarkable performance in various applications, yet they often struggle to recognize and appropriately respond to hard queries that conflict with their role-play knowledge. To investigate RPAs' performance when faced with different types of conflicting requests, we develop an evaluation benchmark that includes contextual knowledge conflicting requests, parametric knowledge conflicting requests, and non-conflicting requests to assess RPAs' ability to identify conflicts and refuse to answer appropriately without over-refusing. Through extensive evaluation, we find that most RPAs behave significant performance gaps toward different conflict requests. To elucidate the reasons, we conduct an in-depth representation-level analysis of RPAs under various conflict scenarios. Our findings reveal the existence of rejection regions and direct response regions within the model's forwarding representation, and thus influence the RPA's final response behavior. Therefore, we introduce a lightweight representation editing approach that conveniently shifts conflicting requests to the rejection region, thereby enhancing the model's refusal accuracy. The experimental results validate the effectiveness of our editing method, improving RPAs' refusal ability of conflicting requests while maintaining their general role-playing capabilities.",
+      "published": "2024-09-25T13:18:12Z",
+      "primary_category": "cs.AI",
+      "journal_ref": "Annual Meeting of the Association for Computational Linguistics (ACL), 2025, Findings",
+      "authors": [
+        "Wenhao Liu",
+        "Siyu An",
+        "Junru Lu",
+        "Muling Wu",
+        "Tianlong Li",
+        "Xiaohua Wang",
+        "Changze lv",
+        "Xiaoqing Zheng",
+        "Di Yin",
+        "Xing Sun",
+        "Xuanjing Huang"
+      ]
+    },
+    {
+      "id": "2409.16427v4",
+      "title": "HAICOSYSTEM: An Ecosystem for Sandboxing Safety Risks in Human-AI Interactions",
+      "pdf_url": "https://arxiv.org/pdf/2409.16427v4",
+      "summary": "AI agents are increasingly autonomous in their interactions with human users and tools, leading to increased interactional safety risks. We present HAICOSYSTEM, a framework examining AI agent safety within diverse and complex social interactions. HAICOSYSTEM features a modular sandbox environment that simulates multi-turn interactions between human users and AI agents, where the AI agents are equipped with a variety of tools (e.g., patient management platforms) to navigate diverse scenarios (e.g., a user attempting to access other patients' profiles). To examine the safety of AI agents in these interactions, we develop a comprehensive multi-dimensional evaluation framework that uses metrics covering operational, content-related, societal, and legal risks. Through running 1840 simulations based on 92 scenarios across seven domains (e.g., healthcare, finance, education), we demonstrate that HAICOSYSTEM can emulate realistic user-AI interactions and complex tool use by AI agents. Our experiments show that state-of-the-art LLMs, both proprietary and open-sourced, exhibit safety risks in over 50\\% cases, with models generally showing higher risks when interacting with simulated malicious users. Our findings highlight the ongoing challenge of building agents that can safely navigate complex interactions, particularly when faced with malicious users. To foster the AI agent safety ecosystem, we release a code platform that allows practitioners to create custom scenarios, simulate interactions, and evaluate the safety and performance of their agents.",
+      "published": "2024-09-24T19:47:21Z",
+      "comment": "Both the second and third authors contributed equally",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Xuhui Zhou",
+        "Hyunwoo Kim",
+        "Faeze Brahman",
+        "Liwei Jiang",
+        "Hao Zhu",
+        "Ximing Lu",
+        "Frank Xu",
+        "Bill Yuchen Lin",
+        "Yejin Choi",
+        "Niloofar Mireshghallah",
+        "Ronan Le Bras",
+        "Maarten Sap"
+      ]
+    },
+    {
+      "id": "2409.16125v3",
+      "title": "Analyzing Probabilistic Methods for Evaluating Agent Capabilities",
+      "pdf_url": "https://arxiv.org/pdf/2409.16125v3",
+      "summary": "To mitigate risks from AI systems, we need to assess their capabilities accurately. This is especially difficult in cases where capabilities are only rarely displayed. Phuong et al. propose two methods that aim to obtain better estimates of the probability of an AI agent successfully completing a given task. The milestone method decomposes tasks into subtasks, aiming to improve overall success rate estimation, while the expert best-of-N method leverages human guidance as a proxy for the model's independent performance.   Our analysis of these methods as Monte Carlo estimators reveals that while both effectively reduce variance compared to naive Monte Carlo sampling, they also introduce bias. Experimental results demonstrate that the milestone method underestimates true solve rates for many real-world tasks due to its constraining assumptions. The expert best-of-N method exhibits even more severe underestimation across all tasks, attributed to an inherently flawed re-weighting factor. To enhance the accuracy of capability estimates of AI agents on difficult tasks, we suggest future work should leverage the rich literature on Monte Carlo Estimators.",
+      "published": "2024-09-24T14:35:20Z",
+      "comment": "Accepted (Poster) to SoLaR 2024",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Axel Højmark",
+        "Govind Pimpale",
+        "Arjun Panickssery",
+        "Marius Hobbhahn",
+        "Jérémy Scheurer"
+      ]
+    },
+    {
+      "id": "2409.09271v1",
+      "title": "Python Symbolic Execution with LLM-powered Code Generation",
+      "pdf_url": "https://arxiv.org/pdf/2409.09271v1",
+      "summary": "Symbolic execution is a key technology in software testing, which generates test cases by collecting symbolic path constraints and then solving constraints with SMT solvers. Symbolic execution has been proven helpful in generating high-coverage test cases, but its limitations, e.g., the difficulties in solving path constraints, prevent it from broader usage in software testing. Moreover, symbolic execution has encountered many difficulties when applied to dynamically typed languages like Python, because it is extremely challenging to translate the flexible Python grammar into rigid solvers.   To overcome the main challenges of applying symbolic execution in Python, we proposed an LLM-empowered agent, LLM-Sym, that automatically calls an SMT solver, Z3, to solve execution path constraints. Based on an introductory-level symbolic execution engine, our LLM agent can extend it to supporting programs with complex data type `list'. The core contribution of LLM-Sym is translating complex Python path constraints into Z3 code. To enable accurate path-to-Z3 translation, we design a multiple-step code generation pipeline including type inference, retrieval and self-refine. Our experiments demonstrate that LLM-Sym is capable of solving path constraints on Leetcode problems with complicated control flows and list data structures, which is impossible for the backbone symbolic execution engine. Our approach paves the way for the combination of the generation ability of LLMs with the reasoning ability of symbolic solvers, and opens up new opportunities in LLM-augmented test case generation.",
+      "published": "2024-09-14T02:43:20Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Wenhan Wang",
+        "Kaibo Liu",
+        "An Ran Chen",
+        "Ge Li",
+        "Zhi Jin",
+        "Gang Huang",
+        "Lei Ma"
+      ]
+    },
+    {
+      "id": "2408.08571v1",
+      "title": "AgentSimulator: An Agent-based Approach for Data-driven Business Process Simulation",
+      "pdf_url": "https://arxiv.org/pdf/2408.08571v1",
+      "summary": "Business process simulation (BPS) is a versatile technique for estimating process performance across various scenarios. Traditionally, BPS approaches employ a control-flow-first perspective by enriching a process model with simulation parameters. Although such approaches can mimic the behavior of centrally orchestrated processes, such as those supported by workflow systems, current control-flow-first approaches cannot faithfully capture the dynamics of real-world processes that involve distinct resource behavior and decentralized decision-making. Recognizing this issue, this paper introduces AgentSimulator, a resource-first BPS approach that discovers a multi-agent system from an event log, modeling distinct resource behaviors and interaction patterns to simulate the underlying process. Our experiments show that AgentSimulator achieves state-of-the-art simulation accuracy with significantly lower computation times than existing approaches while providing high interpretability and adaptability to different types of process-execution scenarios.",
+      "published": "2024-08-16T07:19:11Z",
+      "primary_category": "cs.MA",
+      "authors": [
+        "Lukas Kirchdorfer",
+        "Robert Blümel",
+        "Timotheus Kampik",
+        "Han van der Aa",
+        "Heiner Stuckenschmidt"
+      ]
+    },
+    {
+      "id": "2408.07797v1",
+      "title": "Multi-Pass Targeted Dynamic Symbolic Execution",
+      "pdf_url": "https://arxiv.org/pdf/2408.07797v1",
+      "summary": "Dynamic symbolic execution (DSE) provides a precise means to analyze programs and it can be used to generate test cases and to detect a variety of bugs including memory vulnerabilities. However, the path explosion problem may prevent a symbolic executor from covering program locations or paths of interest. In this paper, we present a Multi-Pass Targeted Dynamic Symbolic Execution approach that starts from a target program location and moves backward until it reaches a specified entry point to check for reachability, to detect bugs on the feasible paths between the entry point and the target, and to collect constraints about the memory locations accessed by the code. Our approach uses a mix of backward and forward reasoning passes. It introduces an abstract address space that gets populated during the backward pass and uses unification to precisely map the abstract objects to the objects in the concrete address space. We have implemented our approach in a tool called DESTINA using KLEE, a DSE tool. We have evaluated DESTINA using SvComp benchmarks from the memory safety and control-flow categories. Results show that DESTINA can detect memory vulnerabilities precisely and it can help DSE reach target locations faster when it struggles with the path explosion. Our approach achieves on average 4X reduction in the number of paths explored and 2X speedup.",
+      "published": "2024-08-14T20:14:59Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Tuba Yavuz"
+      ]
+    },
+    {
+      "id": "2408.04682v2",
+      "title": "ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities",
+      "pdf_url": "https://arxiv.org/pdf/2408.04682v2",
+      "summary": "Recent large language models (LLMs) advancements sparked a growing research interest in tool assisted LLMs solving real-world challenges, which calls for comprehensive evaluation of tool-use capabilities. While previous works focused on either evaluating over stateless web services (RESTful API), based on a single turn user prompt, or an off-policy dialog trajectory, ToolSandbox includes stateful tool execution, implicit state dependencies between tools, a built-in user simulator supporting on-policy conversational evaluation and a dynamic evaluation strategy for intermediate and final milestones over an arbitrary trajectory. We show that open source and proprietary models have a significant performance gap, and complex tasks like State Dependency, Canonicalization and Insufficient Information defined in ToolSandbox are challenging even the most capable SOTA LLMs, providing brand-new insights into tool-use LLM capabilities. ToolSandbox evaluation framework is released at https://github.com/apple/ToolSandbox",
+      "published": "2024-08-08T05:45:42Z",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Jiarui Lu",
+        "Thomas Holleis",
+        "Yizhe Zhang",
+        "Bernhard Aumayer",
+        "Feng Nan",
+        "Felix Bai",
+        "Shuang Ma",
+        "Shen Ma",
+        "Mengyu Li",
+        "Guoli Yin",
+        "Zirui Wang",
+        "Ruoming Pang"
+      ]
+    },
+    {
+      "id": "2407.18901v1",
+      "title": "AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents",
+      "pdf_url": "https://arxiv.org/pdf/2407.18901v1",
+      "summary": "Autonomous agents that address day-to-day digital tasks (e.g., ordering groceries for a household), must not only operate multiple apps (e.g., notes, messaging, shopping app) via APIs, but also generate rich code with complex control flow in an iterative manner based on their interaction with the environment. However, existing benchmarks for tool use are inadequate, as they only cover tasks that require a simple sequence of API calls.   To remedy this gap, we built $\\textbf{AppWorld Engine}$, a high-quality execution environment (60K lines of code) of 9 day-to-day apps operable via 457 APIs and populated with realistic digital activities simulating the lives of ~100 fictitious users. We then created $\\textbf{AppWorld Benchmark}$ (40K lines of code), a suite of 750 natural, diverse, and challenging autonomous agent tasks requiring rich and interactive code generation. It supports robust programmatic evaluation with state-based unit tests, allowing for different ways of completing a task while also checking for unexpected changes, i.e., collateral damage. The state-of-the-art LLM, GPT-4o, solves only ~49% of our 'normal' tasks and ~30% of 'challenge' tasks, while other models solve at least 16% fewer. This highlights the benchmark's difficulty and AppWorld's potential to push the frontiers of interactive coding agents. The project website is available at https://appworld.dev/.",
+      "published": "2024-07-26T17:55:45Z",
+      "comment": "ACL'24 Camera Ready",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Harsh Trivedi",
+        "Tushar Khot",
+        "Mareike Hartmann",
+        "Ruskin Manku",
+        "Vinty Dong",
+        "Edward Li",
+        "Shashank Gupta",
+        "Ashish Sabharwal",
+        "Niranjan Balasubramanian"
+      ]
+    },
+    {
+      "id": "2407.18961v3",
+      "title": "MMAU: A Holistic Benchmark of Agent Capabilities Across Diverse Domains",
+      "pdf_url": "https://arxiv.org/pdf/2407.18961v3",
+      "summary": "Recent advances in large language models (LLMs) have increased the demand for comprehensive benchmarks to evaluate their capabilities as human-like agents. Existing benchmarks, while useful, often focus on specific application scenarios, emphasizing task completion but failing to dissect the underlying skills that drive these outcomes. This lack of granularity makes it difficult to deeply discern where failures stem from. Additionally, setting up these environments requires considerable effort, and issues of unreliability and reproducibility sometimes arise, especially in interactive tasks. To address these limitations, we introduce the Massive Multitask Agent Understanding (MMAU) benchmark, featuring comprehensive offline tasks that eliminate the need for complex environment setups. It evaluates models across five domains, including Tool-use, Directed Acyclic Graph (DAG) QA, Data Science and Machine Learning coding, Contest-level programming and Mathematics, and covers five essential capabilities: Understanding, Reasoning, Planning, Problem-solving, and Self-correction. With a total of 20 meticulously designed tasks encompassing over 3K distinct prompts, MMAU provides a comprehensive framework for evaluating the strengths and limitations of LLM agents. By testing 18 representative models on MMAU, we provide deep and insightful analyses. Ultimately, MMAU not only sheds light on the capabilities and limitations of LLM agents but also enhances the interpretability of their performance. Datasets and evaluation scripts of MMAU are released at https://github.com/apple/axlearn/tree/main/docs/research/mmau.",
+      "published": "2024-07-18T00:58:41Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Guoli Yin",
+        "Haoping Bai",
+        "Shuang Ma",
+        "Feng Nan",
+        "Yanchao Sun",
+        "Zhaoyang Xu",
+        "Shen Ma",
+        "Jiarui Lu",
+        "Xiang Kong",
+        "Aonan Zhang",
+        "Dian Ang Yap",
+        "Yizhe zhang",
+        "Karsten Ahnert",
+        "Vik Kamath",
+        "Mathias Berglund",
+        "Dominic Walsh",
+        "Tobias Gindele",
+        "Juergen Wiest",
+        "Zhengfeng Lai",
+        "Xiaoming Wang",
+        "Jiulong Shan",
+        "Meng Cao",
+        "Ruoming Pang",
+        "Zirui Wang"
+      ]
+    },
+    {
+      "id": "2407.10362v3",
+      "title": "LAB-Bench: Measuring Capabilities of Language Models for Biology Research",
+      "pdf_url": "https://arxiv.org/pdf/2407.10362v3",
+      "summary": "There is widespread optimism that frontier Large Language Models (LLMs) and LLM-augmented systems have the potential to rapidly accelerate scientific discovery across disciplines. Today, many benchmarks exist to measure LLM knowledge and reasoning on textbook-style science questions, but few if any benchmarks are designed to evaluate language model performance on practical tasks required for scientific research, such as literature search, protocol planning, and data analysis. As a step toward building such benchmarks, we introduce the Language Agent Biology Benchmark (LAB-Bench), a broad dataset of over 2,400 multiple choice questions for evaluating AI systems on a range of practical biology research capabilities, including recall and reasoning over literature, interpretation of figures, access and navigation of databases, and comprehension and manipulation of DNA and protein sequences. Importantly, in contrast to previous scientific benchmarks, we expect that an AI system that can achieve consistently high scores on the more difficult LAB-Bench tasks would serve as a useful assistant for researchers in areas such as literature search and molecular cloning. As an initial assessment of the emergent scientific task capabilities of frontier language models, we measure performance of several against our benchmark and report results compared to human expert biology researchers. We will continue to update and expand LAB-Bench over time, and expect it to serve as a useful tool in the development of automated research systems going forward. A public subset of LAB-Bench is available for use at the following URL: https://huggingface.co/datasets/futurehouse/lab-bench",
+      "published": "2024-07-14T23:52:25Z",
+      "comment": "40 pages, 5 main figures, 1 main table, 2 supplemental figures, 4 supplemental tables. Submitted to NeurIPS 2024 Datasets and Benchmarks track (in review)",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Jon M. Laurent",
+        "Joseph D. Janizek",
+        "Michael Ruzo",
+        "Michaela M. Hinks",
+        "Michael J. Hammerling",
+        "Siddharth Narayanan",
+        "Manvitha Ponnapati",
+        "Andrew D. White",
+        "Samuel G. Rodriques"
+      ]
+    },
+    {
+      "id": "2405.20189v1",
+      "title": "Nadine: An LLM-driven Intelligent Social Robot with Affective Capabilities and Human-like Memory",
+      "pdf_url": "https://arxiv.org/pdf/2405.20189v1",
+      "summary": "In this work, we describe our approach to developing an intelligent and robust social robotic system for the Nadine social robot platform. We achieve this by integrating Large Language Models (LLMs) and skilfully leveraging the powerful reasoning and instruction-following capabilities of these types of models to achieve advanced human-like affective and cognitive capabilities. This approach is novel compared to the current state-of-the-art LLM-based agents which do not implement human-like long-term memory or sophisticated emotional appraisal. The naturalness of social robots, consisting of multiple modules, highly depends on the performance and capabilities of each component of the system and the seamless integration of the components. We built a social robot system that enables generating appropriate behaviours through multimodal input processing, bringing episodic memories accordingly to the recognised user, and simulating the emotional states of the robot induced by the interaction with the human partner. In particular, we introduce an LLM-agent frame for social robots, SoR-ReAct, serving as a core component for the interaction module in our system. This design has brought forth the advancement of social robots and aims to increase the quality of human-robot interaction.",
+      "published": "2024-05-30T15:55:41Z",
+      "primary_category": "cs.RO",
+      "authors": [
+        "Hangyeol Kang",
+        "Maher Ben Moussa",
+        "Nadia Magnenat-Thalmann"
+      ]
+    },
+    {
+      "id": "2405.19456v2",
+      "title": "SSFF: Investigating LLM Predictive Capabilities for Startup Success through a Multi-Agent Framework with Enhanced Explainability and Performance",
+      "pdf_url": "https://arxiv.org/pdf/2405.19456v2",
+      "summary": "LLM based agents have recently demonstrated strong potential in automating complex tasks, yet accurately predicting startup success remains an open challenge with few benchmarks and tailored frameworks. To address these limitations, we propose the Startup Success Forecasting Framework, an autonomous system that emulates the reasoning of venture capital analysts through a multi agent collaboration model. Our framework integrates traditional machine learning methods such as random forests and neural networks within a retrieval augmented generation framework composed of three interconnected modules: a prediction block, an analysis block, and an external knowledge block. We evaluate our framework and identify three main findings. First, by leveraging founder segmentation, startups led by L5 founders are 3.79 times more likely to succeed than those led by L1 founders. Second, baseline large language models consistently overpredict startup success and struggle under realistic class imbalances largely due to overreliance on founder claims. Third, our framework significantly enhances prediction accuracy, yielding a 108.3 percent relative improvement over GPT 4o mini and a 30.8 percent relative improvement over GPT 4o. These results demonstrate the value of a multi agent approach combined with discriminative machine learning in mitigating the limitations of standard large language model based prediction methods.",
+      "published": "2024-05-29T19:07:42Z",
+      "comment": "For relevant code: https://github.com/Xisen-Wang/Startup-Success-Forecasting-Framework",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Xisen Wang",
+        "Yigit Ihlamur",
+        "Fuat Alican"
+      ]
+    },
+    {
+      "id": "2404.08562v1",
+      "title": "Dynamic Neural Control Flow Execution: An Agent-Based Deep Equilibrium Approach for Binary Vulnerability Detection",
+      "pdf_url": "https://arxiv.org/pdf/2404.08562v1",
+      "summary": "Software vulnerabilities are a challenge in cybersecurity. Manual security patches are often difficult and slow to be deployed, while new vulnerabilities are created. Binary code vulnerability detection is less studied and more complex compared to source code, and this has important practical implications. Deep learning has become an efficient and powerful tool in the security domain, where it provides end-to-end and accurate prediction. Modern deep learning approaches learn the program semantics through sequence and graph neural networks, using various intermediate representation of programs, such as abstract syntax trees (AST) or control flow graphs (CFG). Due to the complex nature of program execution, the output of an execution depends on the many program states and inputs. Also, a CFG generated from static analysis can be an overestimation of the true program flow. Moreover, the size of programs often does not allow a graph neural network with fixed layers to aggregate global information. To address these issues, we propose DeepEXE, an agent-based implicit neural network that mimics the execution path of a program. We use reinforcement learning to enhance the branching decision at every program state transition and create a dynamic environment to learn the dependency between a vulnerability and certain program states. An implicitly defined neural network enables nearly infinite state transitions until convergence, which captures the structural information at a higher level. The experiments are conducted on two semi-synthetic and two real-world datasets. We show that DeepEXE is an accurate and efficient method and outperforms the state-of-the-art vulnerability detection methods.",
+      "published": "2024-04-03T22:07:50Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Litao Li",
+        "Steven H. H. Ding",
+        "Andrew Walenstein",
+        "Philippe Charland",
+        "Benjamin C. M. Fung"
+      ]
+    },
+    {
+      "id": "2404.00246v1",
+      "title": "Your Co-Workers Matter: Evaluating Collaborative Capabilities of Language Models in Blocks World",
+      "pdf_url": "https://arxiv.org/pdf/2404.00246v1",
+      "summary": "Language agents that interact with the world on their own have great potential for automating digital tasks. While large language model (LLM) agents have made progress in understanding and executing tasks such as textual games and webpage control, many real-world tasks also require collaboration with humans or other LLMs in equal roles, which involves intent understanding, task coordination, and communication. To test LLM's ability to collaborate, we design a blocks-world environment, where two agents, each having unique goals and skills, build a target structure together. To complete the goals, they can act in the world and communicate in natural language. Under this environment, we design increasingly challenging settings to evaluate different collaboration perspectives, from independent to more complex, dependent tasks. We further adopt chain-of-thought prompts that include intermediate reasoning steps to model the partner's state and identify and correct execution errors. Both human-machine and machine-machine experiments show that LLM agents have strong grounding capacities, and our approach significantly improves the evaluation metric.",
+      "published": "2024-03-30T04:48:38Z",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Guande Wu",
+        "Chen Zhao",
+        "Claudio Silva",
+        "He He"
+      ]
+    },
+    {
+      "id": "2403.19962v1",
+      "title": "Enhancing the General Agent Capabilities of Low-Parameter LLMs through Tuning and Multi-Branch Reasoning",
+      "pdf_url": "https://arxiv.org/pdf/2403.19962v1",
+      "summary": "Open-source pre-trained Large Language Models (LLMs) exhibit strong language understanding and generation capabilities, making them highly successful in a variety of tasks. However, when used as agents for dealing with complex problems in the real world, their performance is far inferior to large commercial models such as ChatGPT and GPT-4. As intelligent agents, LLMs need to have the capabilities of task planning, long-term memory, and the ability to leverage external tools to achieve satisfactory performance. Various methods have been proposed to enhance the agent capabilities of LLMs. On the one hand, methods involve constructing agent-specific data and fine-tuning the models. On the other hand, some methods focus on designing prompts that effectively activate the reasoning abilities of the LLMs. We explore both strategies on the 7B and 13B models. We propose a comprehensive method for constructing agent-specific data using GPT-4. Through supervised fine-tuning with constructed data, we find that for these models with a relatively small number of parameters, supervised fine-tuning can significantly reduce hallucination outputs and formatting errors in agent tasks. Furthermore, techniques such as multi-path reasoning and task decomposition can effectively decrease problem complexity and enhance the performance of LLMs as agents. We evaluate our method on five agent tasks of AgentBench and achieve satisfactory results.",
+      "published": "2024-03-29T03:48:12Z",
+      "comment": "To appear at NAACL 2024",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Qinhao Zhou",
+        "Zihan Zhang",
+        "Xiang Xiang",
+        "Ke Wang",
+        "Yuchuan Wu",
+        "Yongbin Li"
+      ]
+    },
+    {
+      "id": "2403.15137v1",
+      "title": "CACA Agent: Capability Collaboration based AI Agent",
+      "pdf_url": "https://arxiv.org/pdf/2403.15137v1",
+      "summary": "As AI Agents based on Large Language Models (LLMs) have shown potential in practical applications across various fields, how to quickly deploy an AI agent and how to conveniently expand the application scenario of AI agents has become a challenge. Previous studies mainly focused on implementing all the reasoning capabilities of AI agents within a single LLM, which often makes the model more complex and also reduces the extensibility of AI agent functionality. In this paper, we propose CACA Agent (Capability Collaboration based AI Agent), using an open architecture inspired by service computing. CACA Agent integrates a set of collaborative capabilities to implement AI Agents, not only reducing the dependence on a single LLM, but also enhancing the extensibility of both the planning abilities and the tools available to AI agents. Utilizing the proposed system, we present a demo to illustrate the operation and the application scenario extension of CACA Agent.",
+      "published": "2024-03-22T11:42:47Z",
+      "comment": "4 pages,5 figures",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Peng Xu",
+        "Haoran Wang",
+        "Chuang Wang",
+        "Xu Liu"
+      ]
+    },
+    {
+      "id": "2403.11381v2",
+      "title": "Can LLM-Augmented autonomous agents cooperate?, An evaluation of their cooperative capabilities through Melting Pot",
+      "pdf_url": "https://arxiv.org/pdf/2403.11381v2",
+      "summary": "As the field of AI continues to evolve, a significant dimension of this progression is the development of Large Language Models and their potential to enhance multi-agent artificial intelligence systems. This paper explores the cooperative capabilities of Large Language Model-augmented Autonomous Agents (LAAs) using the well-known Meltin Pot environments along with reference models such as GPT4 and GPT3.5. Preliminary results suggest that while these agents demonstrate a propensity for cooperation, they still struggle with effective collaboration in given environments, emphasizing the need for more robust architectures. The study's contributions include an abstraction layer to adapt Melting Pot game scenarios for LLMs, the implementation of a reusable architecture for LLM-mediated agent development - which includes short and long-term memories and different cognitive modules, and the evaluation of cooperation capabilities using a set of metrics tied to the Melting Pot's \"Commons Harvest\" game. The paper closes, by discussing the limitations of the current architectural framework and the potential of a new set of modules that fosters better cooperation among LAAs.",
+      "published": "2024-03-18T00:13:43Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Manuel Mosquera",
+        "Juan Sebastian Pinzon",
+        "Manuel Rios",
+        "Yesid Fonseca",
+        "Luis Felipe Giraldo",
+        "Nicanor Quijano",
+        "Ruben Manrique"
+      ]
+    },
+    {
+      "id": "2403.07718v5",
+      "title": "WorkArena: How Capable Are Web Agents at Solving Common Knowledge Work Tasks?",
+      "pdf_url": "https://arxiv.org/pdf/2403.07718v5",
+      "summary": "We study the use of large language model-based agents for interacting with software via web browsers. Unlike prior work, we focus on measuring the agents' ability to perform tasks that span the typical daily work of knowledge workers utilizing enterprise software systems. To this end, we propose WorkArena, a remote-hosted benchmark of 33 tasks based on the widely-used ServiceNow platform. We also introduce BrowserGym, an environment for the design and evaluation of such agents, offering a rich set of actions as well as multimodal observations. Our empirical evaluation reveals that while current agents show promise on WorkArena, there remains a considerable gap towards achieving full task automation. Notably, our analysis uncovers a significant performance disparity between open and closed-source LLMs, highlighting a critical area for future exploration and development in the field.",
+      "published": "2024-03-12T14:58:45Z",
+      "comment": "21 pages, 11 figures, preprint",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Alexandre Drouin",
+        "Maxime Gasse",
+        "Massimo Caccia",
+        "Issam H. Laradji",
+        "Manuel Del Verme",
+        "Tom Marty",
+        "Léo Boisvert",
+        "Megh Thakkar",
+        "Quentin Cappart",
+        "David Vazquez",
+        "Nicolas Chapados",
+        "Alexandre Lacoste"
+      ]
+    },
+    {
+      "id": "2403.04960v2",
+      "title": "IsolateGPT: An Execution Isolation Architecture for LLM-Based Agentic Systems",
+      "pdf_url": "https://arxiv.org/pdf/2403.04960v2",
+      "summary": "Large language models (LLMs) extended as systems, such as ChatGPT, have begun supporting third-party applications. These LLM apps leverage the de facto natural language-based automated execution paradigm of LLMs: that is, apps and their interactions are defined in natural language, provided access to user data, and allowed to freely interact with each other and the system. These LLM app ecosystems resemble the settings of earlier computing platforms, where there was insufficient isolation between apps and the system. Because third-party apps may not be trustworthy, and exacerbated by the imprecision of natural language interfaces, the current designs pose security and privacy risks for users. In this paper, we evaluate whether these issues can be addressed through execution isolation and what that isolation might look like in the context of LLM-based systems, where there are arbitrary natural language-based interactions between system components, between LLM and apps, and between apps. To that end, we propose IsolateGPT, a design architecture that demonstrates the feasibility of execution isolation and provides a blueprint for implementing isolation, in LLM-based systems. We evaluate IsolateGPT against a number of attacks and demonstrate that it protects against many security, privacy, and safety issues that exist in non-isolated LLM-based systems, without any loss of functionality. The performance overhead incurred by IsolateGPT to improve security is under 30% for three-quarters of tested queries.",
+      "published": "2024-03-08T00:02:30Z",
+      "comment": "Accepted by the Network and Distributed System Security (NDSS) Symposium 2025",
+      "primary_category": "cs.CR",
+      "journal_ref": "The Network and Distributed System Security (NDSS) Symposium 2025",
+      "authors": [
+        "Yuhao Wu",
+        "Franziska Roesner",
+        "Tadayoshi Kohno",
+        "Ning Zhang",
+        "Umar Iqbal"
+      ]
+    },
+    {
+      "id": "2401.12443v2",
+      "title": "Patch2QL: Discover Cognate Defects in Open Source Software Supply Chain With Auto-generated Static Analysis Rules",
+      "pdf_url": "https://arxiv.org/pdf/2401.12443v2",
+      "summary": "In the open source software (OSS) ecosystem, there exists a complex software supply chain, where developers upstream and downstream widely borrow and reuse code. This results in the widespread occurrence of recurring defects, missing fixes, and propagation issues. These are collectively referred to as cognate defects, and their scale and threats have not received extensive attention and systematic research. Software composition analysis and code clone detection methods are unable to cover the various variant issues in the supply chain scenario, while code static analysis, or static application security testing (SAST) techniques struggle to target specific defects. In this paper, we propose a novel technique for detecting cognate defects in OSS through the automatic generation of SAST rules. Specifically, it extracts key syntax and semantic information from pre- and post-patch versions of code through structural comparison and control flow to data flow analysis, and generates rules that matches these key elements. We have implemented a prototype tool called Patch2QL and applied it to fundamental OSS in C/C++. In experiments, we discovered 7 new vulnerabilities with medium to critical severity in the most popular upstream software, as well as numerous potential security issues. When analyzing downstream projects in the supply chain, we found a significant number of representative cognate defects, clarifying the threat posed by this issue. Additionally, compared to general-purpose SAST and signature-based mechanisms, the generated rules perform better at discover all variants of cognate defects.",
+      "published": "2024-01-23T02:23:11Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Fuwei Wang",
+        "Yongzhi Liu",
+        "Zhiqiang Dong"
+      ]
+    },
+    {
+      "id": "2401.07115v3",
+      "title": "Open Models, Closed Minds? On Agents Capabilities in Mimicking Human Personalities through Open Large Language Models",
+      "pdf_url": "https://arxiv.org/pdf/2401.07115v3",
+      "summary": "The emergence of unveiling human-like behaviors in Large Language Models (LLMs) has led to a closer connection between NLP and human psychology. Scholars have been studying the inherent personalities exhibited by LLMs and attempting to incorporate human traits and behaviors into them. However, these efforts have primarily focused on commercially-licensed LLMs, neglecting the widespread use and notable advancements seen in Open LLMs. This work aims to address this gap by employing a set of 12 LLM Agents based on the most representative Open models and subject them to a series of assessments concerning the Myers-Briggs Type Indicator (MBTI) test and the Big Five Inventory (BFI) test. Our approach involves evaluating the intrinsic personality traits of Open LLM agents and determining the extent to which these agents can mimic human personalities when conditioned by specific personalities and roles. Our findings unveil that $(i)$ each Open LLM agent showcases distinct human personalities; $(ii)$ personality-conditioned prompting produces varying effects on the agents, with only few successfully mirroring the imposed personality, while most of them being ``closed-minded'' (i.e., they retain their intrinsic traits); and $(iii)$ combining role and personality conditioning can enhance the agents' ability to mimic human personalities. Our work represents a step up in understanding the dense relationship between NLP and human psychology through the lens of Open LLMs.",
+      "published": "2024-01-13T16:41:40Z",
+      "comment": "Accepted and presented at the AAAI 2025 Conference. CHANGES in version v2: (i) Enhanced methodology and evaluation based on BFI in addition to MBTI, with expanded set of LLM agents; (ii) author list changed w.r.t. version (v1), see Acknowledgements",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Lucio La Cava",
+        "Andrea Tagarelli"
+      ]
+    },
+    {
+      "id": "2401.05459v2",
+      "title": "Personal LLM Agents: Insights and Survey about the Capability, Efficiency and Security",
+      "pdf_url": "https://arxiv.org/pdf/2401.05459v2",
+      "summary": "Since the advent of personal computing devices, intelligent personal assistants (IPAs) have been one of the key technologies that researchers and engineers have focused on, aiming to help users efficiently obtain information and execute tasks, and provide users with more intelligent, convenient, and rich interaction experiences. With the development of smartphones and IoT, computing and sensing devices have become ubiquitous, greatly expanding the boundaries of IPAs. However, due to the lack of capabilities such as user intent understanding, task planning, tool using, and personal data management etc., existing IPAs still have limited practicality and scalability. Recently, the emergence of foundation models, represented by large language models (LLMs), brings new opportunities for the development of IPAs. With the powerful semantic understanding and reasoning capabilities, LLM can enable intelligent agents to solve complex problems autonomously. In this paper, we focus on Personal LLM Agents, which are LLM-based agents that are deeply integrated with personal data and personal devices and used for personal assistance. We envision that Personal LLM Agents will become a major software paradigm for end-users in the upcoming era. To realize this vision, we take the first step to discuss several important questions about Personal LLM Agents, including their architecture, capability, efficiency and security. We start by summarizing the key components and design choices in the architecture of Personal LLM Agents, followed by an in-depth analysis of the opinions collected from domain experts. Next, we discuss several key challenges to achieve intelligent, efficient and secure Personal LLM Agents, followed by a comprehensive survey of representative solutions to address these challenges.",
+      "published": "2024-01-10T09:25:45Z",
+      "comment": "https://github.com/MobileLLM/Personal_LLM_Agents_Survey",
+      "primary_category": "cs.HC",
+      "authors": [
+        "Yuanchun Li",
+        "Hao Wen",
+        "Weijun Wang",
+        "Xiangyu Li",
+        "Yizhen Yuan",
+        "Guohong Liu",
+        "Jiacheng Liu",
+        "Wenxing Xu",
+        "Xiang Wang",
+        "Yi Sun",
+        "Rui Kong",
+        "Yile Wang",
+        "Hanfei Geng",
+        "Jian Luan",
+        "Xuefeng Jin",
+        "Zilong Ye",
+        "Guanjing Xiong",
+        "Fan Zhang",
+        "Xiang Li",
+        "Mengwei Xu",
+        "Zhijun Li",
+        "Peng Li",
+        "Yang Liu",
+        "Ya-Qin Zhang",
+        "Yunxin Liu"
+      ]
+    },
+    {
+      "id": "2312.07413v1",
+      "title": "AI capabilities can be significantly improved without expensive retraining",
+      "pdf_url": "https://arxiv.org/pdf/2312.07413v1",
+      "summary": "State-of-the-art AI systems can be significantly improved without expensive retraining via \"post-training enhancements\"-techniques applied after initial training like fine-tuning the system to use a web browser. We review recent post-training enhancements, categorizing them into five types: tool-use, prompting methods, scaffolding, solution selection, and data generation. Different enhancements improve performance on different tasks, making it hard to compare their significance. So we translate improvements from different enhancements into a common currency, the compute-equivalent gain: how much additional training compute would be needed to improve performance by the same amount as the enhancement. Our non-experimental work shows that post-training enhancements have significant benefits: most surveyed enhancements improve benchmark performance by more than a 5x increase in training compute, some by more than 20x. Post-training enhancements are relatively cheap to develop: fine-tuning costs are typically <1% of the original training cost. Governing the development of capable post-training enhancements may be challenging because frontier models could be enhanced by a wide range of actors.",
+      "published": "2023-12-12T16:34:19Z",
+      "comment": "30 pages, 24 figures",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Tom Davidson",
+        "Jean-Stanislas Denain",
+        "Pablo Villalobos",
+        "Guillem Bas"
+      ]
+    },
+    {
+      "id": "2312.03022v3",
+      "title": "Beyond Isolation: Multi-Agent Synergy for Improving Knowledge Graph Construction",
+      "pdf_url": "https://arxiv.org/pdf/2312.03022v3",
+      "summary": "This paper introduces CooperKGC, a novel framework challenging the conventional solitary approach of large language models (LLMs) in knowledge graph construction (KGC). CooperKGC establishes a collaborative processing network, assembling a team capable of concurrently addressing entity, relation, and event extraction tasks. Experimentation demonstrates that fostering collaboration within CooperKGC enhances knowledge selection, correction, and aggregation capabilities across multiple rounds of interactions.",
+      "published": "2023-12-05T07:27:08Z",
+      "comment": "Accepted by CCKS 2024, best english candidate paper",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Hongbin Ye",
+        "Honghao Gui",
+        "Aijia Zhang",
+        "Tong Liu",
+        "Weiqiang Jia"
+      ]
+    },
+    {
+      "id": "2312.00746v2",
+      "title": "Deciphering Digital Detectives: Understanding LLM Behaviors and Capabilities in Multi-Agent Mystery Games",
+      "pdf_url": "https://arxiv.org/pdf/2312.00746v2",
+      "summary": "In this study, we explore the application of Large Language Models (LLMs) in \\textit{Jubensha}, a Chinese detective role-playing game and a novel area in Artificial Intelligence (AI) driven gaming. We introduce the first dataset specifically for Jubensha, including character scripts and game rules, to foster AI agent development in this complex narrative environment. Our work also presents a unique multi-agent interaction framework using LLMs, allowing AI agents to autonomously engage in this game. To evaluate the gaming performance of these AI agents, we developed novel methods measuring their mastery of case information and reasoning skills. Furthermore, we incorporated the latest advancements in in-context learning to improve the agents' performance in information gathering, murderer identification, and logical reasoning. The experimental results validate the effectiveness of our proposed methods. This work aims to offer a novel perspective on understanding LLM capabilities and establish a new benchmark for evaluating large language model-based agents.",
+      "published": "2023-12-01T17:33:57Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Dekun Wu",
+        "Haochen Shi",
+        "Zhiyuan Sun",
+        "Bang Liu"
+      ]
+    },
+    {
+      "id": "2309.15817v2",
+      "title": "Identifying the Risks of LM Agents with an LM-Emulated Sandbox",
+      "pdf_url": "https://arxiv.org/pdf/2309.15817v2",
+      "summary": "Recent advances in Language Model (LM) agents and tool use, exemplified by applications like ChatGPT Plugins, enable a rich set of capabilities but also amplify potential risks - such as leaking private data or causing financial losses. Identifying these risks is labor-intensive, necessitating implementing the tools, setting up the environment for each test scenario manually, and finding risky cases. As tools and agents become more complex, the high cost of testing these agents will make it increasingly difficult to find high-stakes, long-tailed risks. To address these challenges, we introduce ToolEmu: a framework that uses an LM to emulate tool execution and enables the testing of LM agents against a diverse range of tools and scenarios, without manual instantiation. Alongside the emulator, we develop an LM-based automatic safety evaluator that examines agent failures and quantifies associated risks. We test both the tool emulator and evaluator through human evaluation and find that 68.8% of failures identified with ToolEmu would be valid real-world agent failures. Using our curated initial benchmark consisting of 36 high-stakes tools and 144 test cases, we provide a quantitative risk analysis of current LM agents and identify numerous failures with potentially severe outcomes. Notably, even the safest LM agent exhibits such failures 23.9% of the time according to our evaluator, underscoring the need to develop safer LM agents for real-world deployment.",
+      "published": "2023-09-25T17:08:02Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Yangjun Ruan",
+        "Honghua Dong",
+        "Andrew Wang",
+        "Silviu Pitis",
+        "Yongchao Zhou",
+        "Jimmy Ba",
+        "Yann Dubois",
+        "Chris J. Maddison",
+        "Tatsunori Hashimoto"
+      ]
+    },
+    {
+      "id": "2309.11975v2",
+      "title": "Inferring Capabilities from Task Performance with Bayesian Triangulation",
+      "pdf_url": "https://arxiv.org/pdf/2309.11975v2",
+      "summary": "As machine learning models become more general, we need to characterise them in richer, more meaningful ways. We describe a method to infer the cognitive profile of a system from diverse experimental data. To do so, we introduce measurement layouts that model how task-instance features interact with system capabilities to affect performance. These features must be triangulated in complex ways to be able to infer capabilities from non-populational data -- a challenge for traditional psychometric and inferential tools. Using the Bayesian probabilistic programming library PyMC, we infer different cognitive profiles for agents in two scenarios: 68 actual contestants in the AnimalAI Olympics and 30 synthetic agents for O-PIAAGETS, an object permanence battery. We showcase the potential for capability-oriented evaluation.",
+      "published": "2023-09-21T11:19:26Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "John Burden",
+        "Konstantinos Voudouris",
+        "Ryan Burnell",
+        "Danaja Rutar",
+        "Lucy Cheke",
+        "José Hernández-Orallo"
+      ]
+    },
+    {
+      "id": "2309.10149v2",
+      "title": "Analysis of the Memorization and Generalization Capabilities of AI Agents: Are Continual Learners Robust?",
+      "pdf_url": "https://arxiv.org/pdf/2309.10149v2",
+      "summary": "In continual learning (CL), an AI agent (e.g., autonomous vehicles or robotics) learns from non-stationary data streams under dynamic environments. For the practical deployment of such applications, it is important to guarantee robustness to unseen environments while maintaining past experiences. In this paper, a novel CL framework is proposed to achieve robust generalization to dynamic environments while retaining past knowledge. The considered CL agent uses a capacity-limited memory to save previously observed environmental information to mitigate forgetting issues. Then, data points are sampled from the memory to estimate the distribution of risks over environmental change so as to obtain predictors that are robust with unseen changes. The generalization and memorization performance of the proposed framework are theoretically analyzed. This analysis showcases the tradeoff between memorization and generalization with the memory size. Experiments show that the proposed algorithm outperforms memory-based CL baselines across all environments while significantly improving the generalization performance on unseen target environments.",
+      "published": "2023-09-18T21:00:01Z",
+      "comment": "Accepted to ICASSP 2024",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Minsu Kim",
+        "Walid Saad"
+      ]
+    },
+    {
+      "id": "2309.02427v3",
+      "title": "Cognitive Architectures for Language Agents",
+      "pdf_url": "https://arxiv.org/pdf/2309.02427v3",
+      "summary": "Recent efforts have augmented large language models (LLMs) with external resources (e.g., the Internet) or internal control flows (e.g., prompt chaining) for tasks requiring grounding or reasoning, leading to a new class of language agents. While these agents have achieved substantial empirical success, we lack a systematic framework to organize existing agents and plan future developments. In this paper, we draw on the rich history of cognitive science and symbolic artificial intelligence to propose Cognitive Architectures for Language Agents (CoALA). CoALA describes a language agent with modular memory components, a structured action space to interact with internal memory and external environments, and a generalized decision-making process to choose actions. We use CoALA to retrospectively survey and organize a large body of recent work, and prospectively identify actionable directions towards more capable agents. Taken together, CoALA contextualizes today's language agents within the broader history of AI and outlines a path towards language-based general intelligence.",
+      "published": "2023-09-05T17:56:20Z",
+      "comment": "v3 is TMLR camera ready version. 19 pages of main content, 5 figures. The first two authors contributed equally, order decided by coin flip. A CoALA-based repo of recent work on language agents: https://github.com/ysymyth/awesome-language-agents",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Theodore R. Sumers",
+        "Shunyu Yao",
+        "Karthik Narasimhan",
+        "Thomas L. Griffiths"
+      ]
+    },
+    {
+      "id": "2308.04026v1",
+      "title": "AgentSims: An Open-Source Sandbox for Large Language Model Evaluation",
+      "pdf_url": "https://arxiv.org/pdf/2308.04026v1",
+      "summary": "With ChatGPT-like large language models (LLM) prevailing in the community, how to evaluate the ability of LLMs is an open question. Existing evaluation methods suffer from following shortcomings: (1) constrained evaluation abilities, (2) vulnerable benchmarks, (3) unobjective metrics. We suggest that task-based evaluation, where LLM agents complete tasks in a simulated environment, is a one-for-all solution to solve above problems. We present AgentSims, an easy-to-use infrastructure for researchers from all disciplines to test the specific capacities they are interested in. Researchers can build their evaluation tasks by adding agents and buildings on an interactive GUI or deploy and test new support mechanisms, i.e. memory, planning and tool-use systems, by a few lines of codes. Our demo is available at https://agentsims.com .",
+      "published": "2023-08-08T03:59:28Z",
+      "comment": "submit to EMNLP2023 demo track",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Jiaju Lin",
+        "Haoran Zhao",
+        "Aochi Zhang",
+        "Yiting Wu",
+        "Huqiuyue Ping",
+        "Qin Chen"
+      ]
+    },
+    {
+      "id": "2306.06909v5",
+      "title": "Graph Agent Network: Empowering Nodes with Inference Capabilities for Adversarial Resilience",
+      "pdf_url": "https://arxiv.org/pdf/2306.06909v5",
+      "summary": "End-to-end training with global optimization have popularized graph neural networks (GNNs) for node classification, yet inadvertently introduced vulnerabilities to adversarial edge-perturbing attacks. Adversaries can exploit the inherent opened interfaces of GNNs' input and output, perturbing critical edges and thus manipulating the classification results. Current defenses, due to their persistent utilization of global-optimization-based end-to-end training schemes, inherently encapsulate the vulnerabilities of GNNs. This is specifically evidenced in their inability to defend against targeted secondary attacks. In this paper, we propose the Graph Agent Network (GAgN) to address the aforementioned vulnerabilities of GNNs. GAgN is a graph-structured agent network in which each node is designed as an 1-hop-view agent. Through the decentralized interactions between agents, they can learn to infer global perceptions to perform tasks including inferring embeddings, degrees and neighbor relationships for given nodes. This empowers nodes to filtering adversarial edges while carrying out classification tasks. Furthermore, agents' limited view prevents malicious messages from propagating globally in GAgN, thereby resisting global-optimization-based secondary attacks. We prove that single-hidden-layer multilayer perceptrons (MLPs) are theoretically sufficient to achieve these functionalities. Experimental results show that GAgN effectively implements all its intended capabilities and, compared to state-of-the-art defenses, achieves optimal classification accuracy on the perturbed datasets.",
+      "published": "2023-06-12T07:27:31Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Ao Liu",
+        "Wenshan Li",
+        "Tao Li",
+        "Beibei Li",
+        "Guangquan Xu",
+        "Pan Zhou",
+        "Wengang Ma",
+        "Hanyuan Huang"
+      ]
+    },
+    {
+      "id": "2305.17144v2",
+      "title": "Ghost in the Minecraft: Generally Capable Agents for Open-World Environments via Large Language Models with Text-based Knowledge and Memory",
+      "pdf_url": "https://arxiv.org/pdf/2305.17144v2",
+      "summary": "The captivating realm of Minecraft has attracted substantial research interest in recent years, serving as a rich platform for developing intelligent agents capable of functioning in open-world environments. However, the current research landscape predominantly focuses on specific objectives, such as the popular \"ObtainDiamond\" task, and has not yet shown effective generalization to a broader spectrum of tasks. Furthermore, the current leading success rate for the \"ObtainDiamond\" task stands at around 20%, highlighting the limitations of Reinforcement Learning (RL) based controllers used in existing methods. To tackle these challenges, we introduce Ghost in the Minecraft (GITM), a novel framework integrates Large Language Models (LLMs) with text-based knowledge and memory, aiming to create Generally Capable Agents (GCAs) in Minecraft. These agents, equipped with the logic and common sense capabilities of LLMs, can skillfully navigate complex, sparse-reward environments with text-based interactions. We develop a set of structured actions and leverage LLMs to generate action plans for the agents to execute. The resulting LLM-based agent markedly surpasses previous methods, achieving a remarkable improvement of +47.5% in success rate on the \"ObtainDiamond\" task, demonstrating superior robustness compared to traditional RL-based controllers. Notably, our agent is the first to procure all items in the Minecraft Overworld technology tree, demonstrating its extensive capabilities. GITM does not need any GPU for training, but a single CPU node with 32 CPU cores is enough. This research shows the potential of LLMs in developing capable agents for handling long-horizon, complex tasks and adapting to uncertainties in open-world environments. See the project website at https://github.com/OpenGVLab/GITM.",
+      "published": "2023-05-25T17:59:49Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Xizhou Zhu",
+        "Yuntao Chen",
+        "Hao Tian",
+        "Chenxin Tao",
+        "Weijie Su",
+        "Chenyu Yang",
+        "Gao Huang",
+        "Bin Li",
+        "Lewei Lu",
+        "Xiaogang Wang",
+        "Yu Qiao",
+        "Zhaoxiang Zhang",
+        "Jifeng Dai"
+      ]
+    },
+    {
+      "id": "2305.10783v1",
+      "title": "Transforming Human-Centered AI Collaboration: Redefining Embodied Agents Capabilities through Interactive Grounded Language Instructions",
+      "pdf_url": "https://arxiv.org/pdf/2305.10783v1",
+      "summary": "Human intelligence's adaptability is remarkable, allowing us to adjust to new tasks and multi-modal environments swiftly. This skill is evident from a young age as we acquire new abilities and solve problems by imitating others or following natural language instructions. The research community is actively pursuing the development of interactive \"embodied agents\" that can engage in natural conversations with humans and assist them with real-world tasks. These agents must possess the ability to promptly request feedback in case communication breaks down or instructions are unclear. Additionally, they must demonstrate proficiency in learning new vocabulary specific to a given domain.   In this paper, we made the following contributions: (1) a crowd-sourcing tool for collecting grounded language instructions; (2) the largest dataset of grounded language instructions; and (3) several state-of-the-art baselines. These contributions are suitable as a foundation for further research.",
+      "published": "2023-05-18T07:51:33Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Shrestha Mohanty",
+        "Negar Arabzadeh",
+        "Julia Kiseleva",
+        "Artem Zholus",
+        "Milagro Teruel",
+        "Ahmed Awadallah",
+        "Yuxuan Sun",
+        "Kavya Srinet",
+        "Arthur Szlam"
+      ]
+    }
+  ]
+}

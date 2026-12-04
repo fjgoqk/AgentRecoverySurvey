@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R02423",
+    "arxiv_id": "2608.02276",
+    "decision": "include",
+    "code": "I",
+    "reason": "RL-trained harness engineer repairs runtime from agent failures, including recovery hooks; benchmark evaluation."
+  },
+  {
+    "record_id": "R02429",
+    "arxiv_id": "2608.02464",
+    "decision": "include",
+    "code": "I",
+    "reason": "Detection plus deterministic verification closed into rollback-and-rerun repair; empirical recovery evaluation against controls."
+  },
+  {
+    "record_id": "R02432",
+    "arxiv_id": "2608.02645",
+    "decision": "include",
+    "code": "I",
+    "reason": "Verify-before-retry wrapper with idempotency keys repairs non-atomic tool failures; simulated fault-injection evaluation."
+  },
+  {
+    "record_id": "R03424",
+    "arxiv_id": "2610.30933",
+    "decision": "include",
+    "code": "I",
+    "reason": "RL framework trains autonomous error recovery in long-horizon tool agents; two benchmark evaluations."
+  },
+  {
+    "record_id": "R03430",
+    "arxiv_id": "2610.31461",
+    "decision": "include",
+    "code": "I",
+    "reason": "FSM executor recovers coding-agent macro failures via macro-to-micro downgrade; controlled pilot evaluation."
+  }
+]

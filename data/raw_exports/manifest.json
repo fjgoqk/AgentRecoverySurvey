@@ -1,0 +1,638 @@
+{
+  "protocol": "00-检索协议-P4-v1.md",
+  "protocol_version": "v1.0-frozen",
+  "date_window_gmt": "[202301010000 TO 202611282359]",
+  "date_window_note": "Per §B.1, upper bound frozen to actual execution day 23:59 GMT (2026-11-28T23:59Z); verified identical to protocol template 202612032359 on 2026-11-28.",
+  "cap_per_query": null,
+  "page_size": 100,
+  "rate_limit_seconds": 3.5,
+  "sort_by": "submittedDate",
+  "sort_order": "descending",
+  "source_script": "external/search_arxiv.py",
+  "parser_note": "Upstream search_arxiv.py prints the cumulative JSON object inside its per-entry loop and omits opensearch:totalResults. Each page file stores the final complete cumulative JSON object returned by search_arxiv.py plus opensearch:totalResults queried directly from the same arXiv API URL.",
+  "generated_at_utc": "2026-11-28T11:43:49Z",
+  "overall_summary": {
+    "total_queries": 10,
+    "sum_total_results": 4574,
+    "sum_exported_count": 4574,
+    "overall_coverage_pct": 100.0,
+    "overall_unique_arxiv_ids": 3802,
+    "duplicate_records_across_or_within_queries": 772,
+    "total_page_files": 50,
+    "truncated_queries": [],
+    "failed_queries": []
+  },
+  "queries": [
+    {
+      "query_id": "Q01",
+      "protocol_label": "Q1",
+      "topic": "工具调用失败与故障恢复（核心恢复池）",
+      "query_text": "(cat:cs.AI OR cat:cs.SE OR cat:cs.CL) AND (ti:\"tool\" OR abs:\"tool calling\" OR abs:\"tool-calling\" OR abs:\"function calling\" OR abs:\"tool use\" OR abs:\"tool-use\") AND (ti:\"agent\" OR abs:\"LLM agent\" OR abs:\"language agent\") AND (ti:\"recovery\" OR ti:\"fail-safe\" OR ti:\"fault\" OR abs:\"error recovery\" OR abs:\"failure recovery\" OR abs:\"fault tolerance\" OR abs:\"fail-safe\" OR abs:\"tool failure\") AND submittedDate:[202301010000 TO 202611282359]",
+      "total_results": 61,
+      "exported_count": 61,
+      "unique_arxiv_ids": 61,
+      "truncated_by_cap": false,
+      "status": "success",
+      "errors": [],
+      "fetched_at_utc": "2026-11-28T11:28:46Z",
+      "files": [
+        {
+          "filename": "arxiv_Q01_p0.json",
+          "path": "data/raw_exports/arxiv_Q01_p0.json",
+          "page": 0,
+          "start": 0,
+          "results_count": 61,
+          "bytes": 130615,
+          "sha256": "24ca390ed9aa5b8f73cd17aaccd71c5a70916b5d537908bde3f98ee9648df740"
+        }
+      ],
+      "coverage_pct": 100.0
+    },
+    {
+      "query_id": "Q02",
+      "protocol_label": "Q2",
+      "topic": "执行隔离、信息流控制与能力安全（支柱 1）",
+      "query_text": "(cat:cs.CR OR cat:cs.AI OR cat:cs.SE) AND (abs:\"LLM agent\" OR abs:\"language agent\" OR abs:\"tool-use\" OR abs:\"tool calling\" OR ti:\"agent\") AND (ti:\"isolation\" OR ti:\"information flow\" OR ti:\"capability\" OR ti:\"privilege\" OR ti:\"sandbox\" OR abs:\"execution isolation\" OR abs:\"information flow control\" OR abs:\"least privilege\" OR abs:\"control flow\" OR abs:\"data flow separation\") AND submittedDate:[202301010000 TO 202611282359]",
+      "total_results": 546,
+      "exported_count": 546,
+      "unique_arxiv_ids": 546,
+      "truncated_by_cap": false,
+      "status": "success",
+      "errors": [],
+      "fetched_at_utc": "2026-11-28T11:42:24Z",
+      "files": [
+        {
+          "filename": "arxiv_Q02_p0.json",
+          "path": "data/raw_exports/arxiv_Q02_p0.json",
+          "page": 0,
+          "start": 0,
+          "results_count": 100,
+          "bytes": 205938,
+          "sha256": "aa096d1285346b3bcaef2d48ed314f70824de2274c48ef0fc25dfa34753aa595"
+        },
+        {
+          "filename": "arxiv_Q02_p1.json",
+          "path": "data/raw_exports/arxiv_Q02_p1.json",
+          "page": 1,
+          "start": 100,
+          "results_count": 100,
+          "bytes": 204605,
+          "sha256": "626b0f9d6ac0384e79bf6eace16a0d0500e5dbfe468c0e91c5a706011f6999d7"
+        },
+        {
+          "filename": "arxiv_Q02_p2.json",
+          "path": "data/raw_exports/arxiv_Q02_p2.json",
+          "page": 2,
+          "start": 200,
+          "results_count": 100,
+          "bytes": 202808,
+          "sha256": "778330b5e4c37d9ff8c70ecacb906fc7da8df27edc14796bb024000878422ac1"
+        },
+        {
+          "filename": "arxiv_Q02_p3.json",
+          "path": "data/raw_exports/arxiv_Q02_p3.json",
+          "page": 3,
+          "start": 300,
+          "results_count": 100,
+          "bytes": 199640,
+          "sha256": "7ca9e156aef560e45d242c53ea0dbaa29b44e8c88e437b40fd71eee2755c95ba"
+        },
+        {
+          "filename": "arxiv_Q02_p4.json",
+          "path": "data/raw_exports/arxiv_Q02_p4.json",
+          "page": 4,
+          "start": 400,
+          "results_count": 100,
+          "bytes": 279598,
+          "sha256": "83901a290b8ddbffb356c9b129d936bd9628ce1082cf4c726b58b57fd1e4310e"
+        },
+        {
+          "filename": "arxiv_Q02_p5.json",
+          "path": "data/raw_exports/arxiv_Q02_p5.json",
+          "page": 5,
+          "start": 500,
+          "results_count": 46,
+          "bytes": 86114,
+          "sha256": "6ddf220af020880c471780668fd8694f042021e09c50543f3aff908aef62a214"
+        }
+      ],
+      "coverage_pct": 100.0
+    },
+    {
+      "query_id": "Q03",
+      "protocol_label": "Q3",
+      "topic": "运行时验证门、策略强制与监视器（支柱 2）",
+      "query_text": "(cat:cs.CR OR cat:cs.SE OR cat:cs.AI) AND (abs:\"LLM agent\" OR abs:\"tool calling\" OR abs:\"tool-calling\" OR abs:\"tool execution\" OR ti:\"agent\") AND (ti:\"runtime\" OR ti:\"enforcement\" OR ti:\"guardrail\" OR ti:\"shield\" OR ti:\"monitor\" OR abs:\"runtime enforcement\" OR abs:\"runtime verification\" OR abs:\"policy enforcement\" OR abs:\"safety shield\" OR abs:\"execution monitor\") AND submittedDate:[202301010000 TO 202611282359]",
+      "total_results": 506,
+      "exported_count": 506,
+      "unique_arxiv_ids": 506,
+      "truncated_by_cap": false,
+      "status": "success",
+      "errors": [],
+      "fetched_at_utc": "2026-11-28T11:42:38Z",
+      "files": [
+        {
+          "filename": "arxiv_Q03_p0.json",
+          "path": "data/raw_exports/arxiv_Q03_p0.json",
+          "page": 0,
+          "start": 0,
+          "results_count": 100,
+          "bytes": 210416,
+          "sha256": "d6bb50af1d146930b7c9cf4593bfd9845fc87da8fd9c9302cc1b9878cd198363"
+        },
+        {
+          "filename": "arxiv_Q03_p1.json",
+          "path": "data/raw_exports/arxiv_Q03_p1.json",
+          "page": 1,
+          "start": 100,
+          "results_count": 100,
+          "bytes": 212075,
+          "sha256": "482e00b329f91c6f4c2b10411257bb02e47aaf9eaca59312b484d4124c1268eb"
+        },
+        {
+          "filename": "arxiv_Q03_p2.json",
+          "path": "data/raw_exports/arxiv_Q03_p2.json",
+          "page": 2,
+          "start": 200,
+          "results_count": 100,
+          "bytes": 207439,
+          "sha256": "886b00ce03e82796c07254f88c7e7516e7904b049b2f64dd371c8fc654a1fc6f"
+        },
+        {
+          "filename": "arxiv_Q03_p3.json",
+          "path": "data/raw_exports/arxiv_Q03_p3.json",
+          "page": 3,
+          "start": 300,
+          "results_count": 100,
+          "bytes": 202042,
+          "sha256": "cd6e621f69e4460154d17c1b3a8a357735ae0243d88a5f867a3f70af1002c117"
+        },
+        {
+          "filename": "arxiv_Q03_p4.json",
+          "path": "data/raw_exports/arxiv_Q03_p4.json",
+          "page": 4,
+          "start": 400,
+          "results_count": 100,
+          "bytes": 193158,
+          "sha256": "3819405efc9f08f95f7095424b9e7a66435a276dbae68542fe78119af4e57aab"
+        },
+        {
+          "filename": "arxiv_Q03_p5.json",
+          "path": "data/raw_exports/arxiv_Q03_p5.json",
+          "page": 5,
+          "start": 500,
+          "results_count": 6,
+          "bytes": 13180,
+          "sha256": "116608756c431132c79ba344ca61a9c7266aa111746c231385e5d9955dfb7bf6"
+        }
+      ],
+      "coverage_pct": 100.0
+    },
+    {
+      "query_id": "Q04",
+      "protocol_label": "Q4",
+      "topic": "重规划、回退、回滚与受约束自我修正（支柱 3）",
+      "query_text": "(cat:cs.AI OR cat:cs.SE OR cat:cs.CR OR cat:cs.CL) AND (abs:\"tool\" OR abs:\"function calling\" OR abs:\"API\") AND (abs:\"LLM agent\" OR abs:\"language agent\") AND (ti:\"replanning\" OR ti:\"fallback\" OR ti:\"rollback\" OR ti:\"repair\" OR ti:\"reflexion\" OR abs:\"replanning\" OR abs:\"fallback\" OR abs:\"rollback\" OR abs:\"compensation\" OR abs:\"self-correction\" OR abs:\"self-refine\") AND submittedDate:[202301010000 TO 202611282359]",
+      "total_results": 74,
+      "exported_count": 74,
+      "unique_arxiv_ids": 74,
+      "truncated_by_cap": false,
+      "status": "success",
+      "errors": [],
+      "fetched_at_utc": "2026-11-28T11:29:26Z",
+      "files": [
+        {
+          "filename": "arxiv_Q04_p0.json",
+          "path": "data/raw_exports/arxiv_Q04_p0.json",
+          "page": 0,
+          "start": 0,
+          "results_count": 74,
+          "bytes": 150640,
+          "sha256": "94a4542621acc3454a4646b23694644e152f5dbaf408d55d4ec3072c3c29bf24"
+        }
+      ],
+      "coverage_pct": 100.0
+    },
+    {
+      "query_id": "Q05",
+      "protocol_label": "Q5",
+      "topic": "间接提示注入与不可信工具输出传播（支柱 4·注入威胁）",
+      "query_text": "(cat:cs.CR OR cat:cs.CL OR cat:cs.AI) AND (ti:\"prompt injection\" OR abs:\"indirect prompt injection\" OR abs:\"untrusted tool\" OR abs:\"untrusted output\" OR abs:\"taint\") AND (abs:\"agent\" OR ti:\"agent\") AND (abs:\"tool\" OR abs:\"function calling\" OR abs:\"defense\" OR abs:\"mitigation\" OR abs:\"exfiltration\") AND submittedDate:[202301010000 TO 202611282359]",
+      "total_results": 294,
+      "exported_count": 294,
+      "unique_arxiv_ids": 294,
+      "truncated_by_cap": false,
+      "status": "success",
+      "errors": [],
+      "fetched_at_utc": "2026-11-28T11:29:46Z",
+      "files": [
+        {
+          "filename": "arxiv_Q05_p0.json",
+          "path": "data/raw_exports/arxiv_Q05_p0.json",
+          "page": 0,
+          "start": 0,
+          "results_count": 100,
+          "bytes": 206967,
+          "sha256": "2544c98387f0236f9b7db5ab7dc2c9d086fb19f6ac5de8552d47c4a26191cf25"
+        },
+        {
+          "filename": "arxiv_Q05_p1.json",
+          "path": "data/raw_exports/arxiv_Q05_p1.json",
+          "page": 1,
+          "start": 100,
+          "results_count": 100,
+          "bytes": 206006,
+          "sha256": "a85c28133d22e386805b1d63aa02aab9ea459c342166c083d72ae5bba69e6ab1"
+        },
+        {
+          "filename": "arxiv_Q05_p2.json",
+          "path": "data/raw_exports/arxiv_Q05_p2.json",
+          "page": 2,
+          "start": 200,
+          "results_count": 94,
+          "bytes": 180544,
+          "sha256": "39d5e7cf1ba119a2118f8fdf30cc8068993e5abaeef77b9d789cb06724fb64f4"
+        }
+      ],
+      "coverage_pct": 100.0
+    },
+    {
+      "query_id": "Q06",
+      "protocol_label": "Q6",
+      "topic": "工具投毒、MCP 安全与工具滥用/越界（支柱 4·工具层威胁）",
+      "query_text": "(cat:cs.CR OR cat:cs.SE OR cat:cs.AI) AND (ti:\"tool poisoning\" OR ti:\"MCP\" OR ti:\"tool misuse\" OR abs:\"tool poisoning\" OR abs:\"Model Context Protocol\" OR abs:\"tool misuse\" OR abs:\"unauthorized tool\" OR abs:\"malicious tool\" OR abs:\"tool description\") AND (abs:\"LLM\" OR abs:\"agent\") AND submittedDate:[202301010000 TO 202611282359]",
+      "total_results": 630,
+      "exported_count": 630,
+      "unique_arxiv_ids": 630,
+      "truncated_by_cap": false,
+      "status": "success",
+      "errors": [],
+      "fetched_at_utc": "2026-11-28T11:42:52Z",
+      "files": [
+        {
+          "filename": "arxiv_Q06_p0.json",
+          "path": "data/raw_exports/arxiv_Q06_p0.json",
+          "page": 0,
+          "start": 0,
+          "results_count": 100,
+          "bytes": 209328,
+          "sha256": "cee2589069c3412114d5770c04c3328b34071ec101ecedebfd5b5638909d7850"
+        },
+        {
+          "filename": "arxiv_Q06_p1.json",
+          "path": "data/raw_exports/arxiv_Q06_p1.json",
+          "page": 1,
+          "start": 100,
+          "results_count": 100,
+          "bytes": 211654,
+          "sha256": "197fbca29741b15ac7e427d2910e884f781f29c6588e47649b6b5b770354df5a"
+        },
+        {
+          "filename": "arxiv_Q06_p2.json",
+          "path": "data/raw_exports/arxiv_Q06_p2.json",
+          "page": 2,
+          "start": 200,
+          "results_count": 100,
+          "bytes": 208455,
+          "sha256": "0ced66a156788c7ede40dacc73774a953d4a42405630fa48303978142db86597"
+        },
+        {
+          "filename": "arxiv_Q06_p3.json",
+          "path": "data/raw_exports/arxiv_Q06_p3.json",
+          "page": 3,
+          "start": 300,
+          "results_count": 100,
+          "bytes": 199640,
+          "sha256": "7179d8371a14ee8b57de92c79c85f3010c29abd826f80a87c551ccc456862c2b"
+        },
+        {
+          "filename": "arxiv_Q06_p4.json",
+          "path": "data/raw_exports/arxiv_Q06_p4.json",
+          "page": 4,
+          "start": 400,
+          "results_count": 100,
+          "bytes": 194947,
+          "sha256": "c674280e6eaa8dc878c68bd5b5a4df772177aa1797d91e194b8534285ab09968"
+        },
+        {
+          "filename": "arxiv_Q06_p5.json",
+          "path": "data/raw_exports/arxiv_Q06_p5.json",
+          "page": 5,
+          "start": 500,
+          "results_count": 100,
+          "bytes": 198162,
+          "sha256": "1c0960c2924cb8901b1c57fdfece52b58fbf2aaa8e5cfc2275f319bef5c82887"
+        },
+        {
+          "filename": "arxiv_Q06_p6.json",
+          "path": "data/raw_exports/arxiv_Q06_p6.json",
+          "page": 6,
+          "start": 600,
+          "results_count": 30,
+          "bytes": 56244,
+          "sha256": "6aaebf265feaa9c4927b7b2a6262fa7dbf96dfd963ac021af9a5a54e2f7340a0"
+        }
+      ],
+      "coverage_pct": 100.0
+    },
+    {
+      "query_id": "Q07",
+      "protocol_label": "Q7",
+      "topic": "安全、可靠性与工具失败评测基准（支柱 4·基准评测）",
+      "query_text": "(cat:cs.AI OR cat:cs.CL OR cat:cs.CR OR cat:cs.SE) AND (ti:\"benchmark\" OR ti:\"evaluating\" OR ti:\"evaluation\" OR ti:\"emulator\" OR abs:\"benchmark\") AND (abs:\"tool calling\" OR abs:\"tool-use\" OR abs:\"function calling\" OR abs:\"tool-augmented\") AND (abs:\"safety\" OR abs:\"security\" OR abs:\"reliability\" OR abs:\"failure\" OR abs:\"recovery\" OR abs:\"attack\" OR abs:\"utility\") AND submittedDate:[202301010000 TO 202611282359]",
+      "total_results": 1075,
+      "exported_count": 1075,
+      "unique_arxiv_ids": 1075,
+      "truncated_by_cap": false,
+      "status": "success",
+      "errors": [],
+      "fetched_at_utc": "2026-11-28T11:43:21Z",
+      "files": [
+        {
+          "filename": "arxiv_Q07_p0.json",
+          "path": "data/raw_exports/arxiv_Q07_p0.json",
+          "page": 0,
+          "start": 0,
+          "results_count": 100,
+          "bytes": 215523,
+          "sha256": "95fe5f7c4582268673b7178778ca706c7a781f93e4c82250cbeb1f5eef63092f"
+        },
+        {
+          "filename": "arxiv_Q07_p1.json",
+          "path": "data/raw_exports/arxiv_Q07_p1.json",
+          "page": 1,
+          "start": 100,
+          "results_count": 100,
+          "bytes": 208305,
+          "sha256": "efddd7838e4ca16dafacd79eafbfc3275b9e9091e97ea5b90bf4ab2165a83965"
+        },
+        {
+          "filename": "arxiv_Q07_p2.json",
+          "path": "data/raw_exports/arxiv_Q07_p2.json",
+          "page": 2,
+          "start": 200,
+          "results_count": 100,
+          "bytes": 213565,
+          "sha256": "50832c340a114bc7630b8bd23b61bbd97aefc085ccefd352e5297961cb2d02d9"
+        },
+        {
+          "filename": "arxiv_Q07_p3.json",
+          "path": "data/raw_exports/arxiv_Q07_p3.json",
+          "page": 3,
+          "start": 300,
+          "results_count": 100,
+          "bytes": 208173,
+          "sha256": "48900b7c4a6ae6a5f2a49d6076926d319c47f220d400260f5514f581843b5445"
+        },
+        {
+          "filename": "arxiv_Q07_p4.json",
+          "path": "data/raw_exports/arxiv_Q07_p4.json",
+          "page": 4,
+          "start": 400,
+          "results_count": 100,
+          "bytes": 216045,
+          "sha256": "c1cc46029fe13b7e28568aa1c134197fb864c4cc01a63a8ffc7277bec27f109e"
+        },
+        {
+          "filename": "arxiv_Q07_p5.json",
+          "path": "data/raw_exports/arxiv_Q07_p5.json",
+          "page": 5,
+          "start": 500,
+          "results_count": 100,
+          "bytes": 205039,
+          "sha256": "462a1597d1af0072f6c8879f3a93f51df7c47725f29c10d0e917990f4d634090"
+        },
+        {
+          "filename": "arxiv_Q07_p6.json",
+          "path": "data/raw_exports/arxiv_Q07_p6.json",
+          "page": 6,
+          "start": 600,
+          "results_count": 100,
+          "bytes": 209962,
+          "sha256": "11410b2cd260d56cfab477ef6abedc8f9e8f6ce9104c2b07bd29b5571537a27e"
+        },
+        {
+          "filename": "arxiv_Q07_p7.json",
+          "path": "data/raw_exports/arxiv_Q07_p7.json",
+          "page": 7,
+          "start": 700,
+          "results_count": 100,
+          "bytes": 199247,
+          "sha256": "9126942dc11805eef7c30afc5191398d69b97d7ea221f2db787c8f1479b4e579"
+        },
+        {
+          "filename": "arxiv_Q07_p8.json",
+          "path": "data/raw_exports/arxiv_Q07_p8.json",
+          "page": 8,
+          "start": 800,
+          "results_count": 100,
+          "bytes": 202047,
+          "sha256": "7972a4fb352aa60170f31c1e22eda56d11697d2bf49b341c6a3e54f6b6033a87"
+        },
+        {
+          "filename": "arxiv_Q07_p9.json",
+          "path": "data/raw_exports/arxiv_Q07_p9.json",
+          "page": 9,
+          "start": 900,
+          "results_count": 100,
+          "bytes": 208592,
+          "sha256": "235ac60ba2f926090b22fad0889a27fa6aa1752dc786ac543ce8858aa12002c6"
+        },
+        {
+          "filename": "arxiv_Q07_p10.json",
+          "path": "data/raw_exports/arxiv_Q07_p10.json",
+          "page": 10,
+          "start": 1000,
+          "results_count": 75,
+          "bytes": 152194,
+          "sha256": "21e96dcf89748f3f80c266786f8ab053ef20bdffd4d7847e045453623c2033dc"
+        }
+      ],
+      "coverage_pct": 100.0
+    },
+    {
+      "query_id": "Q08",
+      "protocol_label": "Q8",
+      "topic": "前置条件约束、计划校验与长程工作流容错（支柱 2/3·长程约束）",
+      "query_text": "(cat:cs.AI OR cat:cs.SE OR cat:cs.CL) AND (abs:\"LLM agent\" OR abs:\"tool-use\" OR abs:\"tool calling\") AND (ti:\"precondition\" OR ti:\"constraint\" OR ti:\"plan\" OR ti:\"long-horizon\" OR abs:\"precondition\" OR abs:\"plan verification\" OR abs:\"constrained planning\" OR abs:\"long-horizon\") AND (abs:\"failure\" OR abs:\"recovery\" OR abs:\"repair\" OR abs:\"safety\" OR abs:\"feasibility\") AND submittedDate:[202301010000 TO 202611282359]",
+      "total_results": 307,
+      "exported_count": 307,
+      "unique_arxiv_ids": 307,
+      "truncated_by_cap": false,
+      "status": "success",
+      "errors": [],
+      "fetched_at_utc": "2026-11-28T11:42:07Z",
+      "files": [
+        {
+          "filename": "arxiv_Q08_p0.json",
+          "path": "data/raw_exports/arxiv_Q08_p0.json",
+          "page": 0,
+          "start": 0,
+          "results_count": 100,
+          "bytes": 210733,
+          "sha256": "5fb34bc9c11d5733e3d24103a9750b0060224bf746f754d0bbbbee729b7bb5b8"
+        },
+        {
+          "filename": "arxiv_Q08_p1.json",
+          "path": "data/raw_exports/arxiv_Q08_p1.json",
+          "page": 1,
+          "start": 100,
+          "results_count": 100,
+          "bytes": 205936,
+          "sha256": "eb4568e1bc08c83c6cc753e139215eb9178b614b701c0c96b4a0721b64936e92"
+        },
+        {
+          "filename": "arxiv_Q08_p2.json",
+          "path": "data/raw_exports/arxiv_Q08_p2.json",
+          "page": 2,
+          "start": 200,
+          "results_count": 100,
+          "bytes": 202422,
+          "sha256": "128802ca80903ea1f5dfa046e293bbbbb531b01a5354c5f54aa22f997ac586e9"
+        },
+        {
+          "filename": "arxiv_Q08_p3.json",
+          "path": "data/raw_exports/arxiv_Q08_p3.json",
+          "page": 3,
+          "start": 300,
+          "results_count": 7,
+          "bytes": 14095,
+          "sha256": "f17272d9efc0b487fa3ef99dcbb1a2edf3ef2ddf8e7b01f772ded0890fbabe67"
+        }
+      ],
+      "coverage_pct": 100.0
+    },
+    {
+      "query_id": "Q09",
+      "protocol_label": "Q9",
+      "topic": "形式化验证、契约证明与任务派生约束（支柱 1/2·形式化层）",
+      "query_text": "(cat:cs.CR OR cat:cs.SE OR cat:cs.AI) AND (abs:\"LLM agent\" OR abs:\"tool-calling\" OR abs:\"tool execution\" OR ti:\"agent\") AND (ti:\"formal\" OR ti:\"attestation\" OR ti:\"verification\" OR ti:\"contract\" OR ti:\"provable\" OR abs:\"formal verification\" OR abs:\"attestation\" OR abs:\"provable defense\" OR abs:\"enforceable policy\" OR abs:\"SMT\") AND submittedDate:[202301010000 TO 202611282359]",
+      "total_results": 600,
+      "exported_count": 600,
+      "unique_arxiv_ids": 600,
+      "truncated_by_cap": false,
+      "status": "success",
+      "errors": [],
+      "fetched_at_utc": "2026-11-28T11:43:33Z",
+      "files": [
+        {
+          "filename": "arxiv_Q09_p0.json",
+          "path": "data/raw_exports/arxiv_Q09_p0.json",
+          "page": 0,
+          "start": 0,
+          "results_count": 100,
+          "bytes": 202818,
+          "sha256": "65a94908f9b90b4fd0c10c6e1aba1c2533ad5c904cc833aca97d6f3a5f3cc494"
+        },
+        {
+          "filename": "arxiv_Q09_p1.json",
+          "path": "data/raw_exports/arxiv_Q09_p1.json",
+          "page": 1,
+          "start": 100,
+          "results_count": 100,
+          "bytes": 215527,
+          "sha256": "a0354dfd3a61ffe6d7192bba1acc3aa6958fceeefba7726676ddce829adb66e7"
+        },
+        {
+          "filename": "arxiv_Q09_p2.json",
+          "path": "data/raw_exports/arxiv_Q09_p2.json",
+          "page": 2,
+          "start": 200,
+          "results_count": 100,
+          "bytes": 206866,
+          "sha256": "6679e0991c332c397b25da0a088408e3f5e4795af3c179835434c0afa3fe41f4"
+        },
+        {
+          "filename": "arxiv_Q09_p3.json",
+          "path": "data/raw_exports/arxiv_Q09_p3.json",
+          "page": 3,
+          "start": 300,
+          "results_count": 100,
+          "bytes": 198808,
+          "sha256": "a66f1ffa8a87fa1e287ad16cfae73825bf9fe088e773053476bf1dc00768173b"
+        },
+        {
+          "filename": "arxiv_Q09_p4.json",
+          "path": "data/raw_exports/arxiv_Q09_p4.json",
+          "page": 4,
+          "start": 400,
+          "results_count": 100,
+          "bytes": 198695,
+          "sha256": "c0e9dbada6dba121e531f4ac35f3f3b87885859e9d68272a1bc50a83619d714a"
+        },
+        {
+          "filename": "arxiv_Q09_p5.json",
+          "path": "data/raw_exports/arxiv_Q09_p5.json",
+          "page": 5,
+          "start": 500,
+          "results_count": 100,
+          "bytes": 189945,
+          "sha256": "7a530bd53c6b900ba2ce59c0bda604d617b9a431a7c9ec10b638b07950cd10db"
+        }
+      ],
+      "coverage_pct": 100.0
+    },
+    {
+      "query_id": "Q10",
+      "protocol_label": "Q10",
+      "topic": "多智能体与中间件级状态持久化、检查点与恢复（支柱 1/3·系统工程层）",
+      "query_text": "(cat:cs.SE OR cat:cs.AI OR cat:cs.CR) AND (abs:\"LLM agent\" OR abs:\"multi-agent\" OR abs:\"agentic workflow\") AND (abs:\"tool\" OR abs:\"API\" OR abs:\"execution\") AND (ti:\"middleware\" OR ti:\"checkpoint\" OR ti:\"persistence\" OR ti:\"reliability\" OR abs:\"checkpointing\" OR abs:\"state recovery\" OR abs:\"durable execution\" OR abs:\"persistence\" OR abs:\"fail-stop\") AND submittedDate:[202301010000 TO 202611282359]",
+      "total_results": 481,
+      "exported_count": 481,
+      "unique_arxiv_ids": 481,
+      "truncated_by_cap": false,
+      "status": "success",
+      "errors": [],
+      "fetched_at_utc": "2026-11-28T11:43:39Z",
+      "files": [
+        {
+          "filename": "arxiv_Q10_p0.json",
+          "path": "data/raw_exports/arxiv_Q10_p0.json",
+          "page": 0,
+          "start": 0,
+          "results_count": 100,
+          "bytes": 207017,
+          "sha256": "58c87bfb30e8393d53e580ec696f5c59d4ba25e7f8ac2fe777b3c900216c2bf1"
+        },
+        {
+          "filename": "arxiv_Q10_p1.json",
+          "path": "data/raw_exports/arxiv_Q10_p1.json",
+          "page": 1,
+          "start": 100,
+          "results_count": 100,
+          "bytes": 211715,
+          "sha256": "06737c2f6a8f940293490d30e7a4a49e01bf2f8e3409a5003d9a36d5ab0a517d"
+        },
+        {
+          "filename": "arxiv_Q10_p2.json",
+          "path": "data/raw_exports/arxiv_Q10_p2.json",
+          "page": 2,
+          "start": 200,
+          "results_count": 100,
+          "bytes": 224402,
+          "sha256": "52162476c9db491d64c89e13b062b5675aa6e192c1ff938407807d5e01ee7065"
+        },
+        {
+          "filename": "arxiv_Q10_p3.json",
+          "path": "data/raw_exports/arxiv_Q10_p3.json",
+          "page": 3,
+          "start": 300,
+          "results_count": 100,
+          "bytes": 206926,
+          "sha256": "ca578580dd83741a5922f701eb897b4ea4aed39897dfec927df0ec055be31f5b"
+        },
+        {
+          "filename": "arxiv_Q10_p4.json",
+          "path": "data/raw_exports/arxiv_Q10_p4.json",
+          "page": 4,
+          "start": 400,
+          "results_count": 81,
+          "bytes": 163558,
+          "sha256": "935b31d516e7fa4f32090854b131ff92acd69a42c193e1a214f1f42dd5c7001f"
+        }
+      ],
+      "coverage_pct": 100.0
+    }
+  ],
+  "cap_note": "Full pagination completed (no artificial 300-record cap); remaining pages p3+ supplemented for Q02/Q03/Q06/Q07/Q08/Q09/Q10."
+}

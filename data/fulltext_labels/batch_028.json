@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R01406",
+    "arxiv_id": "2604.09618",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Core contribution is orchestration architecture, not recovery; evaluation is demo only."
+  },
+  {
+    "record_id": "R01411",
+    "arxiv_id": "2604.09995",
+    "decision": "include",
+    "code": "INC",
+    "reason": "MCP-based code-generation agent with three-tier error-correction repair; experimental case study."
+  },
+  {
+    "record_id": "R03199",
+    "arxiv_id": "2610.07898",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Failure-conditioned recovery trajectories for tool-use agents; SWE-bench experiments."
+  },
+  {
+    "record_id": "R01618",
+    "arxiv_id": "2605.06737",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Self-healing replanning claimed, but excerpt lacks full text; tool use and evaluation unverified."
+  },
+  {
+    "record_id": "R01892",
+    "arxiv_id": "2606.01311",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Post-failure skill adaptation for future tasks, not task recovery mechanism."
+  }
+]

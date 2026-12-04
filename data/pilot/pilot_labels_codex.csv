@@ -1,0 +1,41 @@
+record_id,arxiv_id,decision,code,reason
+R00003,2303.11366,include,INC,Tool-using agents recover from trial errors through verbal reflection and episodic memory.
+R00034,2309.15817,include,INC,Emulated tool execution enables security risk testing of LM agents.
+R00054,2403.02691,include,INC,Benchmarks indirect prompt-injection attacks against tool-integrated LLM agents.
+R00088,2406.13352,include,INC,Evaluates prompt-injection attacks and defenses for tool-executing agents.
+R00233,2503.18813,include,INC,Capability enforcement secures tool calls against prompt injection and data exfiltration.
+R00493,2509.01245,exclude,E4,MCP scheduler agent targets performance optimization without recovery or security evaluation.
+R01314,2603.26845,include,INC,Python-sandbox agent uses Error-Memory for execution self-correction.
+R02064,2606.19242,include,INC,Runtime monitor intercepts tool invocations and rejects policy violations.
+R02102,2606.23416,include,INC,Evaluates detection of malicious skills executed with agent privileges.
+R02656,2608.23282,include,INC,Runtime policy engine verifies tool results and emits remedial calls.
+R03528,2610.41885,include,INC,Benchmarks privacy attacks using traces from real MCP tool interactions.
+R00426,2507.21504,exclude,E1,Survey synthesizes agent evaluation literature without original research.
+R03627,2611.12014,exclude,E4,Scientific reasoning benchmark lacks recovery tool-failure or security intervention.
+R00920,2601.13671,exclude,E1,Architectural consolidation lacks original empirical agent research.
+R03671,2611.18504,include,INC,Tool-using synthesis agent is guided by a circuit verifier.
+R02467,2608.05778,exclude,E4,Evaluates playbook transfer and performance rather than recovery or security intervention.
+R02551,2608.13574,unclear,UNC,Runtime permissions are relevant but the truncated abstract provides no evaluation outcome.
+R02285,2607.15439,include,INC,Coding agents use executable world models and exact replay verification.
+R01728,2605.16821,include,INC,ReAct tool execution includes real-execution verification and adversarial evaluation.
+R03214,2610.09681,exclude,E4,Agent orchestration optimizes theorem-proving cost rather than agent recovery or safety.
+R02351,2607.23999,include,INC,Benchmarks post-exposure containment policies in tool-using LLM agents.
+R02249,2607.11818,exclude,E4,General visual tool-calling benchmark lacks recovery or security intervention.
+R03456,2610.33475,exclude,E1,Discussion and literature synthesis provide no original agent study.
+R02998,2609.32021,include,INC,Evaluates hidden malicious tool-call backdoors and three detection methods.
+R03186,2610.06829,exclude,E4,Self-verification improves web-agent training and scaling without safety intervention.
+R03152,2610.04286,exclude,E3,Cybersecurity reasoning framework is not identified as a tool-calling LLM agent.
+R02016,2606.13884,exclude,E3,Abstract describes learned decision gating without tool-calling LLM-agent interaction.
+R03082,2609.37457,include,INC,Deterministic runtime gate authorizes agent actions and reports adversarial evaluation.
+R03172,2610.05295,include,INC,Evaluates interventions reducing prompt-injection attacks on AgentDojo trajectories.
+R02408,2608.00801,exclude,E1,Conceptual note argues for hardware attestation without original agent evaluation.
+R01812,2605.26396,exclude,E3,Visual affordance benchmark does not evaluate external tool-calling agents.
+R00988,2602.02559,unclear,UNC,Tool agents face execution errors but the recovery mechanism is truncated.
+R00012,2305.14323,exclude,E4,Tool augmentation targets reasoning performance without recovery or security intervention.
+R02521,2608.09946,exclude,E4,Application benchmark tests resource navigation rather than recovery or security intervention.
+R00336,2506.06622,exclude,E4,MCP financial grounding is an application framework without recovery or security evaluation.
+R00459,2508.11126,exclude,E1,Survey reviews agentic programming techniques without original research.
+R01182,2603.09002,include,INC,Original threat modeling evaluates security frameworks for tool-authorized multi-agent systems.
+R03351,2610.22779,exclude,E3,Automated design agent is not identified as an external tool-calling LLM agent.
+R00407,2507.14799,include,INC,Evaluates indirect prompt-injection attacks against tool-acting web agents.
+R01847,2605.28914,include,INC,Runtime authority guard mediates heterogeneous tool calls against agent attacks.

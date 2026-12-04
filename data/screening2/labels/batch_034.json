@@ -1,0 +1,352 @@
+[
+  {
+    "record_id": "R02270",
+    "arxiv_id": "2607.14285",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "alignment-conflict benchmark; no recovery or fail-safe mechanism"
+  },
+  {
+    "record_id": "R02273",
+    "arxiv_id": "2607.14570",
+    "decision": "include",
+    "code": "INC",
+    "reason": "structural runtime monitors detect agent sabotage of infrastructure code"
+  },
+  {
+    "record_id": "R02274",
+    "arxiv_id": "2607.14611",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "memory prompt-injection attack evaluation only; no defense or recovery"
+  },
+  {
+    "record_id": "R02275",
+    "arxiv_id": "2607.14642",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "benchmark for toolset-evolution adaptability, not recovery or fail-safe"
+  },
+  {
+    "record_id": "R02276",
+    "arxiv_id": "2607.14754",
+    "decision": "include",
+    "code": "INC",
+    "reason": "runtime evidence-based MCP security detection acts as guardrail"
+  },
+  {
+    "record_id": "R02278",
+    "arxiv_id": "2607.14903",
+    "decision": "include",
+    "code": "INC",
+    "reason": "evidence-guided multi-agent framework recovers failed firmware rehosting environments"
+  },
+  {
+    "record_id": "R02281",
+    "arxiv_id": "2607.15257",
+    "decision": "include",
+    "code": "INC",
+    "reason": "explicit persistent shared state recovers from failed search attempts"
+  },
+  {
+    "record_id": "R02282",
+    "arxiv_id": "2607.15263",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "cost-aware evaluation of security agents; no recovery mechanism"
+  },
+  {
+    "record_id": "R02283",
+    "arxiv_id": "2607.15367",
+    "decision": "include",
+    "code": "INC",
+    "reason": "adaptive recovery loop and whitelist safety layer on failures"
+  },
+  {
+    "record_id": "R02285",
+    "arxiv_id": "2607.15439",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "game-solving ablation; replay verification boosts accuracy, not fail-safe"
+  },
+  {
+    "record_id": "R02288",
+    "arxiv_id": "2607.15673",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "smart-contract exploit synthesis; attack without defense or recovery"
+  },
+  {
+    "record_id": "R02289",
+    "arxiv_id": "2607.16199",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "planning-phase injection attacks; no defense or recovery proposed"
+  },
+  {
+    "record_id": "R02290",
+    "arxiv_id": "2607.16215",
+    "decision": "include",
+    "code": "INC",
+    "reason": "closed-loop evaluate-rewrite-reevaluate remediation recovers failing agent outputs"
+  },
+  {
+    "record_id": "R02297",
+    "arxiv_id": "2607.16851",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "teacher-to-student memory distillation; failure-triggered notes, not recovery"
+  },
+  {
+    "record_id": "R02298",
+    "arxiv_id": "2607.17012",
+    "decision": "include",
+    "code": "INC",
+    "reason": "schema-bound validation gate checks requests before instrument dispatch"
+  },
+  {
+    "record_id": "R02299",
+    "arxiv_id": "2607.17044",
+    "decision": "include",
+    "code": "INC",
+    "reason": "production verification loops observe, compare, correct agent errors"
+  },
+  {
+    "record_id": "R01501",
+    "arxiv_id": "2604.19012",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "multi-agent code vulnerability detection; ordinary application, no fail-safe"
+  },
+  {
+    "record_id": "R01503",
+    "arxiv_id": "2604.19354",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "offensive CTF capability benchmark; no defense or recovery evaluation"
+  },
+  {
+    "record_id": "R01505",
+    "arxiv_id": "2604.19657",
+    "decision": "include",
+    "code": "INC",
+    "reason": "guaranteed execution environment isolates agent from private user data"
+  },
+  {
+    "record_id": "R01513",
+    "arxiv_id": "2604.20179",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "LLM-agent taint-style vulnerability detection; ordinary security application"
+  },
+  {
+    "record_id": "R01515",
+    "arxiv_id": "2604.20779",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "dataset of real coding-agent usage; empirical study only"
+  },
+  {
+    "record_id": "R01517",
+    "arxiv_id": "2604.20911",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "measures safety-constraint decay; observational study without defense"
+  },
+  {
+    "record_id": "R01518",
+    "arxiv_id": "2604.20994",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "function hijacking attacks on MCP; no defense proposed"
+  },
+  {
+    "record_id": "R01519",
+    "arxiv_id": "2604.21477",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "attack-scenario security testing framework; no defense or recovery"
+  },
+  {
+    "record_id": "R01522",
+    "arxiv_id": "2604.22820",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "cyclic workflow flexibility and cost study; retry not fault recovery"
+  },
+  {
+    "record_id": "R01530",
+    "arxiv_id": "2604.23374",
+    "decision": "include",
+    "code": "INC",
+    "reason": "taint tracking enforces information flow control for LLM agents"
+  },
+  {
+    "record_id": "R01531",
+    "arxiv_id": "2604.23455",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "benchmark for diagnosing software failures; ordinary diagnosis application"
+  },
+  {
+    "record_id": "R01532",
+    "arxiv_id": "2604.23581",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "step-level failure evaluation and attribution; no recovery mechanism"
+  },
+  {
+    "record_id": "R01533",
+    "arxiv_id": "2604.23646",
+    "decision": "include",
+    "code": "INC",
+    "reason": "separation-of-powers enforces authorization, capability constraints, execution isolation"
+  },
+  {
+    "record_id": "R01534",
+    "arxiv_id": "2604.23990",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "runtime failure evaluation includes repair; mechanism details insufficient"
+  },
+  {
+    "record_id": "R01536",
+    "arxiv_id": "2604.24118",
+    "decision": "include",
+    "code": "INC",
+    "reason": "semantic privilege separation defense intercepts and confines tool calls"
+  },
+  {
+    "record_id": "R01537",
+    "arxiv_id": "2604.24203",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "TEE attested auditing; agent fail-safe relevance unclear"
+  },
+  {
+    "record_id": "R01538",
+    "arxiv_id": "2604.24218",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "SoC reference-model generation; verification for correctness, not fail-safe"
+  },
+  {
+    "record_id": "R01539",
+    "arxiv_id": "2604.24477",
+    "decision": "include",
+    "code": "INC",
+    "reason": "benchmark platform evaluates graph-based anomaly monitoring for multi-agent systems"
+  },
+  {
+    "record_id": "R01540",
+    "arxiv_id": "2604.24572",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "reliability governance architecture for clinical agents; mechanisms unclear"
+  },
+  {
+    "record_id": "R01542",
+    "arxiv_id": "2604.24686",
+    "decision": "include",
+    "code": "INC",
+    "reason": "runtime governance estimates risk bounds, restricts unsafe actions"
+  },
+  {
+    "record_id": "R01543",
+    "arxiv_id": "2604.24826",
+    "decision": "include",
+    "code": "INC",
+    "reason": "comparative evaluation of agent security guardrail products"
+  },
+  {
+    "record_id": "R01544",
+    "arxiv_id": "2604.25135",
+    "decision": "include",
+    "code": "INC",
+    "reason": "failure-aware meta-agents tackle cascading failures in tool use"
+  },
+  {
+    "record_id": "R01547",
+    "arxiv_id": "2604.25555",
+    "decision": "include",
+    "code": "INC",
+    "reason": "zero-trust semantic gateway enforces policy-authorized execution"
+  },
+  {
+    "record_id": "R01548",
+    "arxiv_id": "2604.25562",
+    "decision": "include",
+    "code": "INC",
+    "reason": "lightweight prompt-injection detection defense for screenshot web agents"
+  },
+  {
+    "record_id": "R01549",
+    "arxiv_id": "2604.25737",
+    "decision": "include",
+    "code": "INC",
+    "reason": "verifier agent executes tests, catches unintended edits"
+  },
+  {
+    "record_id": "R01550",
+    "arxiv_id": "2604.26274",
+    "decision": "include",
+    "code": "INC",
+    "reason": "behavioral firewall enforces permitted tool-call sequences at runtime"
+  },
+  {
+    "record_id": "R03251",
+    "arxiv_id": "2610.13889",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "tool retrieval with reliability re-ranking; retrieval-focused"
+  },
+  {
+    "record_id": "R03254",
+    "arxiv_id": "2610.14477",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "executable contracts validate robustness test edits; not recovery"
+  },
+  {
+    "record_id": "R03255",
+    "arxiv_id": "2610.14488",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "empty title and abstract; cannot assess"
+  },
+  {
+    "record_id": "R03256",
+    "arxiv_id": "2610.14795",
+    "decision": "include",
+    "code": "INC",
+    "reason": "signed trajectories and runtime verification block tampered shared workflows"
+  },
+  {
+    "record_id": "R03258",
+    "arxiv_id": "2610.14810",
+    "decision": "include",
+    "code": "INC",
+    "reason": "control plane enforces signed permissions, single-use allowances, outcome records"
+  },
+  {
+    "record_id": "R03265",
+    "arxiv_id": "2610.15529",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "end-to-end protocol attack propagation evaluation; no defense or recovery"
+  },
+  {
+    "record_id": "R03270",
+    "arxiv_id": "2610.15884",
+    "decision": "include",
+    "code": "INC",
+    "reason": "benchmark evaluates retry permission and failure recovery decisions"
+  },
+  {
+    "record_id": "R03272",
+    "arxiv_id": "2610.15991",
+    "decision": "include",
+    "code": "INC",
+    "reason": "outcome contract and persistent monitor enforce revocation completeness"
+  }
+]

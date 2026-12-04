@@ -1,0 +1,352 @@
+[
+  {
+    "record_id": "R01801",
+    "arxiv_id": "2605.25045",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Time-series benchmark harness; no recovery, isolation, or security intervention."
+  },
+  {
+    "record_id": "R01802",
+    "arxiv_id": "2605.25200",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Multi-user travel planning benchmark; no recovery or security intervention."
+  },
+  {
+    "record_id": "R01803",
+    "arxiv_id": "2605.25338",
+    "decision": "include",
+    "code": "I-recovery",
+    "reason": "Converts failed agent traces into counterfactual repairs; failure recovery."
+  },
+  {
+    "record_id": "R01804",
+    "arxiv_id": "2605.25435",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Survey-style systematization of agent security; no novel evaluation."
+  },
+  {
+    "record_id": "R01805",
+    "arxiv_id": "2605.25480",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Agent-native retrieval architecture; no recovery or security intervention."
+  },
+  {
+    "record_id": "R01806",
+    "arxiv_id": "2605.25624",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Verifiable RL training environments; not runtime gating, recovery, or security."
+  },
+  {
+    "record_id": "R01807",
+    "arxiv_id": "2605.25632",
+    "decision": "include",
+    "code": "I-verification",
+    "reason": "Runtime contract gates side-effecting agent actions against risk budgets."
+  },
+  {
+    "record_id": "R01808",
+    "arxiv_id": "2605.26154",
+    "decision": "include",
+    "code": "I-security",
+    "reason": "Memory-poisoning attack steering agent tool selection; security evaluation."
+  },
+  {
+    "record_id": "R01809",
+    "arxiv_id": "2605.26159",
+    "decision": "include",
+    "code": "I-verification",
+    "reason": "Safety protocol gates LLM tool calls to constrained physical devices."
+  },
+  {
+    "record_id": "R01810",
+    "arxiv_id": "2605.26269",
+    "decision": "include",
+    "code": "I-security",
+    "reason": "Benchmark evaluates prompt injection, privacy leakage, tool-use integrity attacks."
+  },
+  {
+    "record_id": "R01811",
+    "arxiv_id": "2605.26321",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Benchmark construction validity; not agent recovery or security."
+  },
+  {
+    "record_id": "R01812",
+    "arxiv_id": "2605.26396",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Creative affordance tool-use benchmark; no recovery or security."
+  },
+  {
+    "record_id": "R01813",
+    "arxiv_id": "2605.26457",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Spec autoformalization benchmark; code verification, not runtime gating."
+  },
+  {
+    "record_id": "R01814",
+    "arxiv_id": "2605.26497",
+    "decision": "include",
+    "code": "I-security",
+    "reason": "Provenance-authorization dual-graph defense against indirect prompt injection."
+  },
+  {
+    "record_id": "R01815",
+    "arxiv_id": "2605.26508",
+    "decision": "include",
+    "code": "I-verification",
+    "reason": "Per-action risk tolls gate side-effecting agent actions at runtime."
+  },
+  {
+    "record_id": "R01816",
+    "arxiv_id": "2605.26542",
+    "decision": "include",
+    "code": "I-isolation",
+    "reason": "Capability budgets propagate through tool composition, preventing permission laundering."
+  },
+  {
+    "record_id": "R01817",
+    "arxiv_id": "2605.26667",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Memory-system failure diagnosis; not tool failure, recovery, or security."
+  },
+  {
+    "record_id": "R01818",
+    "arxiv_id": "2605.26691",
+    "decision": "include",
+    "code": "I-tool-failure",
+    "reason": "Medical agents handle imperfect tools and correct failure instances."
+  },
+  {
+    "record_id": "R01819",
+    "arxiv_id": "2605.26731",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Harness complexity vs capability study; no recovery or security intervention."
+  },
+  {
+    "record_id": "R01820",
+    "arxiv_id": "2605.27117",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Position paper on controllability; no concrete mechanism or evaluation."
+  },
+  {
+    "record_id": "R01821",
+    "arxiv_id": "2605.27141",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Personalized proactive agent benchmark; no recovery or security."
+  },
+  {
+    "record_id": "R01822",
+    "arxiv_id": "2605.27209",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Robustness training under environment noise; not failure recovery or security."
+  },
+  {
+    "record_id": "R01823",
+    "arxiv_id": "2605.27328",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Governance of runtime artifacts; unclear whether runtime verification gating applies."
+  },
+  {
+    "record_id": "R01824",
+    "arxiv_id": "2605.27485",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Verified code generation via tree search; not agent recovery or security."
+  },
+  {
+    "record_id": "R01825",
+    "arxiv_id": "2605.27489",
+    "decision": "include",
+    "code": "I-security",
+    "reason": "Measures harm amplification from perturbations across multi-agent systems."
+  },
+  {
+    "record_id": "R01826",
+    "arxiv_id": "2605.27492",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Production evaluation infrastructure; no recovery or security intervention."
+  },
+  {
+    "record_id": "R01827",
+    "arxiv_id": "2605.27566",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Dynamic scheduling benchmark; no recovery or security relevance."
+  },
+  {
+    "record_id": "R01828",
+    "arxiv_id": "2605.27575",
+    "decision": "include",
+    "code": "I-isolation",
+    "reason": "Agent platform providing execution isolation and zero-trust access."
+  },
+  {
+    "record_id": "R01829",
+    "arxiv_id": "2605.27630",
+    "decision": "include",
+    "code": "I-verification",
+    "reason": "Coordination-loop verification and repair of generated optimization agents."
+  },
+  {
+    "record_id": "R01830",
+    "arxiv_id": "2605.27690",
+    "decision": "include",
+    "code": "I-security",
+    "reason": "Proactive auditor detects unsafe agent trajectories at runtime."
+  },
+  {
+    "record_id": "R01831",
+    "arxiv_id": "2605.27705",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Video post-production benchmark; no recovery or security."
+  },
+  {
+    "record_id": "R01832",
+    "arxiv_id": "2605.27744",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Serving-layer policy architecture; safety enforcement role unclear from abstract."
+  },
+  {
+    "record_id": "R01833",
+    "arxiv_id": "2605.27760",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Skill optimization framework; no recovery or security intervention."
+  },
+  {
+    "record_id": "R01834",
+    "arxiv_id": "2605.27820",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Egocentric multimodal tool-use benchmark; no recovery or security."
+  },
+  {
+    "record_id": "R01835",
+    "arxiv_id": "2605.27850",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Prompt-topology co-evolution for multi-agent systems; no recovery or security."
+  },
+  {
+    "record_id": "R01836",
+    "arxiv_id": "2605.27879",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Verifies XAI explanation faithfulness; not agent recovery or security."
+  },
+  {
+    "record_id": "R01837",
+    "arxiv_id": "2605.27898",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Unified evaluation harness; isolation is sandboxing, not an intervention."
+  },
+  {
+    "record_id": "R01838",
+    "arxiv_id": "2605.27995",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Asynchronous tool calling under latency; no failure recovery or security."
+  },
+  {
+    "record_id": "R01839",
+    "arxiv_id": "2605.28148",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "MCP server regeneration tooling; not agent recovery or security."
+  },
+  {
+    "record_id": "R01840",
+    "arxiv_id": "2605.28158",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Optimization workspace benchmark; no recovery or security."
+  },
+  {
+    "record_id": "R01841",
+    "arxiv_id": "2605.28201",
+    "decision": "include",
+    "code": "I-security",
+    "reason": "Persistent sleeper attack via agent state across interactions."
+  },
+  {
+    "record_id": "R01842",
+    "arxiv_id": "2605.28359",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Trading benchmark controlling knowledge leakage; no recovery or security."
+  },
+  {
+    "record_id": "R01843",
+    "arxiv_id": "2605.28556",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Benchmark task synthesis from tool sequences; no recovery or security."
+  },
+  {
+    "record_id": "R01844",
+    "arxiv_id": "2605.28617",
+    "decision": "include",
+    "code": "I-isolation",
+    "reason": "Programming model confines model-written runtime code for agent safety."
+  },
+  {
+    "record_id": "R01845",
+    "arxiv_id": "2605.28835",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Function-calling training data generation; no recovery or security."
+  },
+  {
+    "record_id": "R01846",
+    "arxiv_id": "2605.28876",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Log-reduction benchmark for diagnosis; not agent recovery or security."
+  },
+  {
+    "record_id": "R01847",
+    "arxiv_id": "2605.28914",
+    "decision": "include",
+    "code": "I-verification",
+    "reason": "Runtime guard enforces action-time authorization and least privilege."
+  },
+  {
+    "record_id": "R01848",
+    "arxiv_id": "2605.29178",
+    "decision": "include",
+    "code": "I-security",
+    "reason": "Benchmark of coordinated sabotage and monitoring in multi-agent systems."
+  },
+  {
+    "record_id": "R01849",
+    "arxiv_id": "2605.29218",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Web task generation framework; no recovery or security."
+  },
+  {
+    "record_id": "R01850",
+    "arxiv_id": "2605.29251",
+    "decision": "include",
+    "code": "I-security",
+    "reason": "Proof-constrained guardrail gives deterministic security bounds for agents."
+  }
+]

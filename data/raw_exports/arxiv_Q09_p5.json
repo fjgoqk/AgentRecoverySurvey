@@ -1,0 +1,1637 @@
+{
+  "status": "success",
+  "query_id": "Q09",
+  "protocol_label": "Q9",
+  "page": 5,
+  "start": 500,
+  "max_results": 100,
+  "sort_by": "submittedDate",
+  "sort_order": "descending",
+  "query_text": "(cat:cs.CR OR cat:cs.SE OR cat:cs.AI) AND (abs:\"LLM agent\" OR abs:\"tool-calling\" OR abs:\"tool execution\" OR ti:\"agent\") AND (ti:\"formal\" OR ti:\"attestation\" OR ti:\"verification\" OR ti:\"contract\" OR ti:\"provable\" OR abs:\"formal verification\" OR abs:\"attestation\" OR abs:\"provable defense\" OR abs:\"enforceable policy\" OR abs:\"SMT\") AND submittedDate:[202301010000 TO 202611282359]",
+  "total_results": 600,
+  "results_count": 100,
+  "fetched_at_utc": "2026-11-28T11:43:33Z",
+  "source_script": "external/search_arxiv.py",
+  "upstream_stdout_json_objects": 100,
+  "papers": [
+    {
+      "id": "2510.20728v3",
+      "title": "Co-Designing Quantum Codes with Transversal Diagonal Gates via Multi-Agent Systems",
+      "pdf_url": "https://arxiv.org/pdf/2510.20728v3",
+      "summary": "Exact scientific discovery requires more than heuristic search: candidate constructions must be turned into exact objects and checked independently. We address this gap by extending TeXRA with an independent Lean 4 verification layer, turning it into a human-guided multi-agent platform for exact scientific discovery. The platform couples symbolic synthesis, combinatorial and linear-programming search, exact reconstruction of numerical candidates, and formal verification in Lean. We apply this platform to nonadditive quantum error-correcting codes with prescribed transversal diagonal gates within the subset-sum linear-programming (SSLP) framework. In the distance-2 regime where logical states occupy distinct residue classes, the platform yields a Lean-certified catalogue of 14,116 codes for $K\\in\\{2,3,4\\}$ and up to six physical qubits, realizing cyclic logical orders 2 through 18, from which we extract closed-form infinite families. We also construct a residue-degenerate $((6,4,2))$ code implementing the logical controlled-phase gate $\\mathrm{diag}(1,1,1,i)$. At distance 3, we resolve the transversal-$T$ problem for $((7,2,3))$ codes within the complementary binary-dihedral $\\mathrm{BD}_{16}$ setting: among the 12 candidates surviving the SSLP filters, 10 admit exact realizations and 2 are excluded by no-go proofs. All accepted constructions, families, and no-go results are formalized and checked in Lean, illustrating how AI-assisted workflows can bridge search, exact reconstruction, and formal proof in the physical sciences.",
+      "published": "2025-10-23T16:45:39Z",
+      "comment": "33 pages, 4 figures",
+      "primary_category": "quant-ph",
+      "journal_ref": "PRX Intelligence 1, 023018 (2026)",
+      "doi": "10.1103/vn2w-p188",
+      "authors": [
+        "Xi He",
+        "Sirui Lu",
+        "Bei Zeng"
+      ]
+    },
+    {
+      "id": "2510.17109v1",
+      "title": "Verification-Aware Planning for Multi-Agent Systems",
+      "pdf_url": "https://arxiv.org/pdf/2510.17109v1",
+      "summary": "Large language model (LLM) agents are increasingly deployed to tackle complex tasks, often necessitating collaboration among multiple specialized agents. However, multi-agent collaboration introduces new challenges in planning, coordination, and verification. Execution failures frequently arise not from flawed reasoning alone, but from subtle misalignments in task interpretation, output format, or inter-agent handoffs. To address these challenges, we present VeriMAP, a framework for multi-agent collaboration with verification-aware planning. The VeriMAP planner decomposes tasks, models subtask dependencies, and encodes planner-defined passing criteria as subtask verification functions (VFs) in Python and natural language. We evaluate VeriMAP on diverse datasets, demonstrating that it outperforms both single- and multi-agent baselines while enhancing system robustness and interpretability. Our analysis highlights how verification-aware planning enables reliable coordination and iterative refinement in multi-agent systems, without relying on external labels or annotations.",
+      "published": "2025-10-20T02:54:29Z",
+      "comment": "Submission for ARR Oct",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Tianyang Xu",
+        "Dan Zhang",
+        "Kushan Mitra",
+        "Estevam Hruschka"
+      ]
+    },
+    {
+      "id": "2512.00016v1",
+      "title": "Architect in the Loop Agentic Hardware Design and Verification",
+      "pdf_url": "https://arxiv.org/pdf/2512.00016v1",
+      "summary": "The ever increasing complexity of the hardware design process demands improved hardware design and verification methodologies. With the advent of generative AI various attempts have been made to automate parts of the design and verification process. Large language models (LLMs) as well as specialized models generate hdl and testbenches for small components, having a few leaf level components. However, there are only a few attempts to automate the entire processor design process. Hardware design demands hierarchical and modular design processes. We utilized this best practice systematically and effectively. We propose agentic automated processor design and verification with engineers in the loop. The agent with optional specification tries to break down the design into sub-components, generate HDL and cocotb tests, and verifies the components involving engineer guidance, especially during debugging and synthesis. We designed various digital systems using this approach. However, we selected two simple processors for demonstration purposes in this work. The first one is a LEGv8 like a simple processor verified, synthesized and programmed for the DE-10 Lite FPGA. The second one is a RISC-V like 32-bit processor designed and verified in similar manner and synthesized. However, it is not programmed into the DE-10 Lite. This process is accomplished usually using around a million inference tokens per processor, using a combination of reasoning (e.g gemini-pro) and non-reasoning models (eg. gpt-5-mini) based on the complexity of the task. This indicates that hardware design and verification experimentation can be done cost effectively without using any specialized hardware. The approach is scalable, we even attempted system-on-chip, which we want to experiment in our future work.",
+      "published": "2025-10-19T22:30:28Z",
+      "primary_category": "cs.AR",
+      "authors": [
+        "Mubarek Mohammed"
+      ]
+    },
+    {
+      "id": "2510.14133v2",
+      "title": "Formalizing the Safety, Security, and Functional Properties of Agentic AI Systems",
+      "pdf_url": "https://arxiv.org/pdf/2510.14133v2",
+      "summary": "Agentic AI systems, which leverage multiple autonomous agents and large language models (LLMs), are increasingly used to address complex, multi-step tasks. The safety, security, and functionality of these systems are critical, especially in high-stakes applications. However, the current ecosystem of inter-agent communication is fragmented, with protocols such as the Model Context Protocol (MCP) for tool access and the Agent-to-Agent (A2A) protocol for coordination being analyzed in isolation. This fragmentation creates a semantic gap that prevents the rigorous analysis of system properties and introduces risks such as architectural misalignment and exploitable coordination issues. To address these challenges, we introduce a modeling framework for agentic AI systems composed of two central models: (1) the host agent model formalizes the top-level entity that interacts with the user, decomposes tasks, and orchestrates their execution by leveraging external agents and tools; (2) the task lifecycle model details the states and transitions of individual sub-tasks from creation to completion, providing a fine-grained view of task management and error handling. Together, these models provide a unified semantic framework for reasoning about the behavior of multi-AI agent systems. Grounded in this framework, we define 16 properties for the host agent and 14 for the task lifecycle, categorized into liveness, safety, completeness, and fairness. Expressed in temporal logic, these properties enable formal verification of system behavior, detection of coordination edge cases, and prevention of deadlocks and security vulnerabilities. Through this effort, we introduce the first rigorously grounded, domain-agnostic framework for the analysis, design, and deployment of correct, reliable, and robust agentic AI systems.",
+      "published": "2025-10-15T22:02:30Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Edoardo Allegrini",
+        "Ananth Shreekumar",
+        "Z. Berkay Celik"
+      ]
+    },
+    {
+      "id": "2510.12985v3",
+      "title": "SENTINEL: A Multi-Level Formal Framework for Safety Evaluation of Foundation Model-based Embodied Agents",
+      "pdf_url": "https://arxiv.org/pdf/2510.12985v3",
+      "summary": "We present SENTINEL, a framework for formally evaluating the physical safety of foundation model (FM)-based embodied agents. SENTINEL is the first to provide multi-level safety evaluation across semantic interpretation, plan generation, and physical execution within a unified formal framework. Unlike prior methods that rely on heuristic rules or subjective FM judgments, SENTINEL grounds practical safety requirements in formal temporal logic (TL) semantics that can precisely specify state invariants, temporal dependencies, and timing constraints. It employs a multi-level verification pipeline where (i) at the semantic level, intuitive natural language safety requirements are formalized into TL formulas and the agent's understanding of these requirements is probed for alignment with the TL formulas; (ii) at the plan level, high-level action plans and subgoals generated by the agent are verified against the TL formulas to detect unsafe plans before execution; and (iii) at the trajectory level, multiple execution trajectories are merged into a computation tree and efficiently verified against physically-detailed TL specifications for a final safety check. We apply SENTINEL in VirtualHome and AI2-THOR, and formally evaluate multiple FM-based embodied agents against diverse safety requirements. Our experiments show that by grounding physical safety in temporal logic and applying verification methods across multiple levels, SENTINEL provides a rigorous foundation for systematically evaluating the safety of FM-based embodied agents in simulation-based physical environments, and can effectively expose potential safety violations in interpreting, planning, and executing the tasks.",
+      "published": "2025-10-14T20:53:51Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Simon Sinong Zhan",
+        "Philip Wang",
+        "Yao Liu",
+        "Yiyan Peng",
+        "Zinan Wang",
+        "Qineng Wang",
+        "Zhian Ruan",
+        "Xiangyu Shi",
+        "Xinyu Cao",
+        "Frank Yang",
+        "Zhenyang Ni",
+        "Kangrui Wang",
+        "Ruohan Zhang",
+        "Huajie Shao",
+        "Manling Li",
+        "Qi Zhu"
+      ]
+    },
+    {
+      "id": "2510.12787v5",
+      "title": "Ax-Prover: A Deep Reasoning Agentic Framework for Theorem Proving in Mathematics and Quantum Physics",
+      "pdf_url": "https://arxiv.org/pdf/2510.12787v5",
+      "summary": "We present Ax-Prover, a multi-agent system for automated theorem proving in Lean that can solve problems across diverse scientific domains and operate either autonomously or collaboratively with human experts. To achieve this, Ax-Prover approaches scientific problem solving through formal proof generation, a process that demands both creative reasoning and strict syntactic rigor. Ax-Prover meets this challenge by equipping Large Language Models (LLMs), which provide knowledge and reasoning, with Lean tools via the Model Context Protocol (MCP), which ensure formal correctness. To evaluate its performance as an autonomous prover, we benchmark our approach against frontier LLMs and specialized prover models on two public math benchmarks and on two Lean benchmarks we introduce in the fields of abstract algebra and quantum theory. On public datasets, Ax-Prover is competitive with state-of-the-art provers, while it largely outperforms them on the new benchmarks. This shows that, unlike specialized systems that struggle to generalize, our tool-based agentic theorem prover approach offers a generalizable methodology for formal verification across diverse scientific domains. Furthermore, we demonstrate Ax-Prover's assistant capabilities in a practical use case, showing how it enabled an expert mathematician to formalize the proof of a complex cryptography theorem.",
+      "published": "2025-10-14T17:57:04Z",
+      "comment": "arXiv admin note: This submission has been withdrawn because it does not meet arXiv's research content quality standards",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Benjamin Breen",
+        "Marco Del Tredici",
+        "Jacob McCarran",
+        "Javier Aspuru Mijares",
+        "Weichen Winston Yin",
+        "Kfir Sulimany",
+        "Jacob M. Taylor",
+        "Frank H. L. Koppens",
+        "Dirk Englund"
+      ]
+    },
+    {
+      "id": "2510.09721v3",
+      "title": "A Comprehensive Survey on Benchmarks and Solutions in Software Engineering of LLM-Empowered Agentic System",
+      "pdf_url": "https://arxiv.org/pdf/2510.09721v3",
+      "summary": "The integration of Large Language Models (LLMs) into software engineering has driven a transition from traditional rule-based systems to autonomous agentic systems capable of solving complex problems. However, systematic progress is hindered by a lack of comprehensive understanding of how benchmarks and solutions interconnect. This survey addresses this gap by providing the first holistic analysis of LLM-powered software engineering, offering insights into evaluation methodologies and solution paradigms. We review over 150 recent papers and propose a taxonomy along two key dimensions: (1) Solutions, categorized into prompt-based, fine-tuning-based, and agent-based paradigms, and (2) Benchmarks, including tasks such as code generation, translation, and repair. Our analysis highlights the evolution from simple prompt engineering to sophisticated agentic systems incorporating capabilities like planning, reasoning, memory mechanisms, and tool augmentation. To contextualize this progress, we present a unified pipeline illustrating the workflow from task specification to deliverables, detailing how different solution paradigms address various complexity levels. Unlike prior surveys that focus narrowly on specific aspects, this work connects 50+ benchmarks to their corresponding solution strategies, enabling researchers to identify optimal approaches for diverse evaluation criteria. We also identify critical research gaps and propose future directions, including multi-agent collaboration, self-evolving systems, and formal verification integration. This survey serves as a foundational guide for advancing LLM-driven software engineering. We maintain a GitHub repository that continuously updates the reviewed and related papers at https://github.com/lisaGuojl/LLM-Agent-SE-Survey.",
+      "published": "2025-10-10T06:56:50Z",
+      "comment": "22 pages",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Jiale Guo",
+        "Suizhi Huang",
+        "Mei Li",
+        "Dong Huang",
+        "Xingsheng Chen",
+        "Regina Zhang",
+        "Zhijiang Guo",
+        "Han Yu",
+        "Siu-Ming Yiu",
+        "Pietro Lio",
+        "Kwok-Yan Lam"
+      ]
+    },
+    {
+      "id": "2510.05441v1",
+      "title": "UnitTenX: Generating Tests for Legacy Packages with AI Agents Powered by Formal Verification",
+      "pdf_url": "https://arxiv.org/pdf/2510.05441v1",
+      "summary": "This paper introduces UnitTenX, a state-of-the-art open-source AI multi-agent system designed to generate unit tests for legacy code, enhancing test coverage and critical value testing. UnitTenX leverages a combination of AI agents, formal methods, and Large Language Models (LLMs) to automate test generation, addressing the challenges posed by complex and legacy codebases. Despite the limitations of LLMs in bug detection, UnitTenX offers a robust framework for improving software reliability and maintainability. Our results demonstrate the effectiveness of this approach in generating high-quality tests and identifying potential issues. Additionally, our approach enhances the readability and documentation of legacy code.",
+      "published": "2025-10-06T23:08:23Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Yiannis Charalambous",
+        "Claudionor N. Coelho",
+        "Luis Lamb",
+        "Lucas C. Cordeiro"
+      ]
+    },
+    {
+      "id": "2510.04791v1",
+      "title": "GUISpector: An MLLM Agent Framework for Automated Verification of Natural Language Requirements in GUI Prototypes",
+      "pdf_url": "https://arxiv.org/pdf/2510.04791v1",
+      "summary": "GUIs are foundational to interactive systems and play a pivotal role in early requirements elicitation through prototyping. Ensuring that GUI implementations fulfill NL requirements is essential for robust software engineering, especially as LLM-driven programming agents become increasingly integrated into development workflows. Existing GUI testing approaches, whether traditional or LLM-driven, often fall short in handling the complexity of modern interfaces, and typically lack actionable feedback and effective integration with automated development agents. In this paper, we introduce GUISpector, a novel framework that leverages a multi-modal (M)LLM-based agent for the automated verification of NL requirements in GUI prototypes. First, GUISpector adapts a MLLM agent to interpret and operationalize NL requirements, enabling to autonomously plan and execute verification trajectories across GUI applications. Second, GUISpector systematically extracts detailed NL feedback from the agent's verification process, providing developers with actionable insights that can be used to iteratively refine the GUI artifact or directly inform LLM-based code generation in a closed feedback loop. Third, we present an integrated tool that unifies these capabilities, offering practitioners an accessible interface for supervising verification runs, inspecting agent rationales and managing the end-to-end requirements verification process. We evaluated GUISpector on a comprehensive set of 150 requirements based on 900 acceptance criteria annotations across diverse GUI applications, demonstrating effective detection of requirement satisfaction and violations and highlighting its potential for seamless integration of actionable feedback into automated LLM-driven development workflows. The video presentation of GUISpector is available at: https://youtu.be/JByYF6BNQeE, showcasing its main capabilities.",
+      "published": "2025-10-06T13:15:24Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Kristian Kolthoff",
+        "Felix Kretzer",
+        "Simone Paolo Ponzetto",
+        "Alexander Maedche",
+        "Christian Bartelt"
+      ]
+    },
+    {
+      "id": "2510.04520v2",
+      "title": "Aria: An Agent For Retrieval and Iterative Auto-Formalization via Dependency Graph",
+      "pdf_url": "https://arxiv.org/pdf/2510.04520v2",
+      "summary": "Accurate auto-formalization of theorem statements is essential for advancing automated discovery and verification of research-level mathematics, yet remains a major bottleneck for LLMs due to hallucinations, semantic mismatches, and their inability to synthesize new definitions. To tackle these issues, we present Aria (Agent for Retrieval and Iterative Autoformalization), a system for conjecture-level formalization in Lean that emulates human expert reasoning via a two-phase Graph-of-Thought process: recursively decomposing statements into a dependency graph and then constructing formalizations from grounded concepts. To ensure semantic correctness, we introduce AriaScorer, a checker that retrieves definitions from Mathlib for term-level grounding, enabling rigorous and reliable verification. We evaluate Aria on diverse benchmarks. On ProofNet, it achieves 91.6% compilation success rate and 68.5% final accuracy, surpassing previous methods. On FATE-X, a suite of challenging algebra problems from research literature, it outperforms the best baseline with 44.0% vs. 24.0% final accuracy. On a dataset of homological conjectures, Aria reaches 42.9% final accuracy while all other models score 0%.",
+      "published": "2025-10-06T06:25:11Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Hanyu Wang",
+        "Ruohan Xie",
+        "Yutong Wang",
+        "Guoxiong Gao",
+        "Xintao Yu",
+        "Bin Dong"
+      ]
+    },
+    {
+      "id": "2510.03469v2",
+      "title": "Bridging LLM Planning Agents and Formal Methods: A Case Study in Plan Verification",
+      "pdf_url": "https://arxiv.org/pdf/2510.03469v2",
+      "summary": "We introduce a novel framework for evaluating the alignment between natural language plans and their expected behavior by converting them into Kripke structures and Linear Temporal Logic (LTL) using Large Language Models (LLMs) and performing model checking. We systematically evaluate this framework on a simplified version of the PlanBench plan verification dataset and report on metrics like Accuracy, Precision, Recall and F1 scores. Our experiments demonstrate that GPT-5 achieves excellent classification performance (F1 score of 96.3%) while almost always producing syntactically perfect formal representations that can act as guarantees. However, the synthesis of semantically perfect formal models remains an area for future exploration.",
+      "published": "2025-10-03T19:46:55Z",
+      "comment": "Accepted to AgenticSE Workshop at ASE 2025",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Keshav Ramani",
+        "Vali Tawosi",
+        "Salwa Alamir",
+        "Daniel Borrajo"
+      ]
+    },
+    {
+      "id": "2510.05156v1",
+      "title": "VeriGuard: Enhancing LLM Agent Safety via Verified Code Generation",
+      "pdf_url": "https://arxiv.org/pdf/2510.05156v1",
+      "summary": "The deployment of autonomous AI agents in sensitive domains, such as healthcare, introduces critical risks to safety, security, and privacy. These agents may deviate from user objectives, violate data handling policies, or be compromised by adversarial attacks. Mitigating these dangers necessitates a mechanism to formally guarantee that an agent's actions adhere to predefined safety constraints, a challenge that existing systems do not fully address. We introduce VeriGuard, a novel framework that provides formal safety guarantees for LLM-based agents through a dual-stage architecture designed for robust and verifiable correctness. The initial offline stage involves a comprehensive validation process. It begins by clarifying user intent to establish precise safety specifications. VeriGuard then synthesizes a behavioral policy and subjects it to both testing and formal verification to prove its compliance with these specifications. This iterative process refines the policy until it is deemed correct. Subsequently, the second stage provides online action monitoring, where VeriGuard operates as a runtime monitor to validate each proposed agent action against the pre-verified policy before execution. This separation of the exhaustive offline validation from the lightweight online monitoring allows formal guarantees to be practically applied, providing a robust safeguard that substantially improves the trustworthiness of LLM agents.",
+      "published": "2025-10-03T04:11:43Z",
+      "comment": "22 pages",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Lesly Miculicich",
+        "Mihir Parmar",
+        "Hamid Palangi",
+        "Krishnamurthy Dj Dvijotham",
+        "Mirko Montanari",
+        "Tomas Pfister",
+        "Long T. Le"
+      ]
+    },
+    {
+      "id": "2511.02841v2",
+      "title": "AI Agents with Decentralized Identifiers and Verifiable Credentials",
+      "pdf_url": "https://arxiv.org/pdf/2511.02841v2",
+      "summary": "A fundamental limitation of current LLM-based AI agents is their inability to build differentiated trust among each other at the onset of an agent-to-agent dialogue. However, autonomous and interoperable trust establishment becomes essential once agents start to operate beyond isolated environments and engage in dialogues across individual or organizational boundaries. A promising way to fill this gap in Agentic AI is to equip agents with long-lived digital identities and introduce tamper-proof and flexible identity-bound attestations of agents, provisioned by commonly trusted third parties and designed for cross-domain verifiability. This article presents a conceptual framework and a prototypical multi-agent system, where each agent is endowed with a self-sovereign digital identity. It combines a unique and ledger-anchored W3C Decentralized Identifier (DID) of an agent with a set of third-party issued W3C Verifiable Credentials (VCs). This enables agents at the start of a dialog to prove ownership of their self-controlled DIDs for authentication purposes and to establish various cross-domain trust relationships through the spontaneous exchange of their self-hosted DID-bound VCs. A comprehensive evaluation of the prototypical implementation demonstrates technical feasibility but also reveals limitations once an agent's LLM is in sole charge to control the respective security procedures.",
+      "published": "2025-10-01T08:10:37Z",
+      "comment": "Accepted for presentation at the 18th International Conference on Agents and Artificial Intelligence 2026",
+      "primary_category": "cs.CR",
+      "journal_ref": "18th International Conference on Agents and Artificial Intelligence (ICAART), 2026, volume 1, pp. 252-259",
+      "doi": "10.5220/0014234400004052",
+      "authors": [
+        "Sandro Rodriguez Garzon",
+        "Awid Vaziry",
+        "Enis Mert Kuzu",
+        "Dennis Enrique Gehrmann",
+        "Buse Varkan",
+        "Alexander Gaballa",
+        "Axel Küpper"
+      ]
+    },
+    {
+      "id": "2509.24698v1",
+      "title": "LISA Technical Report: An Agentic Framework for Smart Contract Auditing",
+      "pdf_url": "https://arxiv.org/pdf/2509.24698v1",
+      "summary": "We present LISA, an agentic smart contract vulnerability detection framework that combines rule-based and logic-based methods to address a broad spectrum of vulnerabilities in smart contracts. LISA leverages data from historical audit reports to learn the detection experience (without model fine-tuning), enabling it to generalize learned patterns to unseen projects and evolving threat profiles. In our evaluation, LISA significantly outperforms both LLM-based approaches and traditional static analysis tools, achieving superior coverage of vulnerability types and higher detection accuracy. Our results suggest that LISA offers a compelling solution for industry: delivering more reliable and comprehensive vulnerability detection while reducing the dependence on manual effort.",
+      "published": "2025-09-29T12:31:25Z",
+      "comment": "A technical report with 10 pages",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Izaiah Sun",
+        "Daniel Tan",
+        "Andy Deng"
+      ]
+    },
+    {
+      "id": "2509.23864v1",
+      "title": "AgentGuard: Runtime Verification of AI Agents",
+      "pdf_url": "https://arxiv.org/pdf/2509.23864v1",
+      "summary": "The rapid evolution to autonomous, agentic AI systems introduces significant risks due to their inherent unpredictability and emergent behaviors; this also renders traditional verification methods inadequate and necessitates a shift towards probabilistic guarantees where the question is no longer if a system will fail, but the probability of its failure within given constraints. This paper presents AgentGuard, a framework for runtime verification of Agentic AI systems that provides continuous, quantitative assurance through a new paradigm called Dynamic Probabilistic Assurance. AgentGuard operates as an inspection layer that observes an agent's raw I/O and abstracts it into formal events corresponding to transitions in a state model. It then uses online learning to dynamically build and update a Markov Decision Process (MDP) that formally models the agent's emergent behavior. Using probabilistic model checking, the framework then verifies quantitative properties in real-time.",
+      "published": "2025-09-28T13:08:50Z",
+      "comment": "Accepted for publication in the proceedings of the 40th IEEE/ACM International Conference on Automated Software Engineering, ASE 2025, in the 1st international workshop on Agentic Software Engineering (AgenticSE)",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Roham Koohestani"
+      ]
+    },
+    {
+      "id": "2509.23675v1",
+      "title": "PAT-Agent: Autoformalization for Model Checking",
+      "pdf_url": "https://arxiv.org/pdf/2509.23675v1",
+      "summary": "Recent advances in large language models (LLMs) offer promising potential for automating formal methods. However, applying them to formal verification remains challenging due to the complexity of specification languages, the risk of hallucinated output, and the semantic gap between natural language and formal logic. We introduce PAT-Agent, an end-to-end framework for natural language autoformalization and formal model repair that combines the generative capabilities of LLMs with the rigor of formal verification to automate the construction of verifiable formal models. In PAT-Agent, a Planning LLM first extracts key modeling elements and generates a detailed plan using semantic prompts, which then guides a Code Generation LLM to synthesize syntactically correct and semantically faithful formal models. The resulting code is verified using the Process Analysis Toolkit (PAT) model checker against user-specified properties, and when discrepancies occur, a Repair Loop is triggered to iteratively correct the model using counterexamples. To improve flexibility, we built a web-based interface that enables users, particularly non-FM-experts, to describe, customize, and verify system behaviors through user-LLM interactions. Experimental results on 40 systems show that PAT-Agent consistently outperforms baselines, achieving high verification success with superior efficiency. The ablation studies confirm the importance of both planning and repair components, and the user study demonstrates that our interface is accessible and supports effective formal modeling, even for users with limited formal methods experience.",
+      "published": "2025-09-28T06:32:14Z",
+      "comment": "Accepted in ASE 2025 (International Conference on Automated Software Engineering)",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Xinyue Zuo",
+        "Yifan Zhang",
+        "Hongshu Wang",
+        "Yufan Cai",
+        "Zhe Hou",
+        "Jing Sun",
+        "Jin Song Dong"
+      ]
+    },
+    {
+      "id": "2509.20182v1",
+      "title": "Automated Multi-Agent Workflows for RTL Design",
+      "pdf_url": "https://arxiv.org/pdf/2509.20182v1",
+      "summary": "The rise of agentic AI workflows unlocks novel opportunities for computer systems design and optimization. However, for specialized domains such as program synthesis, the relative scarcity of HDL and proprietary EDA resources online compared to more common programming tasks introduces challenges, often necessitating task-specific fine-tuning, high inference costs, and manually-crafted agent orchestration. In this work, we present VeriMaAS, a multi-agent framework designed to automatically compose agentic workflows for RTL code generation. Our key insight is to integrate formal verification feedback from HDL tools directly into workflow generation, reducing the cost of gradient-based updates or prolonged reasoning traces. Our method improves synthesis performance by 5-7% for pass@k over fine-tuned baselines, while requiring only a few hundred training examples, representing an order-of-magnitude reduction in supervision cost.",
+      "published": "2025-09-24T14:44:28Z",
+      "comment": "Accepted: ML for Systems Workshop NeurIPS 2025",
+      "primary_category": "cs.AR",
+      "authors": [
+        "Amulya Bhattaram",
+        "Janani Ramamoorthy",
+        "Ranit Gupta",
+        "Diana Marculescu",
+        "Dimitrios Stamoulis"
+      ]
+    },
+    {
+      "id": "2509.18415v1",
+      "title": "Context Lineage Assurance for Non-Human Identities in Critical Multi-Agent Systems",
+      "pdf_url": "https://arxiv.org/pdf/2509.18415v1",
+      "summary": "The proliferation of autonomous software agents necessitates rigorous frameworks for establishing secure and verifiable agent-to-agent (A2A) interactions, particularly when such agents are instantiated as non-human identities(NHIs). We extend the A2A paradigm [1 , 2] by introducing a cryptographically grounded mechanism for lineage verification, wherein the provenance and evolution of NHIs are anchored in append-only Merkle tree structures modeled after Certificate Transparency (CT) logs. Unlike traditional A2A models that primarily secure point-to-point interactions, our approach enables both agents and external verifiers to cryptographically validate multi-hop provenance, thereby ensuring the integrity of the entire call chain.   A federated proof server acts as an auditor across one or more Merkle logs, aggregating inclusion proofs and consistency checks into compact, signed attestations that external parties can verify without access to the full execution trace. In parallel, we augment the A2A agent card to incorporate explicit identity verification primitives, enabling both peer agents and human approvers to authenticate the legitimacy of NHI representations in a standardized manner. Together, these contributions establish a cohesive model that integrates identity attestation, lineage verification, and independent proof auditing, thereby advancing the security posture of inter-agent ecosystems and providing a foundation for robust governance of NHIs in regulated environments such as FedRAMP.",
+      "published": "2025-09-22T20:59:51Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Sumana Malkapuram",
+        "Sameera Gangavarapu",
+        "Kailashnath Reddy Kavalakuntla",
+        "Ananya Gangavarapu"
+      ]
+    },
+    {
+      "id": "2509.15518v1",
+      "title": "How do Language Models Generate Slang: A Systematic Comparison between Human and Machine-Generated Slang Usages",
+      "pdf_url": "https://arxiv.org/pdf/2509.15518v1",
+      "summary": "Slang is a commonly used type of informal language that poses a daunting challenge to NLP systems. Recent advances in large language models (LLMs), however, have made the problem more approachable. While LLM agents are becoming more widely applied to intermediary tasks such as slang detection and slang interpretation, their generalizability and reliability are heavily dependent on whether these models have captured structural knowledge about slang that align well with human attested slang usages. To answer this question, we contribute a systematic comparison between human and machine-generated slang usages. Our evaluative framework focuses on three core aspects: 1) Characteristics of the usages that reflect systematic biases in how machines perceive slang, 2) Creativity reflected by both lexical coinages and word reuses employed by the slang usages, and 3) Informativeness of the slang usages when used as gold-standard examples for model distillation. By comparing human-attested slang usages from the Online Slang Dictionary (OSD) and slang generated by GPT-4o and Llama-3, we find significant biases in how LLMs perceive slang. Our results suggest that while LLMs have captured significant knowledge about the creative aspects of slang, such knowledge does not align with humans sufficiently to enable LLMs for extrapolative tasks such as linguistic analyses.",
+      "published": "2025-09-19T01:49:27Z",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Siyang Wu",
+        "Zhewei Sun"
+      ]
+    },
+    {
+      "id": "2509.14956v2",
+      "title": "Sentinel Agents for Secure and Trustworthy Agentic AI in Multi-Agent Systems",
+      "pdf_url": "https://arxiv.org/pdf/2509.14956v2",
+      "summary": "Multi-agent systems (MAS) built on large language models (LLMs) increasingly share a common conversational space, in which a single adversarial or erroneous message can propagate from one agent to many. This paper proposes Sentinel Agents, a dedicated security layer that monitors inter-agent communication with rule-based checks, behavioral analysis and LLM-based semantic inspection, and reports to a Coordinator Agent that enforces policy, for example by quarantining misbehaving agents. We describe the architecture, its deployment patterns and monitoring layers, and we evaluate a continuous-listener prototype on a balanced corpus of 1,000 synthetic messages (500 attacks across five families and 500 benign messages) with two local LLMs. LLM inspection with Gemma 4 12B reached F1 0.86 at a false-positive rate of 0.11, against 0.38 for rules alone. Combining components by logical OR did not improve on it, while a cascade in which only high-precision rules act on their own matched it. Calibrating the thresholds of the more conservative Qwen3 8B on a development split raised its held-out F1 from 0.56 to 0.80, and on multi-turn conversations the behavioral check detected patterns the rules missed but could not tell legitimate repetition from probing. The value of combining detectors therefore depends on the model, on its calibration and on the aggregation rule, and the results yield practical guidance for deploying Sentinel Agents.",
+      "published": "2025-09-18T13:39:59Z",
+      "comment": "23 pages, 11 figures. v2: the preliminary evaluation of v1 is replaced by a new evaluation on a balanced 1,000-message corpus with ablation, local LLM benchmark, aggregation and calibration analyses; paper restructured; references updated",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Diego Gosmar",
+        "Deborah A. Dahl"
+      ]
+    },
+    {
+      "id": "2509.14279v1",
+      "title": "Towards Robust Agentic CUDA Kernel Benchmarking, Verification, and Optimization",
+      "pdf_url": "https://arxiv.org/pdf/2509.14279v1",
+      "summary": "Recent advances in large language models (LLMs) demonstrate their effectiveness in scaling test-time compute for software engineering tasks. However, these approaches often focus on high-level solutions, with limited attention to optimizing low-level CUDA kernel implementations. Additionally, existing kernel generation benchmarks suffer from exploitable loopholes and insufficient diversity in testing conditions, hindering true generalization assessment. To address these limitations, we introduce robust-kbench, a new benchmark for rigorous evaluation of kernel performance and correctness across varied scenarios. Furthermore, we present a comprehensive agentic framework that automates CUDA kernel discovery, verification, and optimization. This pipeline enables frontier LLMs to translate torch code to CUDA kernels and iteratively improve their runtime within our robust evaluation setting. Our sequential workflow first translates PyTorch code into equivalent CUDA kernels. It then optimizes their runtime using a novel evolutionary meta-generation procedure tailored to the CUDA ecosystem, guided by LLM-based verifiers for correctness and efficient filtering. Evaluated on robust-kbench, our approach produces CUDA kernels outperforming torch implementations for practical applications, including forward and backward passes. It can fuse operations and deploy various runtime optimization strategies. The verifier workflow accurately classifies incorrect kernels, enhancing hardware verification efficiency.",
+      "published": "2025-09-16T11:08:30Z",
+      "comment": "62 pages, 10 figures",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Robert Tjarko Lange",
+        "Qi Sun",
+        "Aaditya Prasad",
+        "Maxence Faldor",
+        "Yujin Tang",
+        "David Ha"
+      ]
+    },
+    {
+      "id": "2509.07642v1",
+      "title": "Getting In Contract with Large Language Models -- An Agency Theory Perspective On Large Language Model Alignment",
+      "pdf_url": "https://arxiv.org/pdf/2509.07642v1",
+      "summary": "Adopting Large language models (LLMs) in organizations potentially revolutionizes our lives and work. However, they can generate off-topic, discriminating, or harmful content. This AI alignment problem often stems from misspecifications during the LLM adoption, unnoticed by the principal due to the LLM's black-box nature. While various research disciplines investigated AI alignment, they neither address the information asymmetries between organizational adopters and black-box LLM agents nor consider organizational AI adoption processes. Therefore, we propose LLM ATLAS (LLM Agency Theory-Led Alignment Strategy) a conceptual framework grounded in agency (contract) theory, to mitigate alignment problems during organizational LLM adoption. We conduct a conceptual literature analysis using the organizational LLM adoption phases and the agency theory as concepts. Our approach results in (1) providing an extended literature analysis process specific to AI alignment methods during organizational LLM adoption and (2) providing a first LLM alignment problem-solution space.",
+      "published": "2025-09-09T12:10:14Z",
+      "comment": "Presented at the 19th International Conference on Wirtschaftsinformatik 2024, Würzburg, Germany https://aisel.aisnet.org/wi2024/91/",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Sascha Kaltenpoth",
+        "Oliver Müller"
+      ]
+    },
+    {
+      "id": "2509.02761v4",
+      "title": "Plan Verification for LLM-Based Embodied Task Completion Agents",
+      "pdf_url": "https://arxiv.org/pdf/2509.02761v4",
+      "summary": "Large language model (LLM) based task plans and corresponding human demonstrations for embodied AI may be noisy, with unnecessary actions, redundant navigation, and logical errors that reduce policy quality. We propose an iterative verification framework in which a Judge LLM critiques action sequences and a Planner LLM applies the revisions, yielding progressively cleaner and more spatially coherent trajectories. Unlike rule-based approaches, our method relies on natural language prompting, enabling broad generalization across error types including irrelevant actions, contradictions, and missing steps. On a set of manually annotated actions from the TEACh embodied AI dataset, our framework achieves up to 90% recall and 100% precision across four state-of-the-art LLMs (GPT o4-mini, DeepSeek-R1, Gemini 2.5, LLaMA 4 Scout). The refinement loop converges quickly, with 96.5% of sequences requiring at most three iterations, while improving both temporal efficiency and spatial action organization. Crucially, the method preserves human error-recovery patterns rather than collapsing them, supporting future work on robust corrective behavior. By establishing plan verification as a reliable LLM capability for spatial planning and action refinement, we provide a scalable path to higher-quality training data for imitation learning in embodied AI.",
+      "published": "2025-09-02T19:06:56Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Ananth Hariharan",
+        "Vardhan Dongre",
+        "Dilek Hakkani-Tür",
+        "Gokhan Tur"
+      ]
+    },
+    {
+      "id": "2509.01398v2",
+      "title": "The Need for Verification in AI-Driven Scientific Discovery",
+      "pdf_url": "https://arxiv.org/pdf/2509.01398v2",
+      "summary": "Artificial intelligence (AI) is transforming the practice of science. Machine learning and large language models (LLMs) can generate hypotheses at a scale and speed far exceeding traditional methods, offering the potential to accelerate discovery across diverse fields. However, the abundance of hypotheses introduces a critical challenge: without scalable and reliable mechanisms for verification, scientific progress risks being hindered rather than being advanced. In this article, we trace the historical development of scientific discovery, examine how AI is reshaping established practices for scientific discovery, and review the principal approaches, ranging from data-driven methods and knowledge-aware neural architectures to symbolic reasoning frameworks and LLM agents. While these systems can uncover patterns and propose candidate laws, their scientific value ultimately depends on rigorous and transparent verification, which we argue must be the cornerstone of AI-assisted discovery.",
+      "published": "2025-09-01T11:50:04Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Cristina Cornelio",
+        "Takuya Ito",
+        "Ryan Cory-Wright",
+        "Sanjeeb Dash",
+        "Lior Horesh"
+      ]
+    },
+    {
+      "id": "2509.00710v1",
+      "title": "On Verifiable Legal Reasoning: A Multi-Agent Framework with Formalized Knowledge Representations",
+      "pdf_url": "https://arxiv.org/pdf/2509.00710v1",
+      "summary": "Legal reasoning requires both precise interpretation of statutory language and consistent application of complex rules, presenting significant challenges for AI systems. This paper introduces a modular multi-agent framework that decomposes legal reasoning into distinct knowledge acquisition and application stages. In the first stage, specialized agents extract legal concepts and formalize rules to create verifiable intermediate representations of statutes. The second stage applies this knowledge to specific cases through three steps: analyzing queries to map case facts onto the ontology schema, performing symbolic inference to derive logically entailed conclusions, and generating final answers using a programmatic implementation that operationalizes the ontological knowledge. This bridging of natural language understanding with symbolic reasoning provides explicit and verifiable inspection points, significantly enhancing transparency compared to end-to-end approaches. Evaluation on statutory tax calculation tasks demonstrates substantial improvements, with foundational models achieving 76.4\\% accuracy compared to 18.8\\% baseline performance, effectively narrowing the performance gap between reasoning and foundational models. These findings suggest that modular architectures with formalized knowledge representations can make sophisticated legal reasoning more accessible through computationally efficient models while enhancing consistency and explainability in AI legal reasoning, establishing a foundation for future research into more transparent, trustworthy, and effective AI systems for legal domain.",
+      "published": "2025-08-31T06:03:00Z",
+      "comment": "Accepted for publication at the 34th ACM International Conference on Information and Knowledge Management (CIKM '25)",
+      "primary_category": "cs.AI",
+      "journal_ref": "CIKM '25: Proceedings of the 34th ACM International Conference on Information and Knowledge Management (2025) 2535-2545",
+      "doi": "10.1145/3746252.3761057",
+      "authors": [
+        "Albert Sadowski",
+        "Jarosław A. Chudziak"
+      ]
+    },
+    {
+      "id": "2508.18675v1",
+      "title": "Requirements Development and Formalization for Reliable Code Generation: A Multi-Agent Vision",
+      "pdf_url": "https://arxiv.org/pdf/2508.18675v1",
+      "summary": "Automated code generation has long been considered the holy grail of software engineering. The emergence of Large Language Models (LLMs) has catalyzed a revolutionary breakthrough in this area. However, existing methods that only rely on LLMs remain inadequate in the quality of generated code, offering no guarantees of satisfying practical requirements. They lack a systematic strategy for requirements development and modeling. Recently, LLM-based agents typically possess powerful abilities and play an essential role in facilitating the alignment of LLM outputs with user requirements. In this paper, we envision the first multi-agent framework for reliable code generation based on \\textsc{re}quirements \\textsc{de}velopment and \\textsc{fo}rmalization, named \\textsc{ReDeFo}. This framework incorporates three agents, highlighting their augmentation with knowledge and techniques of formal methods, into the requirements-to-code generation pipeline to strengthen quality assurance. The core of \\textsc{ReDeFo} is the use of formal specifications to bridge the gap between potentially ambiguous natural language requirements and precise executable code. \\textsc{ReDeFo} enables rigorous reasoning about correctness, uncovering hidden bugs, and enforcing critical properties throughout the development process. In general, our framework aims to take a promising step toward realizing the long-standing vision of reliable, auto-generated software.",
+      "published": "2025-08-26T04:45:04Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Xu Lu",
+        "Weisong Sun",
+        "Yiran Zhang",
+        "Ming Hu",
+        "Cong Tian",
+        "Zhi Jin",
+        "Yang Liu"
+      ]
+    },
+    {
+      "id": "2508.12259v3",
+      "title": "Fortifying the Agentic Web: A Unified Zero-Trust Architecture Against Logic-layer Threats",
+      "pdf_url": "https://arxiv.org/pdf/2508.12259v3",
+      "summary": "This paper presents a Unified Security Architecture that fortifies the Agentic Web through a Zero-Trust IAM framework. This architecture is built on a foundation of rich, verifiable agent identities using Decentralized Identifiers (DIDs) and Verifiable Credentials (VCs), with discovery managed by a protocol-agnostic Agent Name Service (ANS). Security is operationalized through a multi-layered Trust Fabric which introduces significant innovations, including Trust-Adaptive Runtime Environments (TARE), Causal Chain Auditing, and Dynamic Identity with Behavioral Attestation. By explicitly linking the LPCI threat to these enhanced architectural countermeasures within a formal security model, we propose a comprehensive and forward-looking blueprint for a secure, resilient, and trustworthy agentic ecosystem. Our formal analysis demonstrates that the proposed architecture provides provable security guarantees against LPCI attacks with bounded probability of success.",
+      "published": "2025-08-17T06:52:39Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Ken Huang",
+        "Yasir Mehmood",
+        "Hammad Atta",
+        "Jerry Huang",
+        "Muhammad Zeeshan Baig",
+        "Sree Bhargavi Balija"
+      ]
+    },
+    {
+      "id": "2507.21694v1",
+      "title": "A Multi-Agent Generative AI Framework for IC Module-Level Verification Automation",
+      "pdf_url": "https://arxiv.org/pdf/2507.21694v1",
+      "summary": "As large language models demonstrate enormous potential in the field of Electronic Design Automation (EDA), generative AI-assisted chip design is attracting widespread attention from academia and industry. Although these technologies have made preliminary progress in tasks such as code generation, their application in chip verification -- a critical bottleneck in the chip development cycle -- remains at an exploratory stage. This paper proposes an innovative Multi-Agent Verification Framework (MAVF) aimed at addressing the limitations of current single-LLM approaches in complex verification tasks. Our framework builds an automated transformation system from design specifications to testbench through the collaborative work of multiple specialized agents, including specification parsing, verification strategy generation, and code implementation. Through verification experiments on multiple chip modules of varying complexity, results show that MAVF significantly outperforms traditional manual methods and single-dialogue generative AI approaches in verification document parsing and generation, as well as automated testbench generation. This research opens new directions for exploring generative AI applications in verification automation, potentially providing effective approaches to solving the most challenging bottleneck issues in chip design.",
+      "published": "2025-07-29T11:17:47Z",
+      "comment": "20 pages, 12 figures. DVCon China 2025",
+      "primary_category": "cs.AR",
+      "authors": [
+        "Wenbo Liu",
+        "Forbes Hou",
+        "Jon Zhang",
+        "Hong Liu",
+        "Allen Lei"
+      ]
+    },
+    {
+      "id": "2507.20964v2",
+      "title": "Core Safety Values for Provably Corrigible Agents",
+      "pdf_url": "https://arxiv.org/pdf/2507.20964v2",
+      "summary": "We introduce the first complete formal solution to corrigibility in the off-switch game, with provable guarantees in multi-step, partially observed environments. Our framework consists of five *structurally separate* utility heads -- deference, switch-access preservation, truthfulness, low-impact behavior via a belief-based extension of Attainable Utility Preservation, and bounded task reward -- combined lexicographically by strict weight gaps. Theorem 1 proves exact single-round corrigibility in the partially observable off-switch game; Theorem 3 extends the guarantee to multi-step, self-spawning agents, showing that even if each head is *learned* to mean-squared error $\\varepsilon$ and the planner is $\\varepsilon$-sub-optimal, the probability of violating *any* safety property is bounded while still ensuring net human benefit. In contrast to Constitutional AI or RLHF/RLAIF, which merge all norms into one learned scalar, our separation makes obedience and impact-limits provably dominate even when incentives conflict. For settings where adversaries can modify the agent, we prove that deciding whether an arbitrary post-hack agent will ever violate corrigibility is undecidable by reduction to the halting problem, then carve out a finite-horizon \"decidable island\" where safety can be certified in randomized polynomial time and verified with privacy-preserving, constant-round zero-knowledge proofs.",
+      "published": "2025-07-28T16:19:25Z",
+      "comment": "14 pages. To appear in AAAI 2026 Machine Ethics Workshop (W37) Proceedings",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Aran Nayebi"
+      ]
+    },
+    {
+      "id": "2507.16203v1",
+      "title": "SVAgent: AI Agent for Hardware Security Verification Assertion",
+      "pdf_url": "https://arxiv.org/pdf/2507.16203v1",
+      "summary": "Verification using SystemVerilog assertions (SVA) is one of the most popular methods for detecting circuit design vulnerabilities. However, with the globalization of integrated circuit design and the continuous upgrading of security requirements, the SVA development model has exposed major limitations. It is not only inefficient in development, but also unable to effectively deal with the increasing number of security vulnerabilities in modern complex integrated circuits. In response to these challenges, this paper proposes an innovative SVA automatic generation framework SVAgent. SVAgent introduces a requirement decomposition mechanism to transform the original complex requirements into a structured, gradually solvable fine-grained problem-solving chain. Experiments have shown that SVAgent can effectively suppress the influence of hallucinations and random answers, and the key evaluation indicators such as the accuracy and consistency of the SVA are significantly better than existing frameworks. More importantly, we successfully integrated SVAgent into the most mainstream integrated circuit vulnerability assessment framework and verified its practicality and reliability in a real engineering design environment.",
+      "published": "2025-07-22T03:36:06Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Rui Guo",
+        "Avinash Ayalasomayajula",
+        "Henian Li",
+        "Jingbo Zhou",
+        "Sujan Kumar Saha",
+        "Farimah Farahmandi"
+      ]
+    },
+    {
+      "id": "2507.15761v1",
+      "title": "GasAgent: A Multi-Agent Framework for Automated Gas Optimization in Smart Contracts",
+      "pdf_url": "https://arxiv.org/pdf/2507.15761v1",
+      "summary": "Smart contracts are trustworthy, immutable, and automatically executed programs on the blockchain. Their execution requires the Gas mechanism to ensure efficiency and fairness. However, due to non-optimal coding practices, many contracts contain Gas waste patterns that need to be optimized. Existing solutions mostly rely on manual discovery, which is inefficient, costly to maintain, and difficult to scale. Recent research uses large language models (LLMs) to explore new Gas waste patterns. However, it struggles to remain compatible with existing patterns, often produces redundant patterns, and requires manual validation/rewriting. To address this gap, we present GasAgent, the first multi-agent system for smart contract Gas optimization that combines compatibility with existing patterns and automated discovery/validation of new patterns, enabling end-to-end optimization. GasAgent consists of four specialized agents, Seeker, Innovator, Executor, and Manager, that collaborate in a closed loop to identify, validate, and apply Gas-saving improvements. Experiments on 100 verified real-world contracts demonstrate that GasAgent successfully optimizes 82 contracts, achieving an average deployment Gas savings of 9.97%. In addition, our evaluation confirms its compatibility with existing tools and validates the effectiveness of each module through ablation studies. To assess broader usability, we further evaluate 500 contracts generated by five representative LLMs across 10 categories and find that GasAgent optimizes 79.8% of them, with deployment Gas savings ranging from 4.79% to 13.93%, showing its usability as the optimization layer for LLM-assisted smart contract development.",
+      "published": "2025-07-21T16:17:25Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Jingyi Zheng",
+        "Zifan Peng",
+        "Yule Liu",
+        "Junfeng Wang",
+        "Yifan Liao",
+        "Wenhan Dong",
+        "Xinlei He"
+      ]
+    },
+    {
+      "id": "2507.15061v1",
+      "title": "WebShaper: Agentically Data Synthesizing via Information-Seeking Formalization",
+      "pdf_url": "https://arxiv.org/pdf/2507.15061v1",
+      "summary": "The advent of Large Language Model (LLM)-powered agents has revolutionized artificial intelligence by enabling solutions to complex, open-ended tasks through web-based information-seeking (IS) capabilities. The scarcity of high-quality training data has limited the development of IS agents. Existing approaches typically adopt an information-driven paradigm that first collects web data and then generates questions based on the retrieval. However, this may lead to inconsistency between information structure and reasoning structure, question and answer. To mitigate, we propose a formalization-driven IS data synthesis framework WebShaper to construct a dataset. WebShaper systematically formalizes IS tasks through set theory. Central to the formalization is the concept of Knowledge Projections (KP), which enables precise control over reasoning structure by KP operation compositions. During synthesis, we begin by creating seed tasks, then use a multi-step expansion process. At each step, an agentic Expander expands the current formal question more complex with retrieval and validation tools based on our formalization. We train our model on the synthesized dataset. Experiment results demonstrate that WebShaper achieves state-of-the-art performance among open-sourced IS agents on GAIA and WebWalkerQA benchmarks.",
+      "published": "2025-07-20T17:53:37Z",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Zhengwei Tao",
+        "Jialong Wu",
+        "Wenbiao Yin",
+        "Junkai Zhang",
+        "Baixuan Li",
+        "Haiyang Shen",
+        "Kuan Li",
+        "Liwen Zhang",
+        "Xinyu Wang",
+        "Yong Jiang",
+        "Pengjun Xie",
+        "Fei Huang",
+        "Jingren Zhou"
+      ]
+    },
+    {
+      "id": "2507.08249v3",
+      "title": "Giving AI Agents Access to Cryptocurrency and Smart Contracts Creates New Vectors of AI Harm",
+      "pdf_url": "https://arxiv.org/pdf/2507.08249v3",
+      "summary": "There is growing interest in giving AI agents access to cryptocurrencies and smart contracts. But doing so, this position paper argues, could spawn categorically new vectors of AI harm. To support this notion, we first examine the unique technical properties of cryptocurrencies and smart contracts that, when paired with AI agents, make this so. Next, we describe three of these new vectors of AI harm in detail, providing a first-of-its-kind taxonomy. Finally, we call for more research into ways to prevent or mitigate these risks, proposing several as a starting point.",
+      "published": "2025-07-11T01:22:02Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Bill Marino",
+        "Ari Juels"
+      ]
+    },
+    {
+      "id": "2507.07901v3",
+      "title": "The Trust Fabric: Decentralized Interoperability and Economic Coordination for the Agentic Web",
+      "pdf_url": "https://arxiv.org/pdf/2507.07901v3",
+      "summary": "The fragmentation of AI agent ecosystems has created urgent demands for interoperability, trust, and economic coordination that current protocols -- including MCP (Hou et al., 2025), A2A (Habler et al., 2025), ACP (Liu et al., 2025), and Cisco's AGP (Edwards, 2025) -- cannot address at scale. We present the Nanda Unified Architecture, a decentralized framework built around three core innovations: fast DID-based agent discovery through distributed registries, semantic agent cards with verifiable credentials and composability profiles, and a dynamic trust layer that integrates behavioral attestations with policy compliance. The system introduces X42/H42 micropayments for economic coordination and MAESTRO, a security framework incorporating Synergetics' patented AgentTalk protocol (US Patent 12,244,584 B1) and secure containerization. Real-world deployments demonstrate 99.9 percent compliance in healthcare applications and substantial monthly transaction volumes with strong privacy guarantees. By unifying MIT's trust research with production deployments from Cisco and Synergetics, we show how cryptographic proofs and policy-as-code transform agents into trust-anchored participants in a decentralized economy (Lakshmanan, 2025; Sha, 2025). The result enables a globally interoperable Internet of Agents where trust becomes the native currency of collaboration across both enterprise and Web3 ecosystems.",
+      "published": "2025-07-10T16:33:06Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Sree Bhargavi Balija",
+        "Rekha Singal",
+        "Ramesh Raskar",
+        "Erfan Darzi",
+        "Raghu Bala",
+        "Thomas Hardjono",
+        "Ken Huang"
+      ]
+    },
+    {
+      "id": "2507.05558v4",
+      "title": "AI Agent Smart Contract Exploit Generation",
+      "pdf_url": "https://arxiv.org/pdf/2507.05558v4",
+      "summary": "Smart contract vulnerabilities have led to billions in losses, yet finding actionable exploits remains challenging. Traditional fuzzers rely on rigid heuristics and struggle with complex attacks, while human auditors are thorough but slow and don't scale. Large Language Models offer a promising middle ground, combining human-like reasoning with machine speed.   Early studies show that simply prompting LLMs generates unverified vulnerability speculations with high false positive rates. To address this, we present A1, an agentic system that transforms any LLM into an end-to-end exploit generator. A1 provides agents with six domain-specific tools for autonomous vulnerability discovery, from understanding contract behavior to testing strategies on real blockchain states. All outputs are concretely validated through execution, ensuring only profitable proof-of-concept exploits are reported. We evaluate A1 across 36 real-world vulnerable contracts on Ethereum and Binance Smart Chain. A1 achieves a 63% success rate on the VERITE benchmark. Across all successful cases, A1 extracts up to \\$8.59 million per exploit and \\$9.33 million total.   Using Monte Carlo analysis of historical attacks, we demonstrate that immediate vulnerability detection yields 86-89% success probability, dropping to 6-21% with week-long delays. Our economic analysis reveals a troubling asymmetry: attackers achieve profitability at \\$6,000 exploit values while defenders require \\$60,000 -- raising fundamental questions about whether AI agents inevitably favor exploitation over defense.",
+      "published": "2025-07-08T00:45:26Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Arthur Gervais",
+        "Liyi Zhou"
+      ]
+    },
+    {
+      "id": "2507.04410v1",
+      "title": "Multimedia Verification Through Multi-Agent Deep Research Multimodal Large Language Models",
+      "pdf_url": "https://arxiv.org/pdf/2507.04410v1",
+      "summary": "This paper presents our submission to the ACMMM25 - Grand Challenge on Multimedia Verification. We developed a multi-agent verification system that combines Multimodal Large Language Models (MLLMs) with specialized verification tools to detect multimedia misinformation. Our system operates through six stages: raw data processing, planning, information extraction, deep research, evidence collection, and report generation. The core Deep Researcher Agent employs four tools: reverse image search, metadata analysis, fact-checking databases, and verified news processing that extracts spatial, temporal, attribution, and motivational context. We demonstrate our approach on a challenge dataset sample involving complex multimedia content. Our system successfully verified content authenticity, extracted precise geolocation and timing information, and traced source attribution across multiple platforms, effectively addressing real-world multimedia verification scenarios.",
+      "published": "2025-07-06T14:54:07Z",
+      "comment": "33rd ACM International Conference on Multimedia (MM'25) Grand Challenge on Multimedia Verification",
+      "primary_category": "cs.CV",
+      "authors": [
+        "Huy Hoan Le",
+        "Van Sy Thinh Nguyen",
+        "Thi Le Chi Dang",
+        "Vo Thanh Khang Nguyen",
+        "Truong Thanh Hung Nguyen",
+        "Hung Cao"
+      ]
+    },
+    {
+      "id": "2507.02660v1",
+      "title": "Hey AI, Generate Me a Hardware Code! Agentic AI-based Hardware Design & Verification",
+      "pdf_url": "https://arxiv.org/pdf/2507.02660v1",
+      "summary": "Modern Integrated Circuits (ICs) are becoming increasingly complex, and so is their development process. Hardware design verification entails a methodical and disciplined approach to the planning, development, execution, and sign-off of functionally correct hardware designs. This tedious process requires significant effort and time to ensure a bug-free tape-out. The field of Natural Language Processing has undergone a significant transformation with the advent of Large Language Models (LLMs). These powerful models, often referred to as Generative AI (GenAI), have revolutionized how machines understand and generate human language, enabling unprecedented advancements in a wide array of applications, including hardware design verification. This paper presents an agentic AI-based approach to hardware design verification, which empowers AI agents, in collaboration with Humain-in-the-Loop (HITL) intervention, to engage in a more dynamic, iterative, and self-reflective process, ultimately performing end-to-end hardware design and verification. This methodology is evaluated on five open-source designs, achieving over 95% coverage with reduced verification time while demonstrating superior performance, adaptability, and configurability.",
+      "published": "2025-07-03T14:20:57Z",
+      "comment": "To appear at the 38th SBC/SBMicro/IEEE Symposium on Integrated Circuits and Systems Design (SBCCI), August 25-29, 2025, Manaus, BRAZIL",
+      "primary_category": "cs.AI",
+      "doi": "10.1109/SBCCI66862.2025.11218681",
+      "authors": [
+        "Deepak Narayan Gadde",
+        "Keerthan Kopparam Radhakrishna",
+        "Vaisakh Naduvodi Viswambharan",
+        "Aman Kumar",
+        "Djones Lettnin",
+        "Wolfgang Kunz",
+        "Sebastian Simon"
+      ]
+    },
+    {
+      "id": "2506.20415v1",
+      "title": "SV-LLM: An Agentic Approach for SoC Security Verification using Large Language Models",
+      "pdf_url": "https://arxiv.org/pdf/2506.20415v1",
+      "summary": "Ensuring the security of complex system-on-chips (SoCs) designs is a critical imperative, yet traditional verification techniques struggle to keep pace due to significant challenges in automation, scalability, comprehensiveness, and adaptability. The advent of large language models (LLMs), with their remarkable capabilities in natural language understanding, code generation, and advanced reasoning, presents a new paradigm for tackling these issues. Moving beyond monolithic models, an agentic approach allows for the creation of multi-agent systems where specialized LLMs collaborate to solve complex problems more effectively. Recognizing this opportunity, we introduce SV-LLM, a novel multi-agent assistant system designed to automate and enhance SoC security verification. By integrating specialized agents for tasks like verification question answering, security asset identification, threat modeling, test plan and property generation, vulnerability detection, and simulation-based bug validation, SV-LLM streamlines the workflow. To optimize their performance in these diverse tasks, agents leverage different learning paradigms, such as in-context learning, fine-tuning, and retrieval-augmented generation (RAG). The system aims to reduce manual intervention, improve accuracy, and accelerate security analysis, supporting proactive identification and mitigation of risks early in the design cycle. We demonstrate its potential to transform hardware security practices through illustrative case studies and experiments that showcase its applicability and efficacy.",
+      "published": "2025-06-25T13:31:13Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Dipayan Saha",
+        "Shams Tarek",
+        "Hasan Al Shaikh",
+        "Khan Thamid Hasan",
+        "Pavan Sai Nalluri",
+        "Md. Ajoad Hasan",
+        "Nashmin Alam",
+        "Jingbo Zhou",
+        "Sujan Kumar Saha",
+        "Mark Tehranipoor",
+        "Farimah Farahmandi"
+      ]
+    },
+    {
+      "id": "2506.19923v5",
+      "title": "Prover Agent: An Agent-Based Framework for Formal Mathematical Proofs",
+      "pdf_url": "https://arxiv.org/pdf/2506.19923v5",
+      "summary": "We present Prover Agent, a novel AI agent for automated theorem proving that integrates large language models (LLMs) with a formal proof assistant, Lean. Prover Agent coordinates an informal reasoning LLM, a formal prover model, and feedback from Lean while also generating auxiliary lemmas. These auxiliary lemmas are not limited to subgoals in the formal proof but can also include special cases or potentially useful facts derived from the assumptions, which help in discovering a viable proof strategy. It achieves an 88.1% success rate on MiniF2F and solves 25 problems on the PutnamBench with a smaller sample budget than previous approaches, establishing a new state-of-the-art on both benchmarks among methods using small language models (SLMs). We also present theoretical analyses and case studies that illustrate how these generated lemmas contribute to solving challenging problems. Our code is publicly available at https://github.com/kAIto47802/Prover-Agent.",
+      "published": "2025-06-24T18:01:52Z",
+      "comment": "49 pages, 4 figures",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Kaito Baba",
+        "Chaoran Liu",
+        "Shuhei Kurita",
+        "Akiyoshi Sannai"
+      ]
+    },
+    {
+      "id": "2506.13590v1",
+      "title": "Agent Capability Negotiation and Binding Protocol (ACNBP)",
+      "pdf_url": "https://arxiv.org/pdf/2506.13590v1",
+      "summary": "As multi-agent systems evolve to encompass increasingly diverse and specialized agents, the challenge of enabling effective collaboration between heterogeneous agents has become paramount, with traditional agent communication protocols often assuming homogeneous environments or predefined interaction patterns that limit their applicability in dynamic, open-world scenarios. This paper presents the Agent Capability Negotiation and Binding Protocol (ACNBP), a novel framework designed to facilitate secure, efficient, and verifiable interactions between agents in heterogeneous multi-agent systems through integration with an Agent Name Service (ANS) infrastructure that provides comprehensive discovery, negotiation, and binding mechanisms. The protocol introduces a structured 10-step process encompassing capability discovery, candidate pre-screening and selection, secure negotiation phases, and binding commitment with built-in security measures including digital signatures, capability attestation, and comprehensive threat mitigation strategies, while a key innovation of ACNBP is its protocolExtension mechanism that enables backward-compatible protocol evolution and supports diverse agent architectures while maintaining security and interoperability. We demonstrate ACNBP's effectiveness through a comprehensive security analysis using the MAESTRO threat modeling framework, practical implementation considerations, and a detailed example showcasing the protocol's application in a document translation scenario, with the protocol addressing critical challenges in agent autonomy, capability verification, secure communication, and scalable agent ecosystem management.",
+      "published": "2025-06-16T15:18:24Z",
+      "comment": "14 pages, 5 figures",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Ken Huang",
+        "Akram Sheriff",
+        "Vineeth Sai Narajala",
+        "Idan Habler"
+      ]
+    },
+    {
+      "id": "2506.13246v1",
+      "title": "On Immutable Memory Systems for Artificial Agents: A Blockchain-Indexed Automata-Theoretic Framework Using ECDH-Keyed Merkle Chains",
+      "pdf_url": "https://arxiv.org/pdf/2506.13246v1",
+      "summary": "This paper presents a formalised architecture for synthetic agents designed to retain immutable memory, verifiable reasoning, and constrained epistemic growth. Traditional AI systems rely on mutable, opaque statistical models prone to epistemic drift and historical revisionism. In contrast, we introduce the concept of the Merkle Automaton, a cryptographically anchored, deterministic computational framework that integrates formal automata theory with blockchain-based commitments. Each agent transition, memory fragment, and reasoning step is committed within a Merkle structure rooted on-chain, rendering it non-repudiable and auditably permanent. To ensure selective access and confidentiality, we derive symmetric encryption keys from ECDH exchanges contextualised by hierarchical privilege lattices. This enforces cryptographic access control over append-only DAG-structured knowledge graphs. Reasoning is constrained by formal logic systems and verified through deterministic traversal of policy-encoded structures. Updates are non-destructive and historied, preserving epistemic lineage without catastrophic forgetting. Zero-knowledge proofs facilitate verifiable, privacy-preserving inclusion attestations. Collectively, this architecture reframes memory not as a cache but as a ledger - one whose contents are enforced by protocol, bound by cryptography, and constrained by formal logic. The result is not an intelligent agent that mimics thought, but an epistemic entity whose outputs are provably derived, temporally anchored, and impervious to post hoc revision. This design lays foundational groundwork for legal, economic, and high-assurance computational systems that require provable memory, unforgeable provenance, and structural truth.",
+      "published": "2025-06-16T08:43:56Z",
+      "comment": "47 pages, includes formal automata specifications, cryptographic constructions, and epistemic architecture schema",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Craig Steven Wright"
+      ]
+    },
+    {
+      "id": "2506.12200v4",
+      "title": "PRO-V-R1: Reasoning Enhanced Programming Agent for RTL Verification",
+      "pdf_url": "https://arxiv.org/pdf/2506.12200v4",
+      "summary": "Register-Transfer Level (RTL) verification is a primary bottleneck, consuming 60-70% of development time. While Large Language Models (LLMs) show promise for RTL automation, their performance and research focus have overwhelmingly centered on RTL generation rather than verification. Current methods for RTL verification rely on large scale proprietary models (e.g., GPT-4o) to generate Python-based functional references, incurring a high cost and raising data-privacy risks. To date, an end-to-end open-source solution for autonomous verification remains absent.   We introduce PRO-V-R1, the first trainable open-source agentic framework for autonomous RTL verification. Our contributions are threefold: (1) we design PRO-V sys, a modular agentic system that couples LLM-based reasoning with programmatic tool use for RTL verification; (2) we establish a data construction pipeline that leverages existing RTL datasets to build simulation-validated, expert-level trajectories tailored for supervised fine-tuning (SFT) RTL verification agents; and (3) we implement an efficient reinforcement learning (RL) algorithm that uses verification-specific rewards derived from program-tool feedback to optimize the end-to-end verification workflow. Our empirical evaluation demonstrates PRO-V-R1 achieves a 57.7% functional correctness rate and 34.0% in robust fault detection, significantly outperforming the base model's 25.7% and 21.8% (respectively) from the state-of-the-art (SOTA) automatic verification system. This configuration also outperforms large-scale proprietary LLMs in functional correctness and shows comparable robustness for fault detection.",
+      "published": "2025-06-13T20:06:34Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Yujie Zhao",
+        "Zhijing Wu",
+        "Boqin Yuan",
+        "Zhongming Yu",
+        "Hejia Zhang",
+        "Wentao Ni",
+        "Chia-Tung Ho",
+        "Haoxing Ren",
+        "Jishen Zhao"
+      ]
+    },
+    {
+      "id": "2506.11442v2",
+      "title": "ReVeal: Self-Evolving Code Agents via Reliable Self-Verification",
+      "pdf_url": "https://arxiv.org/pdf/2506.11442v2",
+      "summary": "Reinforcement learning with verifiable rewards (RLVR) has advanced the reasoning capabilities of large language models. However, existing methods rely solely on outcome rewards, without explicitly optimizing verification or leveraging reliable signals from realistic environments, leading to unreliable self-verification and limited test-time scaling. To address this, we widen the verification-generation asymmetry by explicitly optimizing self-verification, making it a reliable driver of deeper test-time scaling. We introduce ReVeal, a multi-turn reinforcement learning framework that evolves code generation through self-verification and tool-based evaluation. ReVeal structures long-horizon reasoning as iterative generation-verification turns and incorporates TAPO for turn-level credit assignment, fostering the co-evolution of code and test generation. At inference, this strengthened self-verification enables the model to use self-constructed tests and tool feedback to continuously evolve code for 20+ turns on LiveCodeBench despite training on only three. It also significantly improves Pass@k, indicating stronger exploration that expands the reasoning boundaries of the base model. These findings highlight the promise of ReVeal as a scalable paradigm for RL training and test-time scaling, paving the way for more robust and autonomous AI agents.",
+      "published": "2025-06-13T03:41:04Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Yiyang Jin",
+        "Kunzhao Xu",
+        "Hang Li",
+        "Xueting Han",
+        "Yanmin Zhou",
+        "Cheng Li",
+        "Jing Bai"
+      ]
+    },
+    {
+      "id": "2506.03877v1",
+      "title": "Automated Mechanism to Support Trade Transactions in Smart Contracts with Upgrade and Repair",
+      "pdf_url": "https://arxiv.org/pdf/2506.03877v1",
+      "summary": "In our previous research, we addressed the problem of automated transformation of models, represented using the business process model and notation (BPMN) standard, into the methods of a smart contract. The transformation supports BPMN models that contain complex multi-step activities that are supported using our concept of multi-step nested trade transactions, wherein the transactional properties are enforced by a mechanism generated automatically by the transformation process from a BPMN model to a smart contract. In this paper, we present a methodology for repairing a smart contract that cannot be completed due to events that were not anticipated by the developer and thus prevent the completion of the smart contract. The repair process starts with the original BPMN model fragment causing the issue, providing the modeler with the innermost transaction fragment containing the failed activity. The modeler amends the BPMN pattern on the basis of successful completion of previous activities. If repairs exceed the inner transaction's scope, they are addressed using the parent transaction's BPMN model. The amended BPMN model is then transformed into a new smart contract, ensuring consistent data and logic transitions. We previously developed a tool, called TABS+, as a proof of concept (PoC) to transform BPMN models into smart contracts for nested transactions. This paper describes the tool TABS+R, developed by extending the TABS+ tool, to allow the repair of smart contracts.",
+      "published": "2025-06-04T12:13:07Z",
+      "primary_category": "cs.SE",
+      "journal_ref": "Elsevier Journal of Blockchain: Research and Applications, 2025",
+      "doi": "10.1016/j.bcra.2025.100285",
+      "authors": [
+        "Christian Gang Liu",
+        "Peter Bodorik",
+        "Dawn Jutla"
+      ]
+    },
+    {
+      "id": "2505.22993v1",
+      "title": "Verify-in-the-Graph: Entity Disambiguation Enhancement for Complex Claim Verification with Interactive Graph Representation",
+      "pdf_url": "https://arxiv.org/pdf/2505.22993v1",
+      "summary": "Claim verification is a long-standing and challenging task that demands not only high accuracy but also explainability of the verification process. This task becomes an emerging research issue in the era of large language models (LLMs) since real-world claims are often complex, featuring intricate semantic structures or obfuscated entities. Traditional approaches typically address this by decomposing claims into sub-claims and querying a knowledge base to resolve hidden or ambiguous entities. However, the absence of effective disambiguation strategies for these entities can compromise the entire verification process. To address these challenges, we propose Verify-in-the-Graph (VeGraph), a novel framework leveraging the reasoning and comprehension abilities of LLM agents. VeGraph operates in three phases: (1) Graph Representation - an input claim is decomposed into structured triplets, forming a graph-based representation that integrates both structured and unstructured information; (2) Entity Disambiguation -VeGraph iteratively interacts with the knowledge base to resolve ambiguous entities within the graph for deeper sub-claim verification; and (3) Verification - remaining triplets are verified to complete the fact-checking process. Experiments using Meta-Llama-3-70B (instruct version) show that VeGraph achieves competitive performance compared to baselines on two benchmarks HoVer and FEVEROUS, effectively addressing claim verification challenges. Our source code and data are available for further exploitation.",
+      "published": "2025-05-29T02:02:55Z",
+      "comment": "Published at NAACL 2025 Main Conference",
+      "primary_category": "cs.CL",
+      "journal_ref": "https://aclanthology.org/2025.naacl-long.268",
+      "authors": [
+        "Hoang Pham",
+        "Thanh-Do Nguyen",
+        "Khac-Hoai Nam Bui"
+      ]
+    },
+    {
+      "id": "2505.22846v3",
+      "title": "RocqStar: Leveraging Similarity-driven Retrieval and Agentic Systems for Rocq generation",
+      "pdf_url": "https://arxiv.org/pdf/2505.22846v3",
+      "summary": "Interactive Theorem Proving was repeatedly shown to be fruitful when combined with Generative Artificial Intelligence. This paper assesses multiple approaches to Rocq generation and illuminates potential avenues for improvement. We identify retrieval-based premise selection as a central component of effective Rocq proof generation and propose a novel approach based on a self-attentive embedder model. The evaluation of the designed approach shows up to 28% relative increase of the generator's performance. We tackle the problem of writing Rocq proofs using a multi-stage agentic system, tailored for formal verification, and demonstrate its high effectiveness. We conduct an ablation study and demonstrate that incorporating multi-agent debate during the planning stage increases the proof success rate by 20% overall and nearly doubles it for complex theorems, while the reflection mechanism further enhances stability and consistency.",
+      "published": "2025-05-28T20:26:11Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Andrei Kozyrev",
+        "Nikita Khramov",
+        "Gleb Solovev",
+        "Anton Podkopaev"
+      ]
+    },
+    {
+      "id": "2505.22612v1",
+      "title": "BPMN to Smart Contract by Business Analyst",
+      "pdf_url": "https://arxiv.org/pdf/2505.22612v1",
+      "summary": "This paper addresses the challenge of creating smart contracts for applications represented using Business Process Management and Notation (BPMN) models. In our prior work we presented a methodology that automates the generation of smart contracts from BPMN models. This approach abstracts the BPMN flow control, making it independent of the underlying blockchain infrastructure, with only the BPMN task elements requiring coding. In subsequent research, we enhanced our approach by adding support for nested transactions and enabling a smart contract repair and/or upgrade. To empower Business Analysts (BAs) to generate smart contracts without relying on software developers, we tackled the challenge of generating smart contracts from BPMN models without assistance of a software developer. We exploit the Decision Model and Notation (DMN) standard to represent the decisions and the business logic of the BPMN task elements and amended our methodology for transformation of BPMN models into smart contracts to support also the generation script to represent the business logic represented by the DMN models. To support such transformation, we describe how the BA documents, using the BPMN elements, the flow of information along with the flow of execution. Thus, if the BA is successful in representing the blockchain application requirements using BPMN and DMN models, our methodology and the tool, called TABS, that we developed as a proof of concept, is used to generate the smart contracts directly from those models without developer assistance.",
+      "published": "2025-05-28T17:28:38Z",
+      "primary_category": "cs.SE",
+      "journal_ref": "https://www.icsc-conference.org/2025",
+      "authors": [
+        "C. G. Liu",
+        "P. Bodorik",
+        "D. Jutla"
+      ]
+    },
+    {
+      "id": "2505.19219v2",
+      "title": "Where Paths Collide: A Comprehensive Survey of Classic and Learning-Based Multi-Agent Pathfinding",
+      "pdf_url": "https://arxiv.org/pdf/2505.19219v2",
+      "summary": "Multi-Agent Path Finding (MAPF) is a fundamental problem in artificial intelligence and robotics, requiring the computation of collision-free paths for multiple agents navigating from their start locations to designated goals. As autonomous systems become increasingly prevalent in warehouses, urban transportation, and other complex environments, MAPF has evolved from a theoretical challenge to a critical enabler of real-world multi-robot coordination. This comprehensive survey bridges the long-standing divide between classical algorithmic approaches and emerging learning-based methods in MAPF research. We present a unified framework that encompasses search-based methods (including Conflict-Based Search, Priority-Based Search, and Large Neighborhood Search), compilation-based approaches (SAT, SMT, CSP, ASP, and MIP formulations), and data-driven techniques (reinforcement learning, supervised learning, and hybrid strategies). Through systematic analysis of experimental practices across 200+ papers, we uncover significant disparities in evaluation methodologies, with classical methods typically tested on larger-scale instances (up to 200 by 200 grids with 1000+ agents) compared to learning-based approaches (predominantly 10-100 agents). We provide a comprehensive taxonomy of evaluation metrics, environment types, and baseline selections, highlighting the need for standardized benchmarking protocols. Finally, we outline promising future directions including mixed-motive MAPF with game-theoretic considerations, language-grounded planning with large language models, and neural solver architectures that combine the rigor of classical methods with the flexibility of deep learning. This survey serves as both a comprehensive reference for researchers and a practical guide for deploying MAPF solutions in increasingly complex real-world applications.",
+      "published": "2025-05-25T16:28:06Z",
+      "comment": "112 pages, 21 figures, 20 tables. The project website is: https://wangsh1yue.github.io/Where-Paths-Collide",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Shiyue Wang",
+        "Haozheng Xu",
+        "Yuhan Zhang",
+        "Jingran Lin",
+        "Changhong Lu",
+        "Xiangfeng Wang",
+        "Wenhao Li"
+      ]
+    },
+    {
+      "id": "2505.17379v1",
+      "title": "Provably Efficient Algorithm for Best Scoring Rule Identification in Online Principal-Agent Information Acquisition",
+      "pdf_url": "https://arxiv.org/pdf/2505.17379v1",
+      "summary": "We investigate the problem of identifying the optimal scoring rule within the principal-agent framework for online information acquisition problem. We focus on the principal's perspective, seeking to determine the desired scoring rule through interactions with the agent. To address this challenge, we propose two algorithms: OIAFC and OIAFB, tailored for fixed confidence and fixed budget settings, respectively. Our theoretical analysis demonstrates that OIAFC can extract the desired $(ε, δ)$-scoring rule with a efficient instance-dependent sample complexity or an instance-independent sample complexity. Our analysis also shows that OIAFB matches the instance-independent performance bound of OIAFC, while both algorithms share the same complexity across fixed confidence and fixed budget settings.",
+      "published": "2025-05-23T01:30:37Z",
+      "comment": "ICML 2025",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Zichen Wang",
+        "Chuanhao Li",
+        "Huazheng Wang"
+      ]
+    },
+    {
+      "id": "2505.16938v3",
+      "title": "InternAgent: When Agent Becomes the Scientist -- Building Closed-Loop System from Hypothesis to Verification",
+      "pdf_url": "https://arxiv.org/pdf/2505.16938v3",
+      "summary": "Artificial Intelligence (AI) is accelerating the transformation of scientific research paradigms, not only enhancing research efficiency but also driving innovation. We introduce InternAgent, a unified closed-loop multi-agent framework to conduct Autonomous Scientific Research (ASR) across various scientific research fields, enabling researchers to tackle complicated problems in these fields with unprecedented speed and precision. InternAgent highlights three key advantages: 1) Scalability: InternAgent has demonstrated its versatility across 12 scientific research tasks, capable of generating innovative ideas to enhance the performance of baseline code. 2) Interactivity: InternAgent provides an interface for human expert feedback and multi-agent interaction in automated end-to-end processes, allowing for the seamless integration of domain expert knowledge. 3) Efficiency: InternAgent has achieved promising performance gains in several scientific fields with significantly less time cost compared to human efforts. For instance, in reaction yield prediction, it increased from 27.6% to 35.4% in just 12 hours; in enhancer activity prediction, accuracy rose from 0.65 to 0.79 with only 4 hours of processing; and in 2D semantic segmentation, precision advanced from 78.8% to 81.0% in a mere 30 hours.",
+      "published": "2025-05-22T17:27:43Z",
+      "comment": "Code: https://github.com/Alpha-Innovator/InternAgent, HomePage: https://alpha-innovator.github.io/InternAgent-project-page",
+      "primary_category": "cs.AI",
+      "authors": [
+        " InternAgent Team",
+        "Bo Zhang",
+        "Shiyang Feng",
+        "Xiangchao Yan",
+        "Jiakang Yuan",
+        "Runmin Ma",
+        "Yusong Hu",
+        "Zhiyin Yu",
+        "Xiaohan He",
+        "Songtao Huang",
+        "Shaowei Hou",
+        "Zheng Nie",
+        "Zhilong Wang",
+        "Jinyao Liu",
+        "Tianshuo Peng",
+        "Peng Ye",
+        "Dongzhan Zhou",
+        "Shufei Zhang",
+        "Xiaosong Wang",
+        "Yilan Zhang",
+        "Meng Li",
+        "Zhongying Tu",
+        "Xiangyu Yue",
+        "Wangli Ouyang",
+        "Bowen Zhou",
+        "Lei Bai"
+      ]
+    },
+    {
+      "id": "2505.11963v3",
+      "title": "MARVEL: Multi-Agent RTL Vulnerability Extraction using Large Language Models",
+      "pdf_url": "https://arxiv.org/pdf/2505.11963v3",
+      "summary": "Hardware security verification is a challenging and time-consuming task. Design engineers may use formal verification, linting, and functional simulation tests, coupled with analysis and a deep understanding of the hardware design being inspected. Large Language Models (LLMs) have been used to assist during this task, either directly or in conjunction with existing tools. We improve the state of the art by proposing MARVEL, a multi-agent LLM framework for a unified approach to decision-making, tool use, and reasoning. MARVEL mimics the cognitive process of a designer looking for security vulnerabilities in RTL code. It consists of a supervisor agent that devises the security policy of the system-on-chips (SoCs) using its security documentation. It delegates tasks to validate the security policy to individual executor agents. Each executor agent carries out its assigned task using a particular strategy. Each executor agent may use one or more tools to identify potential security bugs in the design and send the results back to the supervisor agent for further analysis and confirmation. MARVEL includes executor agents that leverage formal tools, linters, simulation tests, LLM-based detection schemes, and static analysis-based checks. We test our approach on a known buggy SoC based on OpenTitan from the Hack@DATE competition. We find that of the 51 issues reported by MARVEL, 19 are valid security vulnerabilities, 14 are concrete warnings, and 18 are hallucinated reports.",
+      "published": "2025-05-17T11:31:24Z",
+      "comment": "Submitted for Peer Review",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Luca Collini",
+        "Baleegh Ahmad",
+        "Joey Ah-kiow",
+        "Ramesh Karri"
+      ]
+    },
+    {
+      "id": "2505.04799v5",
+      "title": "Maris: A Formally Verifiable Privacy Policy Enforcement Paradigm for Multi-Agent Collaboration Systems",
+      "pdf_url": "https://arxiv.org/pdf/2505.04799v5",
+      "summary": "Multi-agent collaboration systems (MACS), powered by large language models (LLMs), solve complex problems efficiently by leveraging each agent's specialization and communication between agents. However, the inherent exchange of information between agents and their interaction with external environments, such as LLM, tools, and users, inevitably introduces significant risks of sensitive data leakage, including vulnerabilities to attacks such as eavesdropping and prompt injection. Existing MACS lack fine-grained data protection controls, making it challenging to manage sensitive information securely. In this paper, we take the first step to mitigate the MACS's data leakage threat through a privacy-enhanced MACS development paradigm, Maris. Maris enables rigorous message flow control within MACS by embedding reference monitors into key multi-agent conversation components. We implemented Maris as an integral part of widely-adopted open-source multi-agent development frameworks, AutoGen and LangChain. To evaluate its effectiveness, we develop a Privacy Assessment Framework that emulates MACS under different threat scenarios. Our evaluation shows that Maris effectively mitigated sensitive data leakage threats across three different task suites while maintaining a high task success rate.",
+      "published": "2025-05-07T20:54:43Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Jian Cui",
+        "Zichuan Li",
+        "Chi Wang",
+        "Luyi Xing",
+        "Xiaojing Liao"
+      ]
+    },
+    {
+      "id": "2504.11703v3",
+      "title": "Progent: Securing AI Agents with Privilege Control",
+      "pdf_url": "https://arxiv.org/pdf/2504.11703v3",
+      "summary": "AI agents interact with external environments through tool calls, exposing them to attacks like indirect prompt injection that can trigger unauthorized actions. Securing these agents is challenging: they behave autonomously and probabilistically, security requirements evolve depending on the user's task and execution state, and there is an inherent tradeofff between security and utility.   In this work, we introduce Progent, a novel framework that secures AI agents via privilege control. Progent represents privilege as a security policy consisting of symbolic rules over tool names and arguments. These rules specify which tool calls are allowed for task completion and which unnecessary ones are blocked for security. Every tool call is checked against such a policy through a deterministic procedure, enforcing the principle of least privilege. To handle diverse user tasks and evolving execution contexts, an LLM automatically generates the initial policy from the user's task and updates it during execution as new information arrives. Each proposed update is determined by an SMT solver to be either a narrowing (applied automatically) or an expansion (requiring explicit approval), ensuring that the agent's effective action space can only shrink without approval (monotonic confinement). This deterministic update mechanism preserves utility and prevents silent privilege escalation, even when adversarial inputs are present.   Our evaluation on popular benchmarks (i.e., AgentDojo and ASB) shows that Progent significantly reduces attack success rates while maintaining high utility. We further validate Progent's practicality by showcasing its effectiveness in real-world agent frameworks such as LangChain and OpenAI Agents SDK.",
+      "published": "2025-04-16T01:58:40Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Tianneng Shi",
+        "Jingxuan He",
+        "Zhun Wang",
+        "Hongwei Li",
+        "Linyu Wu",
+        "Wenbo Guo",
+        "Dawn Song"
+      ]
+    },
+    {
+      "id": "2504.00406v2",
+      "title": "VerifiAgent: a Unified Verification Agent in Language Model Reasoning",
+      "pdf_url": "https://arxiv.org/pdf/2504.00406v2",
+      "summary": "Large language models demonstrate remarkable reasoning capabilities but often produce unreliable or incorrect responses. Existing verification methods are typically model-specific or domain-restricted, requiring significant computational resources and lacking scalability across diverse reasoning tasks. To address these limitations, we propose VerifiAgent, a unified verification agent that integrates two levels of verification: meta-verification, which assesses completeness and consistency in model responses, and tool-based adaptive verification, where VerifiAgent autonomously selects appropriate verification tools based on the reasoning type, including mathematical, logical, or commonsense reasoning. This adaptive approach ensures both efficiency and robustness across different verification scenarios. Experimental results show that VerifiAgent outperforms baseline verification methods (e.g., deductive verifier, backward verifier) among all reasoning tasks. Additionally, it can further enhance reasoning accuracy by leveraging feedback from verification results. VerifiAgent can also be effectively applied to inference scaling, achieving better results with fewer generated samples and costs compared to existing process reward models in the mathematical reasoning domain. Code is available at https://github.com/Jiuzhouh/VerifiAgent",
+      "published": "2025-04-01T04:05:03Z",
+      "comment": "EMNLP 2025",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Jiuzhou Han",
+        "Wray Buntine",
+        "Ehsan Shareghi"
+      ]
+    },
+    {
+      "id": "2503.22738v2",
+      "title": "ShieldAgent: Shielding Agents via Verifiable Safety Policy Reasoning",
+      "pdf_url": "https://arxiv.org/pdf/2503.22738v2",
+      "summary": "Autonomous agents powered by foundation models have seen widespread adoption across various real-world applications. However, they remain highly vulnerable to malicious instructions and attacks, which can result in severe consequences such as privacy breaches and financial losses. More critically, existing guardrails for LLMs are not applicable due to the complex and dynamic nature of agents. To tackle these challenges, we propose ShieldAgent, the first guardrail agent designed to enforce explicit safety policy compliance for the action trajectory of other protected agents through logical reasoning. Specifically, ShieldAgent first constructs a safety policy model by extracting verifiable rules from policy documents and structuring them into a set of action-based probabilistic rule circuits. Given the action trajectory of the protected agent, ShieldAgent retrieves relevant rule circuits and generates a shielding plan, leveraging its comprehensive tool library and executable code for formal verification. In addition, given the lack of guardrail benchmarks for agents, we introduce ShieldAgent-Bench, a dataset with 3K safety-related pairs of agent instructions and action trajectories, collected via SOTA attacks across 6 web environments and 7 risk categories. Experiments show that ShieldAgent achieves SOTA on ShieldAgent-Bench and three existing benchmarks, outperforming prior methods by 11.3% on average with a high recall of 90.1%. Additionally, ShieldAgent reduces API queries by 64.7% and inference time by 58.2%, demonstrating its high precision and efficiency in safeguarding agents.",
+      "published": "2025-03-26T17:58:40Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Zhaorun Chen",
+        "Mintong Kang",
+        "Bo Li"
+      ]
+    },
+    {
+      "id": "2503.18492v2",
+      "title": "VeriSafe Agent: Safeguarding Mobile GUI Agent via Logic-based Action Verification",
+      "pdf_url": "https://arxiv.org/pdf/2503.18492v2",
+      "summary": "Large Foundation Models (LFMs) have unlocked new possibilities in human-computer interaction, particularly with the rise of mobile Graphical User Interface (GUI) Agents capable of interacting with mobile GUIs. These agents allow users to automate complex mobile tasks through simple natural language instructions. However, the inherent probabilistic nature of LFMs, coupled with the ambiguity and context-dependence of mobile tasks, makes LFM-based automation unreliable and prone to errors. To address this critical challenge, we introduce VeriSafe Agent (VSA): a formal verification system that serves as a logically grounded safeguard for Mobile GUI Agents. VSA deterministically ensures that an agent's actions strictly align with user intent before executing the action. At its core, VSA introduces a novel autoformalization technique that translates natural language user instructions into a formally verifiable specification. This enables runtime, rule-based verification of agent's actions, detecting erroneous actions even before they take effect. To the best of our knowledge, VSA is the first attempt to bring the rigor of formal verification to GUI agents, bridging the gap between LFM-driven actions and formal software verification. We implement VSA using off-the-shelf LFM services (GPT-4o) and evaluate its performance on 300 user instructions across 18 widely used mobile apps. The results demonstrate that VSA achieves 94.33%-98.33% accuracy in verifying agent actions, outperforming existing LFM-based verification methods by 30.00%-16.33%, and increases the GUI agent's task completion rate by 90%-130%.",
+      "published": "2025-03-24T09:46:05Z",
+      "primary_category": "cs.HC",
+      "authors": [
+        "Jungjae Lee",
+        "Dongjae Lee",
+        "Chihun Choi",
+        "Youngmin Im",
+        "Jaeyoung Wi",
+        "Kihong Heo",
+        "Sangeun Oh",
+        "Sunjae Lee",
+        "Insik Shin"
+      ]
+    },
+    {
+      "id": "2503.12651v1",
+      "title": "VeriLA: A Human-Centered Evaluation Framework for Interpretable Verification of LLM Agent Failures",
+      "pdf_url": "https://arxiv.org/pdf/2503.12651v1",
+      "summary": "AI practitioners increasingly use large language model (LLM) agents in compound AI systems to solve complex reasoning tasks, these agent executions often fail to meet human standards, leading to errors that compromise the system's overall performance. Addressing these failures through human intervention is challenging due to the agents' opaque reasoning processes, misalignment with human expectations, the complexity of agent dependencies, and the high cost of manual inspection. This paper thus introduces a human-centered evaluation framework for Verifying LLM Agent failures (VeriLA), which systematically assesses agent failures to reduce human effort and make these agent failures interpretable to humans. The framework first defines clear expectations of each agent by curating human-designed agent criteria. Then, it develops a human-aligned agent verifier module, trained with human gold standards, to assess each agent's execution output. This approach enables granular evaluation of each agent's performance by revealing failures from a human standard, offering clear guidelines for revision, and reducing human cognitive load. Our case study results show that VeriLA is both interpretable and efficient in helping practitioners interact more effectively with the system. By upholding accountability in human-agent collaboration, VeriLA paves the way for more trustworthy and human-aligned compound AI systems.",
+      "published": "2025-03-16T21:11:18Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Yoo Yeon Sung",
+        "Hannah Kim",
+        "Dan Zhang"
+      ]
+    },
+    {
+      "id": "2503.12532v2",
+      "title": "STEVE: A Step Verification Pipeline for Computer-use Agent Training",
+      "pdf_url": "https://arxiv.org/pdf/2503.12532v2",
+      "summary": "Developing AI agents to autonomously manipulate graphical user interfaces is a long challenging task. Recent advances in data scaling law inspire us to train computer-use agents with a scaled instruction set, yet using behavior cloning to train agents still requires immense high-quality trajectories. To meet the scalability need, we designed STEVE, a step verification pipeline for computer-use agent training. First, we establish a large instruction set for computer-use agents and collect trajectory data with some suboptimal agents. GPT-4o is used to verify the correctness of each step in the trajectories based on the screens before and after the action execution, assigning each step with a binary label. Last, we adopt the Kahneman and Tversky Optimization to optimize the agent from the binary stepwise labels. Extensive experiments manifest that our agent outperforms supervised finetuning by leveraging both positive and negative actions within a trajectory. Also, STEVE enables us to train a 7B vision-language model as a computer-use agent, achieving leading performance in the challenging live desktop environment WinAgentArena with great efficiency at a reduced cost. Code and data: https://github.com/FanbinLu/STEVE.",
+      "published": "2025-03-16T14:53:43Z",
+      "primary_category": "cs.CV",
+      "authors": [
+        "Fanbin Lu",
+        "Zhisheng Zhong",
+        "Ziqin Wei",
+        "Shu Liu",
+        "Chi-Wing Fu",
+        "Jiaya Jia"
+      ]
+    },
+    {
+      "id": "2503.11517v1",
+      "title": "Prompt Injection Detection and Mitigation via AI Multi-Agent NLP Frameworks",
+      "pdf_url": "https://arxiv.org/pdf/2503.11517v1",
+      "summary": "Prompt injection constitutes a significant challenge for generative AI systems by inducing unintended outputs. We introduce a multi-agent NLP framework specifically designed to address prompt injection vulnerabilities through layered detection and enforcement mechanisms. The framework orchestrates specialized agents for generating responses, sanitizing outputs, and enforcing policy compliance. Evaluation on 500 engineered injection prompts demonstrates a marked reduction in injection success and policy breaches. Novel metrics, including Injection Success Rate (ISR), Policy Override Frequency (POF), Prompt Sanitization Rate (PSR), and Compliance Consistency Score (CCS), are proposed to derive a composite Total Injection Vulnerability Score (TIVS). The system utilizes the OVON (Open Voice Network) framework for inter-agent communication via structured JSON messages, extending a previously established multi-agent architecture from hallucination mitigation to address the unique challenges of prompt injection.",
+      "published": "2025-03-14T15:41:45Z",
+      "comment": "22 pages, 9 figures",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Diego Gosmar",
+        "Deborah A. Dahl",
+        "Dario Gosmar"
+      ]
+    },
+    {
+      "id": "2503.02512v1",
+      "title": "LTL Verification of Memoryful Neural Agents",
+      "pdf_url": "https://arxiv.org/pdf/2503.02512v1",
+      "summary": "We present a framework for verifying Memoryful Neural Multi-Agent Systems (MN-MAS) against full Linear Temporal Logic (LTL) specifications. In MN-MAS, agents interact with a non-deterministic, partially observable environment. Examples of MN-MAS include multi-agent systems based on feed-forward and recurrent neural networks or state-space models. Different from previous approaches, we support the verification of both bounded and unbounded LTL specifications. We leverage well-established bounded model checking techniques, including lasso search and invariant synthesis, to reduce the verification problem to that of constraint solving. To solve these constraints, we develop efficient methods based on bound propagation, mixed-integer linear programming, and adaptive splitting. We evaluate the effectiveness of our algorithms in single and multi-agent environments from the Gymnasium and PettingZoo libraries, verifying unbounded specifications for the first time and improving the verification time for bounded specifications by an order of magnitude compared to the SoA.",
+      "published": "2025-03-04T11:20:19Z",
+      "comment": "11 pages, 2 figures, accepted at AAMAS 2025 conference",
+      "primary_category": "cs.LO",
+      "authors": [
+        "Mehran Hosseini",
+        "Alessio Lomuscio",
+        "Nicola Paoletti"
+      ]
+    },
+    {
+      "id": "2502.20379v1",
+      "title": "Multi-Agent Verification: Scaling Test-Time Compute with Multiple Verifiers",
+      "pdf_url": "https://arxiv.org/pdf/2502.20379v1",
+      "summary": "By utilizing more computational resources at test-time, large language models (LLMs) can improve without additional training. One common strategy uses verifiers to evaluate candidate outputs. In this work, we propose a novel scaling dimension for test-time compute: scaling the number of verifiers. We introduce Multi-Agent Verification (MAV) as a test-time compute paradigm that combines multiple verifiers to improve performance. We propose using Aspect Verifiers (AVs), off-the-shelf LLMs prompted to verify different aspects of outputs, as one possible choice for the verifiers in a MAV system. AVs are a convenient building block for MAV since they can be easily combined without additional training. Moreover, we introduce BoN-MAV, a simple multi-agent verification algorithm that combines best-of-n sampling with multiple verifiers. BoN-MAV demonstrates stronger scaling patterns than self-consistency and reward model verification, and we demonstrate both weak-to-strong generalization, where combining weak verifiers improves even stronger LLMs, and self-improvement, where the same base model is used to both generate and verify outputs. Our results establish scaling the number of verifiers as a promising new dimension for improving language model performance at test-time.",
+      "published": "2025-02-27T18:53:30Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Shalev Lifshitz",
+        "Sheila A. McIlraith",
+        "Yilun Du"
+      ]
+    },
+    {
+      "id": "2502.17421v4",
+      "title": "LongSpec: Long-Context Lossless Speculative Decoding with Efficient Drafting and Verification",
+      "pdf_url": "https://arxiv.org/pdf/2502.17421v4",
+      "summary": "As Large Language Models (LLMs) can now process extremely long contexts, efficient inference over these extended inputs has become increasingly important, especially for emerging applications like LLM agents that highly depend on this capability. Speculative decoding (SD) offers a promising lossless acceleration technique compared to lossy alternatives such as quantization and model cascades. However, most state-of-the-art SD methods are trained on short texts (typically fewer than 4k tokens), making them unsuitable for long-context scenarios. Specifically, adapting these methods to long contexts presents three key challenges: (1) the excessive memory demands posed by draft models due to large Key-Value (KV) cache; (2) performance degradation resulting from the mismatch between short-context training and long-context inference; and (3) inefficiencies in tree attention mechanisms when managing long token sequences. This work introduces LongSpec, a framework that addresses these challenges through three core innovations: a memory-efficient draft model with a constant-sized KV cache; novel position indices that mitigate the training-inference mismatch; and an attention aggregation strategy that combines fast prefix computation with standard tree attention to enable efficient decoding. Experimental results confirm the effectiveness of LongSpec, achieving up to a 3.26x speedup over strong Flash Attention baselines across five long-context understanding datasets, as well as a 2.25x reduction in wall-clock time on the AIME24 long reasoning task with the QwQ model, demonstrating significant latency improvements for long-context applications. The code is available at https://github.com/sail-sg/LongSpec.",
+      "published": "2025-02-24T18:53:31Z",
+      "comment": "Accepted by ACL'25 (Main)",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Penghui Yang",
+        "Cunxiao Du",
+        "Fengzhuo Zhang",
+        "Haonan Wang",
+        "Tianyu Pang",
+        "Chao Du",
+        "Bo An"
+      ]
+    },
+    {
+      "id": "2502.18515v2",
+      "title": "Securing Smart Contract Languages with a Unified Agentic Framework for Vulnerability Repair in Solidity and Move",
+      "pdf_url": "https://arxiv.org/pdf/2502.18515v2",
+      "summary": "The rapid growth of the blockchain ecosystem and the increasing value locked in smart contracts necessitate robust security measures. While languages like Solidity and Move aim to improve smart contract security, vulnerabilities persist. This paper presents Smartify, a novel multi-agent framework leveraging Large Language Models (LLMs) to automatically detect and repair vulnerabilities in Solidity and Move smart contracts. Unlike traditional methods that rely solely on vast pre-training datasets, Smartify employs a team of specialized agents working on different specially fine-tuned LLMs to analyze code based on underlying programming concepts and language-specific security principles. We evaluated Smartify on a dataset for Solidity and a curated dataset for Move, demonstrating its effectiveness in fixing a wide range of vulnerabilities. Our results show that Smartify (Gemma2+codegemma) achieves state-of-the-art performance, surpassing existing LLMs and enhancing general-purpose models' capabilities, such as Llama 3.1. Notably, Smartify can incorporate language-specific knowledge, such as the nuances of Move, without requiring massive language-specific pre-training datasets. This work offers a detailed analysis of various LLMs' performance on smart contract repair, highlighting the strengths of our multi-agent approach and providing a blueprint for developing more secure and reliable decentralized applications in the growing blockchain landscape. We also provide a detailed recipe for extending this to other similar use cases.",
+      "published": "2025-02-22T20:30:47Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Rabimba Karanjai",
+        "Lei Xu",
+        "Weidong Shi"
+      ]
+    },
+    {
+      "id": "2502.09780v1",
+      "title": "Incentivize without Bonus: Provably Efficient Model-based Online Multi-agent RL for Markov Games",
+      "pdf_url": "https://arxiv.org/pdf/2502.09780v1",
+      "summary": "Multi-agent reinforcement learning (MARL) lies at the heart of a plethora of applications involving the interaction of a group of agents in a shared unknown environment. A prominent framework for studying MARL is Markov games, with the goal of finding various notions of equilibria in a sample-efficient manner, such as the Nash equilibrium (NE) and the coarse correlated equilibrium (CCE). However, existing sample-efficient approaches either require tailored uncertainty estimation under function approximation, or careful coordination of the players. In this paper, we propose a novel model-based algorithm, called VMG, that incentivizes exploration via biasing the empirical estimate of the model parameters towards those with a higher collective best-response values of all the players when fixing the other players' policies, thus encouraging the policy to deviate from its current equilibrium for more exploration. VMG is oblivious to different forms of function approximation, and permits simultaneous and uncoupled policy updates of all players. Theoretically, we also establish that VMG achieves a near-optimal regret for finding both the NEs of two-player zero-sum Markov games and CCEs of multi-player general-sum Markov games under linear function approximation in an online environment, which nearly match their counterparts with sophisticated uncertainty quantification.",
+      "published": "2025-02-13T21:28:51Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Tong Yang",
+        "Bo Dai",
+        "Lin Xiao",
+        "Yuejie Chi"
+      ]
+    },
+    {
+      "id": "2502.05174v4",
+      "title": "MELON: Provable Defense Against Indirect Prompt Injection Attacks in AI Agents",
+      "pdf_url": "https://arxiv.org/pdf/2502.05174v4",
+      "summary": "Recent research has explored that LLM agents are vulnerable to indirect prompt injection (IPI) attacks, where malicious tasks embedded in tool-retrieved information can redirect the agent to take unauthorized actions. Existing defenses against IPI have significant limitations: either require essential model training resources, lack effectiveness against sophisticated attacks, or harm the normal utilities. We present MELON (Masked re-Execution and TooL comparisON), a novel IPI defense. Our approach builds on the observation that under a successful attack, the agent's next action becomes less dependent on user tasks and more on malicious tasks. Following this, we design MELON to detect attacks by re-executing the agent's trajectory with a masked user prompt modified through a masking function. We identify an attack if the actions generated in the original and masked executions are similar. We also include three key designs to reduce the potential false positives and false negatives. Extensive evaluation on the IPI benchmark AgentDojo demonstrates that MELON outperforms SOTA defenses in both attack prevention and utility preservation. Moreover, we show that combining MELON with a SOTA prompt augmentation defense (denoted as MELON-Aug) further improves its performance. We also conduct a detailed ablation study to validate our key designs. Code is available at https://github.com/kaijiezhu11/MELON.",
+      "published": "2025-02-07T18:57:49Z",
+      "comment": "ICML 2025",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Kaijie Zhu",
+        "Xianjun Yang",
+        "Jindong Wang",
+        "Wenbo Guo",
+        "William Yang Wang"
+      ]
+    },
+    {
+      "id": "2502.02747v2",
+      "title": "PatchPilot: A Cost-Efficient Software Engineering Agent with Early Attempts on Formal Verification",
+      "pdf_url": "https://arxiv.org/pdf/2502.02747v2",
+      "summary": "Recent research builds various patching agents that combine large language models (LLMs) with non-ML tools and achieve promising results on the state-of-the-art (SOTA) software patching benchmark, SWE-bench. Based on how to determine the patching workflows, existing patching agents can be categorized as agent-based planning methods, which rely on LLMs for planning, and rule-based planning methods, which follow a pre-defined workflow. At a high level, agent-based planning methods achieve high patching performance but with a high cost and limited stability. Rule-based planning methods, on the other hand, are more stable and efficient but have key workflow limitations that compromise their patching performance. In this paper, we propose PatchPilot, an agentic patcher that strikes a balance between patching efficacy, stability, and cost-efficiency. PatchPilot proposes a novel rule-based planning workflow with five components: reproduction, localization, generation, validation, and refinement (where refinement is unique to PatchPilot). We introduce novel and customized designs to each component to optimize their effectiveness and efficiency. Through extensive experiments on the SWE-bench benchmarks, PatchPilot shows a superior performance than existing open-source methods while maintaining low cost (less than 1$ per instance) and ensuring higher stability. We also conduct a detailed ablation study to validate the key designs in each component. Our code is available at https://github.com/ucsb-mlsec/PatchPilot.",
+      "published": "2025-02-04T22:30:02Z",
+      "primary_category": "cs.RO",
+      "authors": [
+        "Hongwei Li",
+        "Yuheng Tang",
+        "Shiqi Wang",
+        "Wenbo Guo"
+      ]
+    },
+    {
+      "id": "2502.01218v3",
+      "title": "Provable Ordering and Continuity in Vision-Language Pretraining for Generalizable Embodied Agents",
+      "pdf_url": "https://arxiv.org/pdf/2502.01218v3",
+      "summary": "Pre-training vision-language representations on human action videos has emerged as a promising approach to reduce reliance on large-scale expert demonstrations for training embodied agents. However, prior methods often employ time contrastive learning based on goal-reaching heuristics, progressively aligning language instructions from the initial to the final frame. This overemphasis on future frames can result in erroneous vision-language associations, as actions may terminate early or include irrelevant moments in the end. To address this issue, we propose Action Temporal Coherence Learning (AcTOL) to learn ordered and continuous vision-language representations without rigid goal-based constraint. AcTOL treats a video as a continuous trajectory where it (1) contrasts semantic differences between frames to reflect their natural ordering, and (2) imposes a local Brownian bridge constraint to ensure smooth transitions across intermediate frames. Extensive imitation learning experiments on both simulated and real robots show that the pretrained features significantly enhance downstream manipulation tasks with high robustness to different linguistic styles of instructions, offering a viable pathway toward generalized embodied agents.",
+      "published": "2025-02-03T10:16:49Z",
+      "comment": "NeurIPS 2025 Poster",
+      "primary_category": "cs.RO",
+      "authors": [
+        "Zhizhen Zhang",
+        "Lei Zhu",
+        "Zhen Fang",
+        "Zi Huang",
+        "Yadan Luo"
+      ]
+    },
+    {
+      "id": "2412.19256v1",
+      "title": "Swarm Contract: A Multi-Sovereign Agent Consensus Mechanism",
+      "pdf_url": "https://arxiv.org/pdf/2412.19256v1",
+      "summary": "Traditional smart contracts on blockchains excel at on-chain, deterministic logic. However, they have inherent limitations when dealing with large-scale off-chain data, dynamic multi-step workflows, and scenarios requiring high flexibility or iterative updates. In this paper, we propose the concept of a \"Swarm Contract\" (Swarm), a multi-agent mechanism wherein several digital life forms (DLF) or Sovereign Agents (SA) collectively handle complex tasks in Trusted Execution Environments (TEE). These digital entities are defined as autonomous software agents that own their code, state, and possibly on-chain assets, while operating free from centralized control.   By leveraging a simple multi-signature wallet on-chain, Swarm moves most of the logic off-chain, achieving trust minimization through multi-agent consensus rather than a single monolithic on-chain contract. We illustrate these ideas with a lightweight off-chain auction example - minting and selling 10,000 identical NFTs - to showcase how off-chain coordination can determine a clearing price and finalize distribution, with each step performed collectively by multiple agents in TEE. This approach broadens the scope of trustless and decentralized solutions, potentially benefiting DAO governance, multi-modal data processing, and cross-chain interoperability.",
+      "published": "2024-12-26T15:46:56Z",
+      "comment": "7 pages, 1 figure",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Haowei Yang"
+      ]
+    },
+    {
+      "id": "2412.11063v1",
+      "title": "LAW: Legal Agentic Workflows for Custody and Fund Services Contracts",
+      "pdf_url": "https://arxiv.org/pdf/2412.11063v1",
+      "summary": "Legal contracts in the custody and fund services domain govern critical aspects such as key provider responsibilities, fee schedules, and indemnification rights. However, it is challenging for an off-the-shelf Large Language Model (LLM) to ingest these contracts due to the lengthy unstructured streams of text, limited LLM context windows, and complex legal jargon. To address these challenges, we introduce LAW (Legal Agentic Workflows for Custody and Fund Services Contracts). LAW features a modular design that responds to user queries by orchestrating a suite of domain-specific tools and text agents. Our experiments demonstrate that LAW, by integrating multiple specialized agents and tools, significantly outperforms the baseline. LAW excels particularly in complex tasks such as calculating a contract's termination date, surpassing the baseline by 92.9% points. Furthermore, LAW offers a cost-effective alternative to traditional fine-tuned legal LLMs by leveraging reusable, domain-specific tools.",
+      "published": "2024-12-15T05:40:57Z",
+      "comment": "Accepted at The 31st International Conference on Computational Linguistics (COLING 2025)",
+      "primary_category": "cs.AI",
+      "authors": [
+        "William Watson",
+        "Nicole Cho",
+        "Nishan Srishankar",
+        "Zhen Zeng",
+        "Lucas Cecchi",
+        "Daniel Scott",
+        "Suchetha Siddagangappa",
+        "Rachneet Kaur",
+        "Tucker Balch",
+        "Manuela Veloso"
+      ]
+    },
+    {
+      "id": "2412.06512v1",
+      "title": "The Fusion of Large Language Models and Formal Methods for Trustworthy AI Agents: A Roadmap",
+      "pdf_url": "https://arxiv.org/pdf/2412.06512v1",
+      "summary": "Large Language Models (LLMs) have emerged as a transformative AI paradigm, profoundly influencing daily life through their exceptional language understanding and contextual generation capabilities. Despite their remarkable performance, LLMs face a critical challenge: the propensity to produce unreliable outputs due to the inherent limitations of their learning-based nature. Formal methods (FMs), on the other hand, are a well-established computation paradigm that provides mathematically rigorous techniques for modeling, specifying, and verifying the correctness of systems. FMs have been extensively applied in mission-critical software engineering, embedded systems, and cybersecurity. However, the primary challenge impeding the deployment of FMs in real-world settings lies in their steep learning curves, the absence of user-friendly interfaces, and issues with efficiency and adaptability.   This position paper outlines a roadmap for advancing the next generation of trustworthy AI systems by leveraging the mutual enhancement of LLMs and FMs. First, we illustrate how FMs, including reasoning and certification techniques, can help LLMs generate more reliable and formally certified outputs. Subsequently, we highlight how the advanced learning capabilities and adaptability of LLMs can significantly enhance the usability, efficiency, and scalability of existing FM tools. Finally, we show that unifying these two computation paradigms -- integrating the flexibility and intelligence of LLMs with the rigorous reasoning abilities of FMs -- has transformative potential for the development of trustworthy AI software systems. We acknowledge that this integration has the potential to enhance both the trustworthiness and efficiency of software engineering practices while fostering the development of intelligent FM tools capable of addressing complex yet real-world challenges.",
+      "published": "2024-12-09T14:14:21Z",
+      "comment": "24 pages, 4 figures",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Yedi Zhang",
+        "Yufan Cai",
+        "Xinyue Zuo",
+        "Xiaokun Luan",
+        "Kailong Wang",
+        "Zhe Hou",
+        "Yifan Zhang",
+        "Zhiyuan Wei",
+        "Meng Sun",
+        "Jun Sun",
+        "Jing Sun",
+        "Jin Song Dong"
+      ]
+    },
+    {
+      "id": "2410.16670v1",
+      "title": "CoPS: Empowering LLM Agents with Provable Cross-Task Experience Sharing",
+      "pdf_url": "https://arxiv.org/pdf/2410.16670v1",
+      "summary": "Sequential reasoning in agent systems has been significantly advanced by large language models (LLMs), yet existing approaches face limitations. Reflection-driven reasoning relies solely on knowledge in pretrained models, limiting performance in novel scenarios, while experience-assisted reasoning often depends on external experiences and lacks clear principles for selecting representative experiences. We address these limitations by proposing CoPS (Cross-Task Experience Sharing), a generalizable algorithm that enhances sequential reasoning by cross-task experience sharing and selection. In detail, CoPS leverages agents' experiences on previous tasks, selecting distribution-matched experiences via a provable pessimism-based strategy to maximize utility while minimizing risks from distribution shifts. Extensive experimental results on benchmarks like Alfworld, Webshop, and HotPotQA demonstrate that CoPS consistently outperforms state-of-the-art baselines, with superior sample efficiency suitable for resource-constrained scenarios. Theoretically, we show that the performance of our algorithm depends on both the quality of the pretrained LLM and the matching between the agent's task-dependent trial distribution and that generated by the LLM. Our work bridges the gap between existing sequential reasoning paradigms and validates the effectiveness of leveraging cross-task experiences, shedding light on the potential to improve agents' generalization and adaptability across diverse tasks. Our codes are available at $\\href{https://github.com/uclaml/COPS}{\\text{https://github.com/uclaml/COPS}}$.",
+      "published": "2024-10-22T03:59:53Z",
+      "comment": "25 pages, 5 tables, 3 figures",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Chen Yang",
+        "Chenyang Zhao",
+        "Quanquan Gu",
+        "Dongruo Zhou"
+      ]
+    },
+    {
+      "id": "2410.14209v2",
+      "title": "Agents4PLC: Automating Closed-loop PLC Code Generation and Verification in Industrial Control Systems using LLM-based Agents",
+      "pdf_url": "https://arxiv.org/pdf/2410.14209v2",
+      "summary": "In industrial control systems, the generation and verification of Programmable Logic Controller (PLC) code are critical for ensuring operational efficiency and safety. While Large Language Models (LLMs) have made strides in automated code generation, they often fall short in providing correctness guarantees and specialized support for PLC programming. To address these challenges, this paper introduces Agents4PLC, a novel framework that not only automates PLC code generation but also includes code-level verification through an LLM-based multi-agent system. We first establish a comprehensive benchmark for verifiable PLC code generation area, transitioning from natural language requirements to human-written-verified formal specifications and reference PLC code. We further enhance our `agents' specifically for industrial control systems by incorporating Retrieval-Augmented Generation (RAG), advanced prompt engineering techniques, and Chain-of-Thought strategies. Evaluation against the benchmark demonstrates that Agents4PLC significantly outperforms previous methods, achieving superior results across a series of increasingly rigorous metrics. This research not only addresses the critical challenges in PLC programming but also highlights the potential of our framework to generate verifiable code applicable to real-world industrial applications.",
+      "published": "2024-10-18T06:51:13Z",
+      "comment": "12 pages (references included), 6 figures and 3 tables. New version updated with fixed site and github repo and along with some minor adjustements",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Zihan Liu",
+        "Ruinan Zeng",
+        "Dongxia Wang",
+        "Gengyun Peng",
+        "Jingyi Wang",
+        "Qiang Liu",
+        "Peiyu Liu",
+        "Wenhai Wang"
+      ]
+    },
+    {
+      "id": "2410.09381v2",
+      "title": "LLM-SmartAudit: Advanced Smart Contract Vulnerability Detection",
+      "pdf_url": "https://arxiv.org/pdf/2410.09381v2",
+      "summary": "The immutable nature of blockchain technology, while revolutionary, introduces significant security challenges, particularly in smart contracts. These security issues can lead to substantial financial losses. Current tools and approaches often focus on specific types of vulnerabilities. However, a comprehensive tool capable of detecting a wide range of vulnerabilities with high accuracy is lacking. This paper introduces LLM-SmartAudit, a novel framework leveraging the advanced capabilities of Large Language Models (LLMs) to detect and analyze vulnerabilities in smart contracts. Using a multi-agent conversational approach, LLM-SmartAudit employs a collaborative system with specialized agents to enhance the audit process. To evaluate the effectiveness of LLM-SmartAudit, we compiled two distinct datasets: a labeled dataset for benchmarking against traditional tools and a real-world dataset for assessing practical applications. Experimental results indicate that our solution outperforms all traditional smart contract auditing tools, offering higher accuracy and greater efficiency. Furthermore, our framework can detect complex logic vulnerabilities that traditional tools have previously overlooked. Our findings demonstrate that leveraging LLM agents provides a highly effective method for automated smart contract auditing.",
+      "published": "2024-10-12T06:24:21Z",
+      "comment": "14 pages, 5 figures, conference",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Zhiyuan Wei",
+        "Jing Sun",
+        "Zijiang Zhang",
+        "Xianhao Zhang",
+        "Meng Li",
+        "Zhe Hou"
+      ]
+    },
+    {
+      "id": "2410.02644v4",
+      "title": "Agent Security Bench (ASB): Formalizing and Benchmarking Attacks and Defenses in LLM-based Agents",
+      "pdf_url": "https://arxiv.org/pdf/2410.02644v4",
+      "summary": "Although LLM-based agents, powered by Large Language Models (LLMs), can use external tools and memory mechanisms to solve complex real-world tasks, they may also introduce critical security vulnerabilities. However, the existing literature does not comprehensively evaluate attacks and defenses against LLM-based agents. To address this, we introduce Agent Security Bench (ASB), a comprehensive framework designed to formalize, benchmark, and evaluate the attacks and defenses of LLM-based agents, including 10 scenarios (e.g., e-commerce, autonomous driving, finance), 10 agents targeting the scenarios, over 400 tools, 27 different types of attack/defense methods, and 7 evaluation metrics. Based on ASB, we benchmark 10 prompt injection attacks, a memory poisoning attack, a novel Plan-of-Thought backdoor attack, 4 mixed attacks, and 11 corresponding defenses across 13 LLM backbones. Our benchmark results reveal critical vulnerabilities in different stages of agent operation, including system prompt, user prompt handling, tool usage, and memory retrieval, with the highest average attack success rate of 84.30\\%, but limited effectiveness shown in current defenses, unveiling important works to be done in terms of agent security for the community. We also introduce a new metric to evaluate the agents' capability to balance utility and security. Our code can be found at https://github.com/agiresearch/ASB.",
+      "published": "2024-10-03T16:30:47Z",
+      "comment": "Accepted by ICLR 2025",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Hanrong Zhang",
+        "Jingyuan Huang",
+        "Kai Mei",
+        "Yifei Yao",
+        "Zhenting Wang",
+        "Chenlu Zhan",
+        "Hongwei Wang",
+        "Yongfeng Zhang"
+      ]
+    },
+    {
+      "id": "2409.19478v1",
+      "title": "RTL2M$μ$PATH: Multi-$μ$PATH Synthesis with Applications to Hardware Security Verification",
+      "pdf_url": "https://arxiv.org/pdf/2409.19478v1",
+      "summary": "The Check tools automate formal memory consistency model and security verification of processors by analyzing abstract models of microarchitectures, called $μ$SPEC models. Despite the efficacy of this approach, a verification gap between $μ$SPEC models, which must be manually written, and RTL limits the Check tools' broad adoption. Our prior work, called RTL2$μ$SPEC, narrows this gap by automatically synthesizing formally verified $μ$SPEC models from SystemVerilog implementations of simple processors. But, RTL2$μ$SPEC assumes input designs where an instruction (e.g., a load) cannot exhibit more than one microarchitectural execution path ($μ$PATH, e.g., a cache hit or miss path) -- its single-execution-path assumption.   In this paper, we first propose an automated approach and tool, called RTL2M$μ$PATH, that resolves RTL2$μ$SPEC's single-execution-path assumption. Given a SystemVerilog processor design, instruction encodings, and modest design metadata, RTL2M$μ$PATH finds a complete set of formally verified $μ$PATHs for each instruction. Next, we make an important observation: an instruction that can exhibit more than one $μ$PATH strongly indicates the presence of a microarchitectural side channel in the input design. Based on this observation, we then propose an automated approach and tool, called SynthLC, that extends RTL2M$μ$PATH with a symbolic information flow analysis to support synthesizing a variety of formally verified leakage contracts from SystemVerilog processor designs. Leakage contracts are foundational to state-of-the-art defenses against hardware side-channel attacks. SynthLC is the first automated methodology for formally verifying hardware adherence to them.",
+      "published": "2024-09-28T23:01:48Z",
+      "comment": "Authors' version; to appear in the Proceedings of the 57th Annual IEEE/ACM International Symposium on Microarchitecture 57th (MICRO 2024)",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Yao Hsiao",
+        "Nikos Nikoleris",
+        "Artem Khyzha",
+        "Dominic P. Mulligan",
+        "Gustavo Petri",
+        "Christopher W. Fletcher",
+        "Caroline Trippel"
+      ]
+    },
+    {
+      "id": "2409.14867v1",
+      "title": "A novel agent with formal goal-reaching guarantees: an experimental study with a mobile robot",
+      "pdf_url": "https://arxiv.org/pdf/2409.14867v1",
+      "summary": "Reinforcement Learning (RL) has been shown to be effective and convenient for a number of tasks in robotics. However, it requires the exploration of a sufficiently large number of state-action pairs, many of which may be unsafe or unimportant. For instance, online model-free learning can be hazardous and inefficient in the absence of guarantees that a certain set of desired states will be reached during an episode. An increasingly common approach to address safety involves the addition of a shielding system that constrains the RL actions to a safe set of actions. In turn, a difficulty for such frameworks is how to effectively couple RL with the shielding system to make sure the exploration is not excessively restricted. This work presents a novel safe model-free RL agent called Critic As Lyapunov Function (CALF) and showcases how CALF can be used to improve upon control baselines in robotics in an efficient and convenient fashion while ensuring guarantees of stable goal reaching. The latter is a crucial part of safety, as seen generally. With CALF all state-action pairs remain explorable and yet reaching of desired goal states is formally guaranteed. Formal analysis is provided that shows the goal stabilization-ensuring properties of CALF and a set of real-world and numerical experiments with a non-holonomic wheeled mobile robot (WMR) TurtleBot3 Burger confirmed the superiority of CALF over such a well-established RL agent as proximal policy optimization (PPO), and a modified version of SARSA in a few-episode setting in terms of attained total cost.",
+      "published": "2024-09-23T10:04:28Z",
+      "primary_category": "cs.RO",
+      "authors": [
+        "Grigory Yaremenko",
+        "Dmitrii Dobriborsci",
+        "Roman Zashchitin",
+        "Ruben Contreras Maestre",
+        "Ngoc Quoc Huy Hoang",
+        "Pavel Osinenko"
+      ]
+    },
+    {
+      "id": "2409.09271v1",
+      "title": "Python Symbolic Execution with LLM-powered Code Generation",
+      "pdf_url": "https://arxiv.org/pdf/2409.09271v1",
+      "summary": "Symbolic execution is a key technology in software testing, which generates test cases by collecting symbolic path constraints and then solving constraints with SMT solvers. Symbolic execution has been proven helpful in generating high-coverage test cases, but its limitations, e.g., the difficulties in solving path constraints, prevent it from broader usage in software testing. Moreover, symbolic execution has encountered many difficulties when applied to dynamically typed languages like Python, because it is extremely challenging to translate the flexible Python grammar into rigid solvers.   To overcome the main challenges of applying symbolic execution in Python, we proposed an LLM-empowered agent, LLM-Sym, that automatically calls an SMT solver, Z3, to solve execution path constraints. Based on an introductory-level symbolic execution engine, our LLM agent can extend it to supporting programs with complex data type `list'. The core contribution of LLM-Sym is translating complex Python path constraints into Z3 code. To enable accurate path-to-Z3 translation, we design a multiple-step code generation pipeline including type inference, retrieval and self-refine. Our experiments demonstrate that LLM-Sym is capable of solving path constraints on Leetcode problems with complicated control flows and list data structures, which is impossible for the backbone symbolic execution engine. Our approach paves the way for the combination of the generation ability of LLMs with the reasoning ability of symbolic solvers, and opens up new opportunities in LLM-augmented test case generation.",
+      "published": "2024-09-14T02:43:20Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Wenhan Wang",
+        "Kaibo Liu",
+        "An Ran Chen",
+        "Ge Li",
+        "Zhi Jin",
+        "Gang Huang",
+        "Lei Ma"
+      ]
+    },
+    {
+      "id": "2408.00147v1",
+      "title": "Formal Ethical Obligations in Reinforcement Learning Agents: Verification and Policy Updates",
+      "pdf_url": "https://arxiv.org/pdf/2408.00147v1",
+      "summary": "When designing agents for operation in uncertain environments, designers need tools to automatically reason about what agents ought to do, how that conflicts with what is actually happening, and how a policy might be modified to remove the conflict. These obligations include ethical and social obligations, permissions and prohibitions, which constrain how the agent achieves its mission and executes its policy. We propose a new deontic logic, Expected Act Utilitarian deontic logic, for enabling this reasoning at design time: for specifying and verifying the agent's strategic obligations, then modifying its policy from a reference policy to meet those obligations. Unlike approaches that work at the reward level, working at the logical level increases the transparency of the trade-offs. We introduce two algorithms: one for model-checking whether an RL agent has the right strategic obligations, and one for modifying a reference decision policy to make it meet obligations expressed in our logic. We illustrate our algorithms on DAC-MDPs which accurately abstract neural decision policies, and on toy gridworld environments.",
+      "published": "2024-07-31T20:21:15Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Colin Shea-Blymyer",
+        "Houssam Abbas"
+      ]
+    },
+    {
+      "id": "2407.03472v1",
+      "title": "ESBMC-Python: A Bounded Model Checker for Python Programs",
+      "pdf_url": "https://arxiv.org/pdf/2407.03472v1",
+      "summary": "This paper introduces a tool for verifying Python programs, which, using type annotation and front-end processing, can harness the capabilities of a bounded model-checking (BMC) pipeline. It transforms an input program into an abstract syntax tree to infer and add type information. Then, it translates Python expressions and statements into an intermediate representation. Finally, it converts this description into formulae evaluated with satisfiability modulo theories (SMT) solvers. The proposed approach was realized with the efficient SMT-based bounded model checker (ESBMC), which resulted in a tool called ESBMC-Python, the first BMC-based Python-code verifier. Experimental results, with a test suite specifically developed for this purpose, showed its effectiveness, where successful and failed tests were correctly evaluated. Moreover, it found a real problem in the Ethereum Consensus Specification.",
+      "published": "2024-07-03T19:38:14Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Bruno Farias",
+        "Rafael Menezes",
+        "Eddie B. de Lima Filho",
+        "Youcheng Sun",
+        "Lucas C. Cordeiro"
+      ]
+    },
+    {
+      "id": "2406.14373v4",
+      "title": "Artificial Leviathan: Exploring Social Evolution of LLM Agents Through the Lens of Hobbesian Social Contract Theory",
+      "pdf_url": "https://arxiv.org/pdf/2406.14373v4",
+      "summary": "The emergence of Large Language Models (LLMs) and advancements in Artificial Intelligence (AI) offer an opportunity for computational social science research at scale. Building upon prior explorations of LLM agent design, our work introduces a simulated agent society where complex social relationships dynamically form and evolve over time. Agents are imbued with psychological drives and placed in a sandbox survival environment. We conduct an evaluation of the agent society through the lens of Thomas Hobbes's seminal Social Contract Theory (SCT). We analyze whether, as the theory postulates, agents seek to escape a brutish \"state of nature\" by surrendering rights to an absolute sovereign in exchange for order and security. Our experiments unveil an alignment: Initially, agents engage in unrestrained conflict, mirroring Hobbes's depiction of the state of nature. However, as the simulation progresses, social contracts emerge, leading to the authorization of an absolute sovereign and the establishment of a peaceful commonwealth founded on mutual cooperation. This congruence between our LLM agent society's evolutionary trajectory and Hobbes's theoretical account indicates LLMs' capability to model intricate social dynamics and potentially replicate forces that shape human societies. By enabling such insights into group behavior and emergent societal phenomena, LLM-driven multi-agent simulations, while unable to simulate all the nuances of human behavior, may hold potential for advancing our understanding of social structures, group dynamics, and complex human systems.",
+      "published": "2024-06-20T14:42:58Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Gordon Dai",
+        "Weijia Zhang",
+        "Jinhan Li",
+        "Siqi Yang",
+        "Chidera Onochie lbe",
+        "Srihas Rao",
+        "Arthur Caetano",
+        "Misha Sra"
+      ]
+    },
+    {
+      "id": "2405.16205v1",
+      "title": "GeneAgent: Self-verification Language Agent for Gene Set Knowledge Discovery using Domain Databases",
+      "pdf_url": "https://arxiv.org/pdf/2405.16205v1",
+      "summary": "Gene set knowledge discovery is essential for advancing human functional genomics. Recent studies have shown promising performance by harnessing the power of Large Language Models (LLMs) on this task. Nonetheless, their results are subject to several limitations common in LLMs such as hallucinations. In response, we present GeneAgent, a first-of-its-kind language agent featuring self-verification capability. It autonomously interacts with various biological databases and leverages relevant domain knowledge to improve accuracy and reduce hallucination occurrences. Benchmarking on 1,106 gene sets from different sources, GeneAgent consistently outperforms standard GPT-4 by a significant margin. Moreover, a detailed manual review confirms the effectiveness of the self-verification module in minimizing hallucinations and generating more reliable analytical narratives. To demonstrate its practical utility, we apply GeneAgent to seven novel gene sets derived from mouse B2905 melanoma cell lines, with expert evaluations showing that GeneAgent offers novel insights into gene functions and subsequently expedites knowledge discovery.",
+      "published": "2024-05-25T12:35:15Z",
+      "comment": "30 pages with 10 figures and/or tables",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Zhizheng Wang",
+        "Qiao Jin",
+        "Chih-Hsuan Wei",
+        "Shubo Tian",
+        "Po-Ting Lai",
+        "Qingqing Zhu",
+        "Chi-Ping Day",
+        "Christina Ross",
+        "Zhiyong Lu"
+      ]
+    },
+    {
+      "id": "2405.15414v1",
+      "title": "Luban: Building Open-Ended Creative Agents via Autonomous Embodied Verification",
+      "pdf_url": "https://arxiv.org/pdf/2405.15414v1",
+      "summary": "Building open agents has always been the ultimate goal in AI research, and creative agents are the more enticing. Existing LLM agents excel at long-horizon tasks with well-defined goals (e.g., `mine diamonds' in Minecraft). However, they encounter difficulties on creative tasks with open goals and abstract criteria due to the inability to bridge the gap between them, thus lacking feedback for self-improvement in solving the task. In this work, we introduce autonomous embodied verification techniques for agents to fill the gap, laying the groundwork for creative tasks. Specifically, we propose the Luban agent target creative building tasks in Minecraft, which equips with two-level autonomous embodied verification inspired by human design practices: (1) visual verification of 3D structural speculates, which comes from agent synthesized CAD modeling programs; (2) pragmatic verification of the creation by generating and verifying environment-relevant functionality programs based on the abstract criteria. Extensive multi-dimensional human studies and Elo ratings show that the Luban completes diverse creative building tasks in our proposed benchmark and outperforms other baselines ($33\\%$ to $100\\%$) in both visualization and pragmatism. Additional demos on the real-world robotic arm show the creation potential of the Luban in the physical world.",
+      "published": "2024-05-24T10:25:59Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Yuxuan Guo",
+        "Shaohui Peng",
+        "Jiaming Guo",
+        "Di Huang",
+        "Xishan Zhang",
+        "Rui Zhang",
+        "Yifan Hao",
+        "Ling Li",
+        "Zikang Tian",
+        "Mingju Gao",
+        "Yutai Li",
+        "Yiming Gan",
+        "Shuai Liang",
+        "Zihao Zhang",
+        "Zidong Du",
+        "Qi Guo",
+        "Xing Hu",
+        "Yunji Chen"
+      ]
+    },
+    {
+      "id": "2405.02580v2",
+      "title": "PropertyGPT: LLM-driven Formal Verification of Smart Contracts through Retrieval-Augmented Property Generation",
+      "pdf_url": "https://arxiv.org/pdf/2405.02580v2",
+      "summary": "With recent advances in large language models (LLMs), this paper explores the potential of leveraging state-of-the-art LLMs,such as GPT-4, to transfer existing human-written properties (e.g.,those from Certora auditing reports) and automatically generate customized properties for unknown code. To this end, we embed existing properties into a vector database and retrieve a reference property for LLM-based in-context learning to generate a new property for a given code. While this basic process is relatively straightforward, ensuring that the generated properties are (i) compilable, (ii) appropriate, and (iii) verifiable presents challenges. To address (i), we use the compilation and static analysis feedback as an external oracle to guide LLMs in iteratively revising the generated properties. For (ii), we consider multiple dimensions of similarity to rank the properties and employ a weighted algorithm to identify the top-K properties as the final result. For (iii), we design a dedicated prover to formally verify the correctness of the generated properties. We have implemented these strategies into a novel LLM-based property generation tool called PropertyGPT. Our experiments show that PropertyGPT can generate comprehensive and high-quality properties, achieving an 80% recall compared to the ground truth. It successfully detected 26 CVEs/attack incidents out of 37 tested and also uncovered 12 zero-day vulnerabilities, leading to $8,256 in bug bounty rewards.",
+      "published": "2024-05-04T06:28:27Z",
+      "comment": "Accepted by NDSS Symposium 2025. Please cite the conference version of this paper, e.g., \"Ye Liu, Yue Xue, Daoyuan Wu, Yuqiang Sun, Yi Li, Miaolei Shi, Yang Liu. PropertyGPT: LLM-driven Formal Verification of Smart Contracts through Retrieval-Augmented Property Generation. In 32nd Annual Network and Distributed System Security Symposium (NDSS 2025).\"",
+      "primary_category": "cs.SE",
+      "doi": "10.14722/ndss.2025.241357",
+      "authors": [
+        "Ye Liu",
+        "Yue Xue",
+        "Daoyuan Wu",
+        "Yuqiang Sun",
+        "Yi Li",
+        "Miaolei Shi",
+        "Yang Liu"
+      ]
+    },
+    {
+      "id": "2403.16073v3",
+      "title": "Combining Fine-Tuning and LLM-based Agents for Intuitive Smart Contract Auditing with Justifications",
+      "pdf_url": "https://arxiv.org/pdf/2403.16073v3",
+      "summary": "Smart contracts are decentralized applications built atop blockchains like Ethereum. Recent research has shown that large language models (LLMs) have potential in auditing smart contracts, but the state-of-the-art indicates that even GPT-4 can achieve only 30% precision (when both decision and justification are correct). This is likely because off-the-shelf LLMs were primarily pre-trained on a general text/code corpus and not fine-tuned on the specific domain of Solidity smart contract auditing.   In this paper, we propose iAudit, a general framework that combines fine-tuning and LLM-based agents for intuitive smart contract auditing with justifications. Specifically, iAudit is inspired by the observation that expert human auditors first perceive what could be wrong and then perform a detailed analysis of the code to identify the cause. As such, iAudit employs a two-stage fine-tuning approach: it first tunes a Detector model to make decisions and then tunes a Reasoner model to generate causes of vulnerabilities. However, fine-tuning alone faces challenges in accurately identifying the optimal cause of a vulnerability. Therefore, we introduce two LLM-based agents, the Ranker and Critic, to iteratively select and debate the most suitable cause of vulnerability based on the output of the fine-tuned Reasoner model. To evaluate iAudit, we collected a balanced dataset with 1,734 positive and 1,810 negative samples to fine-tune iAudit. We then compared it with traditional fine-tuned models (CodeBERT, GraphCodeBERT, CodeT5, and UnixCoder) as well as prompt learning-based LLMs (GPT4, GPT-3.5, and CodeLlama-13b/34b). On a dataset of 263 real smart contract vulnerabilities, iAudit achieves an F1 score of 91.21% and an accuracy of 91.11%. The causes generated by iAudit achieved a consistency of about 38% compared to the ground truth causes.",
+      "published": "2024-03-24T09:26:53Z",
+      "comment": "Accepted for the 47th International Conference on Software Engineering (ICSE 2025)",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Wei Ma",
+        "Daoyuan Wu",
+        "Yuqiang Sun",
+        "Tianwen Wang",
+        "Shangqing Liu",
+        "Jian Zhang",
+        "Yue Xue",
+        "Yang Liu"
+      ]
+    },
+    {
+      "id": "2403.02170v3",
+      "title": "VITAMIN: A Compositional Framework for Model Checking of Multi-Agent Systems",
+      "pdf_url": "https://arxiv.org/pdf/2403.02170v3",
+      "summary": "The verification of Multi-Agent Systems (MAS) poses a significant challenge. Various approaches and methodologies exist to address this challenge; however, tools that support them are not always readily available. Even when such tools are accessible, they tend to be hard-coded, lacking in compositionality, and challenging to use due to a steep learning curve. In this paper, we introduce a methodology designed for the formal verification of MAS in a modular and versatile manner, along with an initial prototype, that we named VITAMIN. Unlike existing verification methodologies and frameworks for MAS, VITAMIN is constructed for easy extension to accommodate various logics (for specifying the properties to verify) and models (for determining on what to verify such properties).",
+      "published": "2024-03-04T16:16:30Z",
+      "primary_category": "cs.MA",
+      "doi": "10.5220/0013349600003890",
+      "authors": [
+        "Angelo Ferrando",
+        "Vadim Malvone"
+      ]
+    },
+    {
+      "id": "2402.00798v4",
+      "title": "Formal-LLM: Integrating Formal Language and Natural Language for Controllable LLM-based Agents",
+      "pdf_url": "https://arxiv.org/pdf/2402.00798v4",
+      "summary": "Recent advancements on Large Language Models (LLMs) enable AI Agents to automatically generate and execute multi-step plans to solve complex tasks. However, since LLM's content generation process is hardly controllable, current LLM-based agents frequently generate invalid or non-executable plans, which jeopardizes the performance of the generated plans and corrupts users' trust in LLM-based agents. In response, this paper proposes a novel \"Formal-LLM\" framework for LLM-based agents by integrating the expressiveness of natural language and the precision of formal language. Specifically, the framework allows agent developers to express their requirements or constraints for the planning process as an automaton. A stack-based LLM plan generation process is then conducted under the supervision of the automaton to ensure that the generated plan satisfies the constraints, making the planning process controllable. We conduct experiments on both benchmark tasks and practical real-life tasks, and our framework achieves over 50% overall performance increase, which validates the feasibility and effectiveness of employing Formal-LLM to guide the plan generation of agents, preventing the agents from generating invalid and unsuccessful plans. Further, more controllable LLM-based agents can facilitate the broader utilization of LLM in application scenarios where high validity of planning is essential. The source code of this work is available at https://github.com/agiresearch/Formal-LLM.",
+      "published": "2024-02-01T17:30:50Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Zelong Li",
+        "Wenyue Hua",
+        "Hao Wang",
+        "He Zhu",
+        "Yongfeng Zhang"
+      ]
+    },
+    {
+      "id": "2401.16198v1",
+      "title": "Contracting with a Learning Agent",
+      "pdf_url": "https://arxiv.org/pdf/2401.16198v1",
+      "summary": "Many real-life contractual relations differ completely from the clean, static model at the heart of principal-agent theory. Typically, they involve repeated strategic interactions of the principal and agent, taking place under uncertainty and over time. While appealing in theory, players seldom use complex dynamic strategies in practice, often preferring to circumvent complexity and approach uncertainty through learning. We initiate the study of repeated contracts with a learning agent, focusing on agents who achieve no-regret outcomes.   Optimizing against a no-regret agent is a known open problem in general games; we achieve an optimal solution to this problem for a canonical contract setting, in which the agent's choice among multiple actions leads to success/failure. The solution has a surprisingly simple structure: for some $α> 0$, initially offer the agent a linear contract with scalar $α$, then switch to offering a linear contract with scalar $0$. This switch causes the agent to ``free-fall'' through their action space and during this time provides the principal with non-zero reward at zero cost. Despite apparent exploitation of the agent, this dynamic contract can leave \\emph{both} players better off compared to the best static contract. Our results generalize beyond success/failure, to arbitrary non-linear contracts which the principal rescales dynamically.   Finally, we quantify the dependence of our results on knowledge of the time horizon, and are the first to address this consideration in the study of strategizing against learning agents.",
+      "published": "2024-01-29T14:53:22Z",
+      "primary_category": "cs.GT",
+      "authors": [
+        "Guru Guruganesh",
+        "Yoav Kolumbus",
+        "Jon Schneider",
+        "Inbal Talgam-Cohen",
+        "Emmanouil-Vasileios Vlatakis-Gkaragkounis",
+        "Joshua R. Wang",
+        "S. Matthew Weinberg"
+      ]
+    },
+    {
+      "id": "2310.08535v3",
+      "title": "Formally Specifying the High-Level Behavior of LLM-Based Agents",
+      "pdf_url": "https://arxiv.org/pdf/2310.08535v3",
+      "summary": "Autonomous, goal-driven agents powered by LLMs have recently emerged as promising tools for solving challenging problems without the need for task-specific finetuned models that can be expensive to procure. Currently, the design and implementation of such agents is ad hoc, as the wide variety of tasks that LLM-based agents may be applied to naturally means there can be no one-size-fits-all approach to agent design. In this work we aim to alleviate the difficulty of designing and implementing new agents by proposing a minimalistic generation framework that simplifies the process of building agents. The framework we introduce allows the user to define desired agent behaviors in a high-level, declarative specification that is then used to construct a decoding monitor which guarantees the LLM will produce an output exhibiting the desired behavior. Our declarative approach, in which the behavior is described without concern for how it should be implemented or enforced, enables rapid design, implementation, and experimentation with different LLM-based agents. We demonstrate how the proposed framework can be used to implement recent LLM-based agents (e.g., ReACT), and show how the flexibility of our approach can be leveraged to define a new agent with more complex behavior, the Plan-Act-Summarize-Solve (PASS) agent. Lastly, we demonstrate that our method outperforms other agents on multiple popular reasoning-centric question-answering benchmarks.",
+      "published": "2023-10-12T17:24:15Z",
+      "comment": "Preprint under review",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Maxwell Crouse",
+        "Ibrahim Abdelaziz",
+        "Ramon Astudillo",
+        "Kinjal Basu",
+        "Soham Dan",
+        "Sadhana Kumaravel",
+        "Achille Fokoue",
+        "Pavan Kapanipathi",
+        "Salim Roukos",
+        "Luis Lastras"
+      ]
+    },
+    {
+      "id": "2310.04353v5",
+      "title": "An In-Context Learning Agent for Formal Theorem-Proving",
+      "pdf_url": "https://arxiv.org/pdf/2310.04353v5",
+      "summary": "We present an in-context learning agent for formal theorem-proving in environments like Lean and Coq. Current state-of-the-art models for the problem are finetuned on environment-specific proof data. By contrast, our approach, called COPRA, repeatedly asks a high-capacity, general-purpose large language model (GPT-4) to propose tactic applications from within a stateful backtracking search. Proposed tactics are executed in the underlying proof environment. Feedback from the execution is used to build the prompt for the next model query, along with selected information from the search history and lemmas retrieved from an external database. We evaluate our implementation of COPRA on the miniF2F benchmark for Lean and a set of Coq tasks from the CompCert project. On these benchmarks, COPRA significantly outperforms few-shot invocations of GPT-4. It also compares favorably against finetuning-based approaches, outperforming ReProver, a state-of-the-art finetuned approach for Lean, in terms of the pass@1 metric. Our code and data are available at https://github.com/trishullab/copra.",
+      "published": "2023-10-06T16:21:22Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Amitayush Thakur",
+        "George Tsoukalas",
+        "Yeming Wen",
+        "Jimmy Xin",
+        "Swarat Chaudhuri"
+      ]
+    },
+    {
+      "id": "2309.17382v3",
+      "title": "Reason for Future, Act for Now: A Principled Framework for Autonomous LLM Agents with Provable Sample Efficiency",
+      "pdf_url": "https://arxiv.org/pdf/2309.17382v3",
+      "summary": "Large language models (LLMs) demonstrate impressive reasoning abilities, but translating reasoning into actions in the real world remains challenging. In particular, it remains unclear how to complete a given task provably within a minimum number of interactions with the external environment, e.g., through an internal mechanism of reasoning. To this end, we propose a principled framework with provable regret guarantees to orchestrate reasoning and acting, which we call \"reason for future, act for now\" (\\texttt{RAFA}). Specifically, we design a prompt template for reasoning that learns from the memory buffer and plans a future trajectory over a long horizon (\"reason for future\"). At each step, the LLM agent takes the initial action of the planned trajectory (\"act for now\"), stores the collected feedback in the memory buffer, and reinvokes the reasoning routine to replan the future trajectory from the new state.   The key idea is to cast reasoning in LLMs as learning and planning in Bayesian adaptive Markov decision processes (MDPs). Correspondingly, we prompt LLMs to form an updated posterior of the unknown environment from the memory buffer (learning) and generate an optimal trajectory for multiple future steps that maximizes a value function (planning). The learning and planning subroutines are performed in an \"in-context\" manner to emulate the actor-critic update for MDPs. Our theoretical analysis proves that the novel combination of long-term reasoning and short-term acting achieves a $\\sqrt{T}$ regret. Here, $T$ denotes the number of online interactions. In particular, the regret bound highlights an intriguing interplay between the prior knowledge obtained through pretraining and the uncertainty reduction achieved by reasoning and acting. Our empirical validation shows that it outperforms various existing frameworks and achieves nearly perfect scores on a few benchmarks.",
+      "published": "2023-09-29T16:36:39Z",
+      "comment": "Accepted by International Conference on Machine Learning (ICML) 2024",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Zhihan Liu",
+        "Hao Hu",
+        "Shenao Zhang",
+        "Hongyi Guo",
+        "Shuqi Ke",
+        "Boyi Liu",
+        "Zhaoran Wang"
+      ]
+    },
+    {
+      "id": "2309.06604v2",
+      "title": "Hybrid Algorithm Selection and Hyperparameter Tuning on Distributed Machine Learning Resources: A Hierarchical Agent-based Approach",
+      "pdf_url": "https://arxiv.org/pdf/2309.06604v2",
+      "summary": "Algorithm selection and hyperparameter tuning are critical steps in both academic and applied machine learning. On the other hand, these steps are becoming ever increasingly delicate due to the extensive rise in the number, diversity, and distributedness of machine learning resources. Multi-agent systems, when applied to the design of machine learning platforms, bring about several distinctive characteristics such as scalability, flexibility, and robustness, just to name a few. This paper proposes a fully automatic and collaborative agent-based mechanism for selecting distributedly organized machine learning algorithms and simultaneously tuning their hyperparameters. Our method builds upon an existing agent-based hierarchical machine-learning platform and augments its query structure to support the aforementioned functionalities without being limited to specific learning, selection, and tuning mechanisms. We have conducted theoretical assessments, formal verification, and analytical study to demonstrate the correctness, resource utilization, and computational efficiency of our technique. According to the results, our solution is totally correct and exhibits linear time and space complexity in relation to the size of available resources. To provide concrete examples of how the proposed methodologies can effectively adapt and perform across a range of algorithmic options and datasets, we have also conducted a series of experiments using a system comprised of 24 algorithms and 9 datasets.",
+      "published": "2023-09-12T21:07:23Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Ahmad Esmaeili",
+        "Julia T. Rayz",
+        "Eric T. Matson"
+      ]
+    },
+    {
+      "id": "2309.05264v1",
+      "title": "Enabling Runtime Verification of Causal Discovery Algorithms with Automated Conditional Independence Reasoning (Extended Version)",
+      "pdf_url": "https://arxiv.org/pdf/2309.05264v1",
+      "summary": "Causal discovery is a powerful technique for identifying causal relationships among variables in data. It has been widely used in various applications in software engineering. Causal discovery extensively involves conditional independence (CI) tests. Hence, its output quality highly depends on the performance of CI tests, which can often be unreliable in practice. Moreover, privacy concerns arise when excessive CI tests are performed.   Despite the distinct nature between unreliable and excessive CI tests, this paper identifies a unified and principled approach to addressing both of them. Generally, CI statements, the outputs of CI tests, adhere to Pearl's axioms, which are a set of well-established integrity constraints on conditional independence. Hence, we can either detect erroneous CI statements if they violate Pearl's axioms or prune excessive CI statements if they are logically entailed by Pearl's axioms. Holistically, both problems boil down to reasoning about the consistency of CI statements under Pearl's axioms (referred to as CIR problem).   We propose a runtime verification tool called CICheck, designed to harden causal discovery algorithms from reliability and privacy perspectives. CICheck employs a sound and decidable encoding scheme that translates CIR into SMT problems. To solve the CIR problem efficiently, CICheck introduces a four-stage decision procedure with three lightweight optimizations that actively prove or refute consistency, and only resort to costly SMT-based reasoning when necessary. Based on the decision procedure to CIR, CICheck includes two variants: ED-CICheck and ED-CICheck, which detect erroneous CI tests (to enhance reliability) and prune excessive CI tests (to enhance privacy), respectively. [abridged due to length limit]",
+      "published": "2023-09-11T06:39:45Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Pingchuan Ma",
+        "Zhenlan Ji",
+        "Peisen Yao",
+        "Shuai Wang",
+        "Kui Ren"
+      ]
+    },
+    {
+      "id": "2308.02829v1",
+      "title": "Multi-Agent Verification and Control with Probabilistic Model Checking",
+      "pdf_url": "https://arxiv.org/pdf/2308.02829v1",
+      "summary": "Probabilistic model checking is a technique for formal automated reasoning about software or hardware systems that operate in the context of uncertainty or stochasticity. It builds upon ideas and techniques from a diverse range of fields, from logic, automata and graph theory, to optimisation, numerical methods and control. In recent years, probabilistic model checking has also been extended to integrate ideas from game theory, notably using models such as stochastic games and solution concepts such as equilibria, to formally verify the interaction of multiple rational agents with distinct objectives. This provides a means to reason flexibly about agents acting in either an adversarial or a collaborative fashion, and opens up opportunities to tackle new problems within, for example, artificial intelligence, robotics and autonomous systems. In this paper, we summarise some of the advances in this area, and highlight applications for which they have already been used. We discuss how the strengths of probabilistic model checking apply, or have the potential to apply, to the multi-agent setting and outline some of the key challenges required to make further progress in this field.",
+      "published": "2023-08-05T09:31:32Z",
+      "primary_category": "cs.LO",
+      "authors": [
+        "David Parker"
+      ]
+    },
+    {
+      "id": "2307.06758v1",
+      "title": "Layered controller synthesis for dynamic multi-agent systems",
+      "pdf_url": "https://arxiv.org/pdf/2307.06758v1",
+      "summary": "In this paper we present a layered approach for multi-agent control problem, decomposed into three stages, each building upon the results of the previous one. First, a high-level plan for a coarse abstraction of the system is computed, relying on parametric timed automata augmented with stopwatches as they allow to efficiently model simplified dynamics of such systems. In the second stage, the high-level plan, based on SMT-formulation, mainly handles the combinatorial aspects of the problem, provides a more dynamically accurate solution. These stages are collectively referred to as the SWA-SMT solver. They are correct by construction but lack a crucial feature: they cannot be executed in real time. To overcome this, we use SWA-SMT solutions as the initial training dataset for our last stage, which aims at obtaining a neural network control policy. We use reinforcement learning to train the policy, and show that the initial dataset is crucial for the overall success of the method.",
+      "published": "2023-07-13T13:56:27Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Emily Clement",
+        "Nicolas Perrin-Gilbert",
+        "Philipp Schlehuber-Caissier"
+      ]
+    },
+    {
+      "id": "2307.03697v1",
+      "title": "Specification, Validation and Verification of Social, Legal, Ethical, Empathetic and Cultural Requirements for Autonomous Agents",
+      "pdf_url": "https://arxiv.org/pdf/2307.03697v1",
+      "summary": "Autonomous agents are increasingly being proposed for use in healthcare, assistive care, education, and other applications governed by complex human-centric norms. To ensure compliance with these norms, the rules they induce need to be unambiguously defined, checked for consistency, and used to verify the agent. In this paper, we introduce a framework for formal specification, validation and verification of social, legal, ethical, empathetic and cultural (SLEEC) rules for autonomous agents. Our framework comprises: (i) a language for specifying SLEEC rules and rule defeaters (that is, circumstances in which a rule does not apply or an alternative form of the rule is required); (ii) a formal semantics (defined in the process algebra tock-CSP) for the language; and (iii) methods for detecting conflicts and redundancy within a set of rules, and for verifying the compliance of an autonomous agent with such rules. We show the applicability of our framework for two autonomous agents from different domains: a firefighter UAV, and an assistive-dressing robot.",
+      "published": "2023-07-07T16:13:43Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Sinem Getir Yaman",
+        "Ana Cavalcanti",
+        "Radu Calinescu",
+        "Colin Paterson",
+        "Pedro Ribeiro",
+        "Beverley Townsend"
+      ]
+    },
+    {
+      "id": "2306.00212v1",
+      "title": "Provably Efficient Generalized Lagrangian Policy Optimization for Safe Multi-Agent Reinforcement Learning",
+      "pdf_url": "https://arxiv.org/pdf/2306.00212v1",
+      "summary": "We examine online safe multi-agent reinforcement learning using constrained Markov games in which agents compete by maximizing their expected total rewards under a constraint on expected total utilities. Our focus is confined to an episodic two-player zero-sum constrained Markov game with independent transition functions that are unknown to agents, adversarial reward functions, and stochastic utility functions. For such a Markov game, we employ an approach based on the occupancy measure to formulate it as an online constrained saddle-point problem with an explicit constraint. We extend the Lagrange multiplier method in constrained optimization to handle the constraint by creating a generalized Lagrangian with minimax decision primal variables and a dual variable. Next, we develop an upper confidence reinforcement learning algorithm to solve this Lagrangian problem while balancing exploration and exploitation. Our algorithm updates the minimax decision primal variables via online mirror descent and the dual variable via projected gradient step and we prove that it enjoys sublinear rate $ O((|X|+|Y|) L \\sqrt{T(|A|+|B|)}))$ for both regret and constraint violation after playing $T$ episodes of the game. Here, $L$ is the horizon of each episode, $(|X|,|A|)$ and $(|Y|,|B|)$ are the state/action space sizes of the min-player and the max-player, respectively. To the best of our knowledge, we provide the first provably efficient online safe reinforcement learning algorithm in constrained Markov games.",
+      "published": "2023-05-31T22:09:24Z",
+      "comment": "59 pages, a full version of the main paper in the 5th Annual Conference on Learning for Dynamics and Control",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Dongsheng Ding",
+        "Xiaohan Wei",
+        "Zhuoran Yang",
+        "Zhaoran Wang",
+        "Mihailo R. Jovanović"
+      ]
+    },
+    {
+      "id": "2305.16998v1",
+      "title": "A Tale of Two Approximations: Tightening Over-Approximation for DNN Robustness Verification via Under-Approximation",
+      "pdf_url": "https://arxiv.org/pdf/2305.16998v1",
+      "summary": "The robustness of deep neural networks (DNNs) is crucial to the hosting system's reliability and security. Formal verification has been demonstrated to be effective in providing provable robustness guarantees. To improve its scalability, over-approximating the non-linear activation functions in DNNs by linear constraints has been widely adopted, which transforms the verification problem into an efficiently solvable linear programming problem. Many efforts have been dedicated to defining the so-called tightest approximations to reduce overestimation imposed by over-approximation. In this paper, we study existing approaches and identify a dominant factor in defining tight approximation, namely the approximation domain of the activation function. We find out that tight approximations defined on approximation domains may not be as tight as the ones on their actual domains, yet existing approaches all rely only on approximation domains. Based on this observation, we propose a novel dual-approximation approach to tighten over-approximations, leveraging an activation function's underestimated domain to define tight approximation bounds. We implement our approach with two complementary algorithms based respectively on Monte Carlo simulation and gradient descent into a tool called DualApp. We assess it on a comprehensive benchmark of DNNs with different architectures. Our experimental results show that DualApp significantly outperforms the state-of-the-art approaches with 100% - 1000% improvement on the verified robustness ratio and 10.64% on average (up to 66.53%) on the certified lower bound.",
+      "published": "2023-05-26T14:58:30Z",
+      "comment": "16 pages, 11 figures, 5 tables, ISSTA 2023. arXiv admin note: substantial text overlap with arXiv:2211.11186",
+      "primary_category": "cs.LG",
+      "doi": "10.1145/3597926.3598127",
+      "authors": [
+        "Zhiyi Xue",
+        "Si Liu",
+        "Zhaodi Zhang",
+        "Yiting Wu",
+        "Min Zhang"
+      ]
+    },
+    {
+      "id": "2305.13906v1",
+      "title": "Agent-Based Modelling of Ethereum Consensus",
+      "pdf_url": "https://arxiv.org/pdf/2305.13906v1",
+      "summary": "This paper presents a study of the Poof-of-Stake (PoW) Ethereum consensus protocol, following the recent switch from Proof-of-Work (PoS) to Proof-of-Stake within Merge upgrade. The new protocol has resulted in reduced energy consumption and a shift in economic incentives, but it has also introduced new threat sources such as chain reorganizations and balancing attacks. Using a simple and flexible agent-based model, this study employs a time-continuous simulation algorithm to analyze the evolution of the blocktree and assess the impact of initial conditions on consensus quality. The model simulates validator node behavior and the information propagation throughout the peer-to-peer network of validators to analyze the resulting blockchain structure. Key variables in the model include the topology of the peer-to-peer network and average block and attestation latencies. Metrics to evaluate consensus quality are established, and means to observe the model's responsiveness to changes in parameters are provided. The simulations reveal a phase transition in which the system switches from a consensus state to a non-consensus state, with a theoretical justification presented for this observation.",
+      "published": "2023-05-23T10:29:25Z",
+      "comment": "8 pages, 4 figures",
+      "primary_category": "cs.GT",
+      "authors": [
+        "Benjamin Kraner",
+        "Nicolò Vallarano",
+        "Claudio J. Tessone",
+        "Caspar Schwarz-Schilling"
+      ]
+    },
+    {
+      "id": "2302.06606v2",
+      "title": "Breaking the Curse of Multiagency: Provably Efficient Decentralized Multi-Agent RL with Function Approximation",
+      "pdf_url": "https://arxiv.org/pdf/2302.06606v2",
+      "summary": "A unique challenge in Multi-Agent Reinforcement Learning (MARL) is the curse of multiagency, where the description length of the game as well as the complexity of many existing learning algorithms scale exponentially with the number of agents. While recent works successfully address this challenge under the model of tabular Markov Games, their mechanisms critically rely on the number of states being finite and small, and do not extend to practical scenarios with enormous state spaces where function approximation must be used to approximate value functions or policies.   This paper presents the first line of MARL algorithms that provably resolve the curse of multiagency under function approximation. We design a new decentralized algorithm -- V-Learning with Policy Replay, which gives the first polynomial sample complexity results for learning approximate Coarse Correlated Equilibria (CCEs) of Markov Games under decentralized linear function approximation. Our algorithm always outputs Markov CCEs, and achieves an optimal rate of $\\widetilde{\\mathcal{O}}(ε^{-2})$ for finding $ε$-optimal solutions. Also, when restricted to the tabular case, our result improves over the current best decentralized result $\\widetilde{\\mathcal{O}}(ε^{-3})$ for finding Markov CCEs. We further present an alternative algorithm -- Decentralized Optimistic Policy Mirror Descent, which finds policy-class-restricted CCEs using a polynomial number of samples. In exchange for learning a weaker version of CCEs, this algorithm applies to a wider range of problems under generic function approximation, such as linear quadratic games and MARL problems with low ''marginal'' Eluder dimension.",
+      "published": "2023-02-13T18:59:25Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Yuanhao Wang",
+        "Qinghua Liu",
+        "Yu Bai",
+        "Chi Jin"
+      ]
+    },
+    {
+      "id": "2301.13083v2",
+      "title": "Communication Drives the Emergence of Language Universals in Neural Agents: Evidence from the Word-order/Case-marking Trade-off",
+      "pdf_url": "https://arxiv.org/pdf/2301.13083v2",
+      "summary": "Artificial learners often behave differently from human learners in the context of neural agent-based simulations of language emergence and change. A common explanation is the lack of appropriate cognitive biases in these learners. However, it has also been proposed that more naturalistic settings of language learning and use could lead to more human-like results. We investigate this latter account focusing on the word-order/case-marking trade-off, a widely attested language universal that has proven particularly hard to simulate. We propose a new Neural-agent Language Learning and Communication framework (NeLLCom) where pairs of speaking and listening agents first learn a miniature language via supervised learning, and then optimize it for communication via reinforcement learning. Following closely the setup of earlier human experiments, we succeed in replicating the trade-off with the new framework without hard-coding specific biases in the agents. We see this as an essential step towards the investigation of language universals with neural learners.",
+      "published": "2023-01-30T17:22:33Z",
+      "comment": "Accepted to TACL, pre-MIT Press publication version",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Yuchen Lian",
+        "Arianna Bisazza",
+        "Tessa Verhoef"
+      ]
+    }
+  ]
+}

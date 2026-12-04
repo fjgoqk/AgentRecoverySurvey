@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R02742",
+    "arxiv_id": "2608.30803",
+    "decision": "include",
+    "code": "I",
+    "reason": "Agentic repair of failed SMT proof obligations via snapshots and local lemmas; large benchmark evaluation."
+  },
+  {
+    "record_id": "R02748",
+    "arxiv_id": "2609.00243",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Invalidation contracts keep cached API-error recovery suggestions valid after drift; extensive empirical evaluation."
+  },
+  {
+    "record_id": "R02750",
+    "arxiv_id": "2609.00546",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Checkpoint-rehydrate-resume continuity protocol with planned interruption recovery; case-study empirical evidence."
+  },
+  {
+    "record_id": "R00673",
+    "arxiv_id": "2510.26585",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Runtime supervisor interventions proactively correct agent errors and replan; tool-use agents; extensive benchmarks."
+  },
+  {
+    "record_id": "R00687",
+    "arxiv_id": "2511.03925",
+    "decision": "include",
+    "code": "I",
+    "reason": "Multi-agent test-driven iterative program repair for Ruby; benchmark evaluation with ablations."
+  }
+]

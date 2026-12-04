@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R03369",
+    "arxiv_id": "2610.24329",
+    "decision": "include",
+    "code": "I",
+    "reason": "Verification-guided feasibility repair of failed candidate solutions in tool-using OR agents; benchmark and case studies."
+  },
+  {
+    "record_id": "R02356",
+    "arxiv_id": "2607.24604",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Empirical analysis of revise loops plus contract specification; recovery mechanism not validated as contribution."
+  },
+  {
+    "record_id": "R02357",
+    "arxiv_id": "2607.24625",
+    "decision": "include",
+    "code": "I",
+    "reason": "Recoverable IFC turns abort-only containment into branch-based recovery; benchmarked on guarded agent episodes."
+  },
+  {
+    "record_id": "R00844",
+    "arxiv_id": "2601.02643",
+    "decision": "include",
+    "code": "I",
+    "reason": "Preference-aware query repair recovers infeasible tool-calling agent queries; benchmark and experiments."
+  },
+  {
+    "record_id": "R01952",
+    "arxiv_id": "2606.06324",
+    "decision": "include",
+    "code": "I",
+    "reason": "Diagnoses harness flaws from failed traces and generates scoped repairs; four-benchmark empirical evaluation."
+  }
+]

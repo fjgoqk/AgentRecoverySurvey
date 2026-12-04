@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R02281",
+    "arxiv_id": "2607.15257",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Failure memory, stall detection, and bounded recovery from failed searches with benchmark evaluation"
+  },
+  {
+    "record_id": "R02283",
+    "arxiv_id": "2607.15367",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Adaptive recovery loop with retries is core contribution, evaluated with ablations"
+  },
+  {
+    "record_id": "R02290",
+    "arxiv_id": "2607.16215",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Closed-loop remediation and self-repair of failing outputs with large empirical evaluation"
+  },
+  {
+    "record_id": "R01544",
+    "arxiv_id": "2604.25135",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Failure-aware corrective agent orchestration for tool-use failures with empirical evaluation"
+  },
+  {
+    "record_id": "R03255",
+    "arxiv_id": "2610.14488",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Object-bound confinement and policy enforcement only; isolation without recovery"
+  }
+]

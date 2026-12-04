@@ -1,0 +1,105 @@
+{
+  "status": "success",
+  "query_id": "Q03",
+  "protocol_label": "Q3",
+  "page": 5,
+  "start": 500,
+  "max_results": 100,
+  "sort_by": "submittedDate",
+  "sort_order": "descending",
+  "query_text": "(cat:cs.CR OR cat:cs.SE OR cat:cs.AI) AND (abs:\"LLM agent\" OR abs:\"tool calling\" OR abs:\"tool-calling\" OR abs:\"tool execution\" OR ti:\"agent\") AND (ti:\"runtime\" OR ti:\"enforcement\" OR ti:\"guardrail\" OR ti:\"shield\" OR ti:\"monitor\" OR abs:\"runtime enforcement\" OR abs:\"runtime verification\" OR abs:\"policy enforcement\" OR abs:\"safety shield\" OR abs:\"execution monitor\") AND submittedDate:[202301010000 TO 202611282359]",
+  "total_results": 506,
+  "results_count": 6,
+  "fetched_at_utc": "2026-11-28T11:42:38Z",
+  "source_script": "external/search_arxiv.py",
+  "upstream_stdout_json_objects": 6,
+  "papers": [
+    {
+      "id": "2309.09919v3",
+      "title": "Plug in the Safety Chip: Enforcing Constraints for LLM-driven Robot Agents",
+      "pdf_url": "https://arxiv.org/pdf/2309.09919v3",
+      "summary": "Recent advancements in large language models (LLMs) have enabled a new research domain, LLM agents, for solving robotics and planning tasks by leveraging the world knowledge and general reasoning abilities of LLMs obtained during pretraining. However, while considerable effort has been made to teach the robot the \"dos,\" the \"don'ts\" received relatively less attention. We argue that, for any practical usage, it is as crucial to teach the robot the \"don'ts\": conveying explicit instructions about prohibited actions, assessing the robot's comprehension of these restrictions, and, most importantly, ensuring compliance. Moreover, verifiable safe operation is essential for deployments that satisfy worldwide standards such as ISO 61508, which defines standards for safely deploying robots in industrial factory environments worldwide. Aiming at deploying the LLM agents in a collaborative environment, we propose a queryable safety constraint module based on linear temporal logic (LTL) that simultaneously enables natural language (NL) to temporal constraints encoding, safety violation reasoning and explaining, and unsafe action pruning. To demonstrate the effectiveness of our system, we conducted experiments in VirtualHome environment and on a real robot. The experimental results show that our system strictly adheres to the safety constraints and scales well with complex safety constraints, highlighting its potential for practical utility.",
+      "published": "2023-09-18T16:33:30Z",
+      "primary_category": "cs.RO",
+      "authors": [
+        "Ziyi Yang",
+        "Shreyas S. Raman",
+        "Ankit Shah",
+        "Stefanie Tellex"
+      ]
+    },
+    {
+      "id": "2309.05264v1",
+      "title": "Enabling Runtime Verification of Causal Discovery Algorithms with Automated Conditional Independence Reasoning (Extended Version)",
+      "pdf_url": "https://arxiv.org/pdf/2309.05264v1",
+      "summary": "Causal discovery is a powerful technique for identifying causal relationships among variables in data. It has been widely used in various applications in software engineering. Causal discovery extensively involves conditional independence (CI) tests. Hence, its output quality highly depends on the performance of CI tests, which can often be unreliable in practice. Moreover, privacy concerns arise when excessive CI tests are performed.   Despite the distinct nature between unreliable and excessive CI tests, this paper identifies a unified and principled approach to addressing both of them. Generally, CI statements, the outputs of CI tests, adhere to Pearl's axioms, which are a set of well-established integrity constraints on conditional independence. Hence, we can either detect erroneous CI statements if they violate Pearl's axioms or prune excessive CI statements if they are logically entailed by Pearl's axioms. Holistically, both problems boil down to reasoning about the consistency of CI statements under Pearl's axioms (referred to as CIR problem).   We propose a runtime verification tool called CICheck, designed to harden causal discovery algorithms from reliability and privacy perspectives. CICheck employs a sound and decidable encoding scheme that translates CIR into SMT problems. To solve the CIR problem efficiently, CICheck introduces a four-stage decision procedure with three lightweight optimizations that actively prove or refute consistency, and only resort to costly SMT-based reasoning when necessary. Based on the decision procedure to CIR, CICheck includes two variants: ED-CICheck and ED-CICheck, which detect erroneous CI tests (to enhance reliability) and prune excessive CI tests (to enhance privacy), respectively. [abridged due to length limit]",
+      "published": "2023-09-11T06:39:45Z",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Pingchuan Ma",
+        "Zhenlan Ji",
+        "Peisen Yao",
+        "Shuai Wang",
+        "Kui Ren"
+      ]
+    },
+    {
+      "id": "2308.02594v4",
+      "title": "SMARLA: A Safety Monitoring Approach for Deep Reinforcement Learning Agents",
+      "pdf_url": "https://arxiv.org/pdf/2308.02594v4",
+      "summary": "Deep Reinforcement Learning (DRL) has made significant advancements in various fields, such as autonomous driving, healthcare, and robotics, by enabling agents to learn optimal policies through interactions with their environments. However, the application of DRL in safety-critical domains presents challenges, particularly concerning the safety of the learned policies. DRL agents, which are focused on maximizing rewards, may select unsafe actions, leading to safety violations. Runtime safety monitoring is thus essential to ensure the safe operation of these agents, especially in unpredictable and dynamic environments. This paper introduces SMARLA, a black-box safety monitoring approach specifically designed for DRL agents. SMARLA utilizes machine learning to predict safety violations by observing the agent's behavior during execution. The approach is based on Q-values, which reflect the expected reward for taking actions in specific states. SMARLA employs state abstraction to reduce the complexity of the state space, enhancing the predictive capabilities of the monitoring model. Such abstraction enables the early detection of unsafe states, allowing for the implementation of corrective and preventive measures before incidents occur. We quantitatively and qualitatively validated SMARLA on three well-known case studies widely used in DRL research. Empirical results reveal that SMARLA is accurate at predicting safety violations, with a low false positive rate, and can predict violations at an early stage, approximately halfway through the execution of the agent, before violations occur. We also discuss different decision criteria, based on confidence intervals of the predicted violation probabilities, to trigger safety mechanisms aiming at a trade-off between early detection and low false positive rates.",
+      "published": "2023-08-03T21:08:51Z",
+      "primary_category": "cs.LG",
+      "journal_ref": "in IEEE Transactions on Software Engineering, vol. 51, no. 01, pp. 82-105, Jan. 2025",
+      "doi": "10.1109/TSE.2024.3491496",
+      "authors": [
+        "Amirhossein Zolfagharian",
+        "Manel Abdellatif",
+        "Lionel C. Briand",
+        "Ramesh S"
+      ]
+    },
+    {
+      "id": "2305.00684v1",
+      "title": "On the Complexity of Multi-Agent Decision Making: From Learning in Games to Partial Monitoring",
+      "pdf_url": "https://arxiv.org/pdf/2305.00684v1",
+      "summary": "A central problem in the theory of multi-agent reinforcement learning (MARL) is to understand what structural conditions and algorithmic principles lead to sample-efficient learning guarantees, and how these considerations change as we move from few to many agents. We study this question in a general framework for interactive decision making with multiple agents, encompassing Markov games with function approximation and normal-form games with bandit feedback. We focus on equilibrium computation, in which a centralized learning algorithm aims to compute an equilibrium by controlling multiple agents that interact with an unknown environment. Our main contributions are:   - We provide upper and lower bounds on the optimal sample complexity for multi-agent decision making based on a multi-agent generalization of the Decision-Estimation Coefficient, a complexity measure introduced by Foster et al. (2021) in the single-agent counterpart to our setting. Compared to the best results for the single-agent setting, our bounds have additional gaps. We show that no \"reasonable\" complexity measure can close these gaps, highlighting a striking separation between single and multiple agents.   - We show that characterizing the statistical complexity for multi-agent decision making is equivalent to characterizing the statistical complexity of single-agent decision making, but with hidden (unobserved) rewards, a framework that subsumes variants of the partial monitoring problem. As a consequence, we characterize the statistical complexity for hidden-reward interactive decision making to the best extent possible.   Building on this development, we provide several new structural results, including 1) conditions under which the statistical complexity of multi-agent decision making can be reduced to that of single-agent, and 2) conditions under which the so-called curse of multiple agents can be avoided.",
+      "published": "2023-05-01T06:46:22Z",
+      "comment": "95 pages",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Dylan J. Foster",
+        "Dean P. Foster",
+        "Noah Golowich",
+        "Alexander Rakhlin"
+      ]
+    },
+    {
+      "id": "2304.11104v1",
+      "title": "Approximate Shielding of Atari Agents for Safe Exploration",
+      "pdf_url": "https://arxiv.org/pdf/2304.11104v1",
+      "summary": "Balancing exploration and conservatism in the constrained setting is an important problem if we are to use reinforcement learning for meaningful tasks in the real world. In this paper, we propose a principled algorithm for safe exploration based on the concept of shielding. Previous approaches to shielding assume access to a safety-relevant abstraction of the environment or a high-fidelity simulator. Instead, our work is based on latent shielding - another approach that leverages world models to verify policy roll-outs in the latent space of a learned dynamics model. Our novel algorithm builds on this previous work, using safety critics and other additional features to improve the stability and farsightedness of the algorithm. We demonstrate the effectiveness of our approach by running experiments on a small set of Atari games with state dependent safety labels. We present preliminary results that show our approximate shielding algorithm effectively reduces the rate of safety violations, and in some cases improves the speed of convergence and quality of the final agent.",
+      "published": "2023-04-21T16:19:54Z",
+      "comment": "Accepted for presentation at the ALA workshop as part of AAMAS 2023",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Alexander W. Goodall",
+        "Francesco Belardinelli"
+      ]
+    },
+    {
+      "id": "2304.06281v1",
+      "title": "Model-based Dynamic Shielding for Safe and Efficient Multi-Agent Reinforcement Learning",
+      "pdf_url": "https://arxiv.org/pdf/2304.06281v1",
+      "summary": "Multi-Agent Reinforcement Learning (MARL) discovers policies that maximize reward but do not have safety guarantees during the learning and deployment phases. Although shielding with Linear Temporal Logic (LTL) is a promising formal method to ensure safety in single-agent Reinforcement Learning (RL), it results in conservative behaviors when scaling to multi-agent scenarios. Additionally, it poses computational challenges for synthesizing shields in complex multi-agent environments. This work introduces Model-based Dynamic Shielding (MBDS) to support MARL algorithm design. Our algorithm synthesizes distributive shields, which are reactive systems running in parallel with each MARL agent, to monitor and rectify unsafe behaviors. The shields can dynamically split, merge, and recompute based on agents' states. This design enables efficient synthesis of shields to monitor agents in complex environments without coordination overheads. We also propose an algorithm to synthesize shields without prior knowledge of the dynamics model. The proposed algorithm obtains an approximate world model by interacting with the environment during the early stage of exploration, making our MBDS enjoy formal safety guarantees with high probability. We demonstrate in simulations that our framework can surpass existing baselines in terms of safety guarantees and learning performance.",
+      "published": "2023-04-13T06:08:10Z",
+      "comment": "Accepted in AAMAS 2023",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Wenli Xiao",
+        "Yiwei Lyu",
+        "John Dolan"
+      ]
+    }
+  ]
+}

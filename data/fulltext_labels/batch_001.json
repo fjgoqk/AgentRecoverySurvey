@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R02516",
+    "arxiv_id": "2608.09153",
+    "decision": "include",
+    "code": "I",
+    "reason": "Diagnoses and automatically repairs context failures in tool-using agents; empirical benchmark evaluation."
+  },
+  {
+    "record_id": "R02528",
+    "arxiv_id": "2608.10502",
+    "decision": "include",
+    "code": "I",
+    "reason": "Dependency-guided rollback repair for memory failures; benchmark and stress-test evaluation."
+  },
+  {
+    "record_id": "R02536",
+    "arxiv_id": "2608.11295",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Backdoor unlearning dynamics study, not failure recovery or repair mechanism."
+  },
+  {
+    "record_id": "R02549",
+    "arxiv_id": "2608.13228",
+    "decision": "include",
+    "code": "I",
+    "reason": "Cohomology-based agent-harness repair mechanism with controlled and real-repository empirical evaluation."
+  },
+  {
+    "record_id": "R02470",
+    "arxiv_id": "2608.06057",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Robustness benchmark plus distillation training; no failure recovery or repair mechanism."
+  }
+]

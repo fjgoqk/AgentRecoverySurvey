@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R00698",
+    "arxiv_id": "2511.09030",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Microagents solve reasoning tasks via voting; no tool/environment interaction shown."
+  },
+  {
+    "record_id": "R02126",
+    "arxiv_id": "2606.27251",
+    "decision": "include",
+    "code": "I",
+    "reason": "Embodied agent orchestrating API/IoT tools; visual preemption recovers execution failures; real-world evaluation."
+  },
+  {
+    "record_id": "R02128",
+    "arxiv_id": "2606.28270",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Immune defense architecture and taxonomy; isolation-focused, no recovery mechanism or empirical evaluation."
+  },
+  {
+    "record_id": "R02130",
+    "arxiv_id": "2606.28409",
+    "decision": "include",
+    "code": "I",
+    "reason": "Closed-loop diagnosis-repair agent for HLS code failures; benchmark evaluation."
+  },
+  {
+    "record_id": "R02135",
+    "arxiv_id": "2606.28841",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Ontology-grounded proof synthesis framework; verification loop, repair not core contribution."
+  }
+]

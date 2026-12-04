@@ -1,0 +1,352 @@
+[
+  {
+    "record_id": "R01201",
+    "arxiv_id": "2603.12634",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "compute budget optimization, no recovery, isolation, verification, or security evaluation"
+  },
+  {
+    "record_id": "R01202",
+    "arxiv_id": "2603.12710",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "planning taxonomy for failure diagnosis; no recovery or security intervention"
+  },
+  {
+    "record_id": "R01203",
+    "arxiv_id": "2603.12823",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "accuracy-cost VLM routing, not failure recovery or security"
+  },
+  {
+    "record_id": "R01204",
+    "arxiv_id": "2603.12933",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "cost-latency routing optimization, no recovery or security focus"
+  },
+  {
+    "record_id": "R01205",
+    "arxiv_id": "2603.13026",
+    "decision": "include",
+    "code": null,
+    "reason": "RL red-teaming against prompt injection defenses, attack-defense evaluation"
+  },
+  {
+    "record_id": "R01206",
+    "arxiv_id": "2603.13244",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "legal governance position paper, no empirical intervention or evaluation"
+  },
+  {
+    "record_id": "R01207",
+    "arxiv_id": "2603.13327",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "orchestration platform for research automation, no recovery or security evaluation"
+  },
+  {
+    "record_id": "R01208",
+    "arxiv_id": "2603.13348",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "RL training scales tool-use reasoning, no recovery or security"
+  },
+  {
+    "record_id": "R01209",
+    "arxiv_id": "2603.13404",
+    "decision": "include",
+    "code": null,
+    "reason": "schema contracts with validation diagnostics for tool misuse recovery under budgets"
+  },
+  {
+    "record_id": "R01210",
+    "arxiv_id": "2603.13417",
+    "decision": "include",
+    "code": null,
+    "reason": "MCP production mechanisms with structured error semantics for tool failure handling"
+  },
+  {
+    "record_id": "R01211",
+    "arxiv_id": "2603.13424",
+    "decision": "include",
+    "code": null,
+    "reason": "privilege separation and tool partitioning defense against prompt injection, evaluated"
+  },
+  {
+    "record_id": "R01212",
+    "arxiv_id": "2603.13517",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "security-task detection benchmark, not agent attack-defense or recovery evaluation"
+  },
+  {
+    "record_id": "R01213",
+    "arxiv_id": "2603.13791",
+    "decision": "include",
+    "code": null,
+    "reason": "runtime deception monitoring regimes evaluated on agent traces"
+  },
+  {
+    "record_id": "R01214",
+    "arxiv_id": "2603.14283",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "API output attestation; subjects are LLM APIs, not tool-calling agents"
+  },
+  {
+    "record_id": "R01215",
+    "arxiv_id": "2603.14332",
+    "decision": "include",
+    "code": null,
+    "reason": "cryptographic capability binding and execution verification for agent tool use"
+  },
+  {
+    "record_id": "R01216",
+    "arxiv_id": "2603.14458",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "planner distillation for fact-seeking QA, no recovery or security"
+  },
+  {
+    "record_id": "R01217",
+    "arxiv_id": "2603.14465",
+    "decision": "include",
+    "code": null,
+    "reason": "benchmark evaluating step-level verification and irreversible tool failures in trajectories"
+  },
+  {
+    "record_id": "R01218",
+    "arxiv_id": "2603.14629",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "literature-review system description, no recovery or security intervention"
+  },
+  {
+    "record_id": "R01219",
+    "arxiv_id": "2603.14703",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "system performance optimization via multi-agent reasoning, unrelated intervention"
+  },
+  {
+    "record_id": "R01220",
+    "arxiv_id": "2603.14864",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "preference-grounded shopping benchmark, no recovery or security"
+  },
+  {
+    "record_id": "R01221",
+    "arxiv_id": "2603.14987",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "position paper on trustworthiness evaluation methodology, no intervention"
+  },
+  {
+    "record_id": "R01222",
+    "arxiv_id": "2603.15030",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "visual tool-chaining proficiency benchmark, no recovery or security"
+  },
+  {
+    "record_id": "R01223",
+    "arxiv_id": "2603.15125",
+    "decision": "include",
+    "code": null,
+    "reason": "memory control-flow attacks with systematic evaluation framework on agents"
+  },
+  {
+    "record_id": "R01224",
+    "arxiv_id": "2603.15309",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "constraint benchmark mentions self-refinement; recovery relevance ambiguous"
+  },
+  {
+    "record_id": "R01225",
+    "arxiv_id": "2603.15372",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "telecom API workflow benchmark, no recovery or security intervention"
+  },
+  {
+    "record_id": "R01226",
+    "arxiv_id": "2603.15457",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "argument paper on evaluation evasion lessons, no system intervention"
+  },
+  {
+    "record_id": "R01227",
+    "arxiv_id": "2603.15690",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "MAS architecture concepts for robustness, no recovery or security evaluation"
+  },
+  {
+    "record_id": "R01228",
+    "arxiv_id": "2603.15714",
+    "decision": "include",
+    "code": null,
+    "reason": "large-scale indirect prompt injection competition with concealment analysis"
+  },
+  {
+    "record_id": "R01229",
+    "arxiv_id": "2603.15726",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "reasoning-embedded verification claimed; runtime gate scope insufficiently described"
+  },
+  {
+    "record_id": "R01230",
+    "arxiv_id": "2603.15727",
+    "decision": "include",
+    "code": null,
+    "reason": "self-propagating worm attack against production agent ecosystem, security evaluation"
+  },
+  {
+    "record_id": "R01231",
+    "arxiv_id": "2603.16253",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "process reward model verification; no tool-calling agent population"
+  },
+  {
+    "record_id": "R01232",
+    "arxiv_id": "2603.16397",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Arabic LLM platform report, no agent population"
+  },
+  {
+    "record_id": "R01233",
+    "arxiv_id": "2603.16453",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "retail decision benchmark, no recovery or security"
+  },
+  {
+    "record_id": "R01234",
+    "arxiv_id": "2603.16586",
+    "decision": "include",
+    "code": null,
+    "reason": "runtime policy functions gating agent action paths for compliance"
+  },
+  {
+    "record_id": "R01235",
+    "arxiv_id": "2603.16734",
+    "decision": "include",
+    "code": null,
+    "reason": "safety evaluation of harmful task completion under personalization conditions"
+  },
+  {
+    "record_id": "R01236",
+    "arxiv_id": "2603.16777",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "anticipatory planning RL, no recovery or security intervention"
+  },
+  {
+    "record_id": "R01237",
+    "arxiv_id": "2603.16899",
+    "decision": "exclude",
+    "code": "E7",
+    "reason": "agent commerce micro-market economics framework, outside survey scope"
+  },
+  {
+    "record_id": "R01238",
+    "arxiv_id": "2603.16928",
+    "decision": "include",
+    "code": null,
+    "reason": "agents infer and evade CoT monitoring, oversight security evaluation"
+  },
+  {
+    "record_id": "R01239",
+    "arxiv_id": "2603.17150",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "position article on intent formalization, no empirical evaluation"
+  },
+  {
+    "record_id": "R01240",
+    "arxiv_id": "2603.17170",
+    "decision": "include",
+    "code": null,
+    "reason": "task-scoped authorization restricting agent operations, security intervention"
+  },
+  {
+    "record_id": "R01241",
+    "arxiv_id": "2603.17244",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "graph memory architecture with belief revision, no recovery or security"
+  },
+  {
+    "record_id": "R01242",
+    "arxiv_id": "2603.17419",
+    "decision": "include",
+    "code": null,
+    "reason": "zero-trust isolation architecture for healthcare agents against identified threats"
+  },
+  {
+    "record_id": "R01243",
+    "arxiv_id": "2603.17639",
+    "decision": "include",
+    "code": null,
+    "reason": "greybox security testing uncovering dangerous tool invocations in agents"
+  },
+  {
+    "record_id": "R01244",
+    "arxiv_id": "2603.17673",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "post-training security agents; task training, not defense or recovery"
+  },
+  {
+    "record_id": "R01245",
+    "arxiv_id": "2603.17694",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "economic sandbox simulation, no recovery or security"
+  },
+  {
+    "record_id": "R01246",
+    "arxiv_id": "2603.17831",
+    "decision": "include",
+    "code": null,
+    "reason": "rule-gated feasibility checks and state-drift recovery in embodied agents"
+  },
+  {
+    "record_id": "R01247",
+    "arxiv_id": "2603.18012",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "retrieval fallback when documents insufficient, not execution failure recovery"
+  },
+  {
+    "record_id": "R01248",
+    "arxiv_id": "2603.18043",
+    "decision": "include",
+    "code": null,
+    "reason": "delegation contracts with typed failure semantics enabling automated recovery"
+  },
+  {
+    "record_id": "R01249",
+    "arxiv_id": "2603.18059",
+    "decision": "include",
+    "code": null,
+    "reason": "runtime permission gating with recovery controls for tool invocations"
+  },
+  {
+    "record_id": "R01250",
+    "arxiv_id": "2603.18063",
+    "decision": "exclude",
+    "code": "E6",
+    "reason": "threat taxonomy only, no empirical attack-defense evaluation"
+  }
+]

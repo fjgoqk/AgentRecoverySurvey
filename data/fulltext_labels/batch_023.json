@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R02859",
+    "arxiv_id": "2609.14211",
+    "decision": "include",
+    "code": "I",
+    "reason": "Validation-gated closed-loop repair of failed HPC agent artifacts; fault-injection experiments across applications."
+  },
+  {
+    "record_id": "R02870",
+    "arxiv_id": "2609.15397",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Anomaly catalog and MCP registry measurement only; no implemented or evaluated recovery mechanism."
+  },
+  {
+    "record_id": "R02892",
+    "arxiv_id": "2609.18304",
+    "decision": "include",
+    "code": "I",
+    "reason": "Rollback-plus-reflection recovery framework for long-horizon tool agents; three benchmark evaluations."
+  },
+  {
+    "record_id": "R03751",
+    "arxiv_id": "2611.27294",
+    "decision": "include",
+    "code": "I",
+    "reason": "Failure diagnosis drives coordinated harness repair via runtime hooks; four benchmark evaluations."
+  },
+  {
+    "record_id": "R03788",
+    "arxiv_id": "2611.31586",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Benchmark measuring agent recovery; no proposed recovery mechanism of its own."
+  }
+]

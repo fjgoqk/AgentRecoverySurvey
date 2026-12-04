@@ -1,0 +1,352 @@
+[
+  {
+    "record_id": "R01401",
+    "arxiv_id": "2604.08401",
+    "decision": "include",
+    "code": "runtime-verification",
+    "reason": "Self-audit verification gate enforces reasoning constraints before committing actions"
+  },
+  {
+    "record_id": "R01402",
+    "arxiv_id": "2604.08608",
+    "decision": "include",
+    "code": "security",
+    "reason": "Compositional attack evaluated against multi-agent orchestration safety mechanisms"
+  },
+  {
+    "record_id": "R01403",
+    "arxiv_id": "2604.09155",
+    "decision": "include",
+    "code": "runtime-verification",
+    "reason": "Conformal pre-action risk gate blocks harmful GUI agent actions"
+  },
+  {
+    "record_id": "R01404",
+    "arxiv_id": "2604.09470",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Text-to-JQL benchmark; no recovery or security intervention"
+  },
+  {
+    "record_id": "R01405",
+    "arxiv_id": "2604.09548",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Health education RAG chatbot, not a tool-calling LLM agent"
+  },
+  {
+    "record_id": "R01406",
+    "arxiv_id": "2604.09618",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Failure-prone smart-home agents; recovery handling unclear from truncated abstract"
+  },
+  {
+    "record_id": "R01407",
+    "arxiv_id": "2604.09744",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Multi-principal coordination protocol; no recovery or security intervention"
+  },
+  {
+    "record_id": "R01408",
+    "arxiv_id": "2604.09813",
+    "decision": "include",
+    "code": "tool-failure",
+    "reason": "Training pipeline with erroneous tool outputs builds tool-failure robustness"
+  },
+  {
+    "record_id": "R01409",
+    "arxiv_id": "2604.09815",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Self-evolving GUI agent training; no recovery or security intervention"
+  },
+  {
+    "record_id": "R01410",
+    "arxiv_id": "2604.09889",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Manufacturing defect monitoring agents; no recovery or security intervention"
+  },
+  {
+    "record_id": "R01411",
+    "arxiv_id": "2604.09995",
+    "decision": "include",
+    "code": "recovery",
+    "reason": "Three-tier error correction and automatic debugging of agent-generated code"
+  },
+  {
+    "record_id": "R01412",
+    "arxiv_id": "2604.10015",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Financial tool-calling benchmark; recovery or failure outcomes unclear from abstract"
+  },
+  {
+    "record_id": "R01413",
+    "arxiv_id": "2604.10134",
+    "decision": "include",
+    "code": "security",
+    "reason": "Runtime consistency verification with context isolation against prompt injection"
+  },
+  {
+    "record_id": "R01414",
+    "arxiv_id": "2604.10261",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "DAG tool-chain benchmark; no recovery or security evaluation"
+  },
+  {
+    "record_id": "R01415",
+    "arxiv_id": "2604.10286",
+    "decision": "include",
+    "code": "security",
+    "reason": "Runtime skill-invocation risk auditing with calibrated safety intervention"
+  },
+  {
+    "record_id": "R01416",
+    "arxiv_id": "2604.10842",
+    "decision": "include",
+    "code": "recovery",
+    "reason": "Durable MCP write surface handles tool failures via atomic writes and recovery"
+  },
+  {
+    "record_id": "R01417",
+    "arxiv_id": "2604.10917",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Hierarchical tool planning; error accumulation mitigation is not recovery or security"
+  },
+  {
+    "record_id": "R01418",
+    "arxiv_id": "2604.10923",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Self-evolution framework; no recovery or security intervention"
+  },
+  {
+    "record_id": "R01419",
+    "arxiv_id": "2604.10989",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Scheduling emergency handling; LLM agent fault-recovery relevance unclear"
+  },
+  {
+    "record_id": "R01420",
+    "arxiv_id": "2604.11088",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Rule-file study for coding agents; no recovery or security intervention"
+  },
+  {
+    "record_id": "R01421",
+    "arxiv_id": "2604.11174",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Governance and recovery benchmark for embodied agents; tool-calling LLM scope unclear"
+  },
+  {
+    "record_id": "R01422",
+    "arxiv_id": "2604.11201",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Unified agent capability benchmark; no recovery or security evaluation"
+  },
+  {
+    "record_id": "R01423",
+    "arxiv_id": "2604.11378",
+    "decision": "include",
+    "code": "recovery",
+    "reason": "Structured graph execution bounds unbounded recovery loops in agent runtime"
+  },
+  {
+    "record_id": "R01424",
+    "arxiv_id": "2604.11465",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Inference scaffolding for small models; no recovery or security intervention"
+  },
+  {
+    "record_id": "R01425",
+    "arxiv_id": "2604.11477",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Market-based alignment training; no recovery or security intervention"
+  },
+  {
+    "record_id": "R01426",
+    "arxiv_id": "2604.11518",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Code translation methodology; no recovery or security intervention"
+  },
+  {
+    "record_id": "R01427",
+    "arxiv_id": "2604.11556",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Offline formal code verification; no runtime recovery or security gate"
+  },
+  {
+    "record_id": "R01428",
+    "arxiv_id": "2604.11790",
+    "decision": "include",
+    "code": "security",
+    "reason": "Runtime rule enforcement intercepts adversarial tool calls at boundaries"
+  },
+  {
+    "record_id": "R01429",
+    "arxiv_id": "2604.11839",
+    "decision": "include",
+    "code": "isolation",
+    "reason": "Adaptive least-privilege capability governance restricts agent tool access"
+  },
+  {
+    "record_id": "R01430",
+    "arxiv_id": "2604.11914",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "RL survival agents, not tool-calling LLM agents"
+  },
+  {
+    "record_id": "R01431",
+    "arxiv_id": "2604.11978",
+    "decision": "include",
+    "code": "tool-failure",
+    "reason": "Benchmark diagnosing where and why long-horizon agent systems fail"
+  },
+  {
+    "record_id": "R01432",
+    "arxiv_id": "2604.12116",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Behavioral profiling study; no recovery or security intervention"
+  },
+  {
+    "record_id": "R01433",
+    "arxiv_id": "2604.12126",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Plan execution in large tool spaces; no recovery or security"
+  },
+  {
+    "record_id": "R01434",
+    "arxiv_id": "2604.12129",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Fast agent instantiation primitive; no recovery or security intervention"
+  },
+  {
+    "record_id": "R01435",
+    "arxiv_id": "2604.12184",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Fake news detection framework; no recovery or security intervention"
+  },
+  {
+    "record_id": "R01436",
+    "arxiv_id": "2604.12258",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Clinical research workflow automation; no recovery or security evaluation"
+  },
+  {
+    "record_id": "R01437",
+    "arxiv_id": "2604.12284",
+    "decision": "include",
+    "code": "security",
+    "reason": "Parallel guard agent detects prompt injection attacks in web agents"
+  },
+  {
+    "record_id": "R01438",
+    "arxiv_id": "2604.12306",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Climate decision-support agent; no recovery or security intervention"
+  },
+  {
+    "record_id": "R01439",
+    "arxiv_id": "2604.12986",
+    "decision": "include",
+    "code": "isolation",
+    "reason": "Architectural separation of planning and execution isolates agent actions"
+  },
+  {
+    "record_id": "R01440",
+    "arxiv_id": "2604.13048",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "NL-to-PromQL query translation; no recovery or security intervention"
+  },
+  {
+    "record_id": "R01441",
+    "arxiv_id": "2604.13052",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Observational social network analysis; no recovery or security intervention"
+  },
+  {
+    "record_id": "R01442",
+    "arxiv_id": "2604.13097",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Contracts encode recovery semantics and permission boundaries; agent type unclear"
+  },
+  {
+    "record_id": "R01443",
+    "arxiv_id": "2604.13103",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Rapid review, secondary literature on fairness, not original research"
+  },
+  {
+    "record_id": "R01444",
+    "arxiv_id": "2604.13108",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Architecture descriptors for navigation; no recovery or security intervention"
+  },
+  {
+    "record_id": "R01445",
+    "arxiv_id": "2604.13519",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Speculative decoding speeds tool calling; no recovery or security"
+  },
+  {
+    "record_id": "R01446",
+    "arxiv_id": "2604.13630",
+    "decision": "include",
+    "code": "security",
+    "reason": "Four defense layers woven into agent execution harness"
+  },
+  {
+    "record_id": "R01447",
+    "arxiv_id": "2604.13759",
+    "decision": "include",
+    "code": "recovery",
+    "reason": "Parallel monitoring detects and recovers from agent reasoning degradation"
+  },
+  {
+    "record_id": "R01448",
+    "arxiv_id": "2604.13849",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Threat intelligence platform; no runtime recovery or defense intervention"
+  },
+  {
+    "record_id": "R01449",
+    "arxiv_id": "2604.13888",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "GIS tool-agent benchmark; no recovery or security evaluation"
+  },
+  {
+    "record_id": "R01450",
+    "arxiv_id": "2604.13946",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Plan-code co-evolution code generation; no recovery or security intervention"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R02145",
+    "arxiv_id": "2606.30479",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Multi-agent LLM mitigation/repair mechanism with emulator-based empirical evaluation."
+  },
+  {
+    "record_id": "R01656",
+    "arxiv_id": "2605.10057",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Failure-aware routing enables recovery transitions; evaluated on benchmarks."
+  },
+  {
+    "record_id": "R01657",
+    "arxiv_id": "2605.10555",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Recover-phase API mechanism improves autonomous error recovery 5.8x in production."
+  },
+  {
+    "record_id": "R01661",
+    "arxiv_id": "2605.10913",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Reversible traces enable revert/repair of failed agent runs; empirical benchmarks."
+  },
+  {
+    "record_id": "R00558",
+    "arxiv_id": "2509.25238",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Trained failure-recovery mechanism for tool failures; extensive benchmark evaluation."
+  }
+]

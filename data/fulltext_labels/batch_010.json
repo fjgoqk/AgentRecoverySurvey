@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R02204",
+    "arxiv_id": "2607.06273",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Runtime repair with graph-guided diagnosis and guided recovery; empirical tau-bench evaluation."
+  },
+  {
+    "record_id": "R01270",
+    "arxiv_id": "2603.20340",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Fault localization and minimal local repair of web-agent skills; empirical VisualWebArena evaluation."
+  },
+  {
+    "record_id": "R03522",
+    "arxiv_id": "2610.41453",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Evidence-guided recovery from ambiguous tool outcomes and partial execution; empirical paired evaluation."
+  },
+  {
+    "record_id": "R03525",
+    "arxiv_id": "2610.41564",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Structured precondition recovery via verify-backtrack loop; empirical AppWorld/ALFWorld/ScienceWorld evaluation."
+  },
+  {
+    "record_id": "R02382",
+    "arxiv_id": "2607.26598",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Evolving harness encodes recovery actions and repair edges; empirical interactive-benchmark evaluation."
+  }
+]

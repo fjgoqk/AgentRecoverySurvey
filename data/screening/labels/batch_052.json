@@ -1,0 +1,352 @@
+[
+ {
+  "record_id": "R02551",
+  "arxiv_id": "2608.13574",
+  "decision": "include",
+  "code": "",
+  "reason": "Governed runtime isolates and authorizes agent tool execution"
+ },
+ {
+  "record_id": "R02552",
+  "arxiv_id": "2608.13608",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Label-free harness evaluation; no recovery or security intervention"
+ },
+ {
+  "record_id": "R02553",
+  "arxiv_id": "2608.13662",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Project memory system; no recovery, isolation, or security intervention"
+ },
+ {
+  "record_id": "R02554",
+  "arxiv_id": "2608.13675",
+  "decision": "exclude",
+  "code": "E1",
+  "reason": "Landscape commentary on model progress; not original research"
+ },
+ {
+  "record_id": "R02555",
+  "arxiv_id": "2608.13706",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Claim-verification pipeline; tool-calling agents and gate relevance unclear"
+ },
+ {
+  "record_id": "R02556",
+  "arxiv_id": "2608.13900",
+  "decision": "include",
+  "code": "",
+  "reason": "ACID-style transactional guarantees give atomic, recoverable agent execution"
+ },
+ {
+  "record_id": "R02557",
+  "arxiv_id": "2608.13926",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Abstention for text-to-SQL reliability; no recovery or security intervention"
+ },
+ {
+  "record_id": "R02558",
+  "arxiv_id": "2608.13987",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Deployment bug fixes and memory optimization; no recovery or security"
+ },
+ {
+  "record_id": "R02559",
+  "arxiv_id": "2608.14068",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Recommendation reliability framework; no recovery or security intervention"
+ },
+ {
+  "record_id": "R02560",
+  "arxiv_id": "2608.14074",
+  "decision": "include",
+  "code": "",
+  "reason": "Protocol-level signed mandates gate agent tool invocations"
+ },
+ {
+  "record_id": "R02561",
+  "arxiv_id": "2608.14131",
+  "decision": "include",
+  "code": "",
+  "reason": "Evaluates run atomicity; failed GUI agent runs leave no invalid state"
+ },
+ {
+  "record_id": "R02562",
+  "arxiv_id": "2608.14339",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Proactive exploration training method; no recovery or security intervention"
+ },
+ {
+  "record_id": "R02563",
+  "arxiv_id": "2608.14354",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Mentions dead-end recovery, but recovery mechanism details unclear"
+ },
+ {
+  "record_id": "R02564",
+  "arxiv_id": "2608.14380",
+  "decision": "include",
+  "code": "",
+  "reason": "Checkpoint-and-rollback runtime enables recovery in long-horizon agents"
+ },
+ {
+  "record_id": "R02565",
+  "arxiv_id": "2608.14527",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Fault injection validates modernized code, not agent fault recovery"
+ },
+ {
+  "record_id": "R02566",
+  "arxiv_id": "2608.14588",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Formalizes error propagation; no recovery or security intervention"
+ },
+ {
+  "record_id": "R02567",
+  "arxiv_id": "2608.14590",
+  "decision": "exclude",
+  "code": "E1",
+  "reason": "PRISMA systematic review; not a primary study"
+ },
+ {
+  "record_id": "R02568",
+  "arxiv_id": "2608.14613",
+  "decision": "include",
+  "code": "",
+  "reason": "Runtime verification and repair layer checks agent protocol messages"
+ },
+ {
+  "record_id": "R02569",
+  "arxiv_id": "2608.14668",
+  "decision": "include",
+  "code": "",
+  "reason": "Budgeted runtime auditing detects, localizes multi-agent failures, bounds rollback"
+ },
+ {
+  "record_id": "R02570",
+  "arxiv_id": "2608.14680",
+  "decision": "include",
+  "code": "",
+  "reason": "Benchmark injects operational and tool faults; evaluates detection and localization"
+ },
+ {
+  "record_id": "R02571",
+  "arxiv_id": "2608.14765",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Reference-free data cleaning study; no fault recovery or security focus"
+ },
+ {
+  "record_id": "R02572",
+  "arxiv_id": "2608.14825",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Observational misalignment measurement; no intervention or defense evaluated"
+ },
+ {
+  "record_id": "R02573",
+  "arxiv_id": "2608.14876",
+  "decision": "include",
+  "code": "",
+  "reason": "Empirical indirect prompt injection attack study on coding agents"
+ },
+ {
+  "record_id": "R02574",
+  "arxiv_id": "2608.15043",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "Optimizes video world models; not a tool-calling agent system"
+ },
+ {
+  "record_id": "R02575",
+  "arxiv_id": "2608.15108",
+  "decision": "include",
+  "code": "",
+  "reason": "Benchmark of resource-hijacking attacks against tool-using agents"
+ },
+ {
+  "record_id": "R02576",
+  "arxiv_id": "2608.15391",
+  "decision": "include",
+  "code": "",
+  "reason": "Runtime authorization validates agent actions in deterministic network twin"
+ },
+ {
+  "record_id": "R02577",
+  "arxiv_id": "2608.15579",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Software repair agent; repairs code bugs, not execution faults"
+ },
+ {
+  "record_id": "R02578",
+  "arxiv_id": "2608.15703",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Hierarchical context management; no recovery or security intervention"
+ },
+ {
+  "record_id": "R02579",
+  "arxiv_id": "2608.15834",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Knowledge-graph exploration agent; no recovery or security intervention"
+ },
+ {
+  "record_id": "R02580",
+  "arxiv_id": "2608.16002",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Trajectory uncertainty quantification only; no recovery or security intervention"
+ },
+ {
+  "record_id": "R02581",
+  "arxiv_id": "2608.16068",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Prompt optimization method; no recovery or security intervention"
+ },
+ {
+  "record_id": "R02582",
+  "arxiv_id": "2608.16381",
+  "decision": "include",
+  "code": "",
+  "reason": "Runtime validates and gates state advancement for long-horizon execution"
+ },
+ {
+  "record_id": "R02583",
+  "arxiv_id": "2608.16393",
+  "decision": "include",
+  "code": "",
+  "reason": "Evaluates agent harness resistance to indirect prompt injection"
+ },
+ {
+  "record_id": "R02584",
+  "arxiv_id": "2608.16447",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Reduces grounding overhead; no recovery or security intervention"
+ },
+ {
+  "record_id": "R02585",
+  "arxiv_id": "2608.16620",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Post-training recipe for tool use; no recovery or security"
+ },
+ {
+  "record_id": "R02586",
+  "arxiv_id": "2608.16831",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "In-context policy learning system; no recovery or security intervention"
+ },
+ {
+  "record_id": "R02587",
+  "arxiv_id": "2608.16890",
+  "decision": "include",
+  "code": "",
+  "reason": "DAG workflow with validation gates and conditional retry handles failures"
+ },
+ {
+  "record_id": "R02588",
+  "arxiv_id": "2608.16891",
+  "decision": "include",
+  "code": "",
+  "reason": "Trusted runtime mediates tool actions; fails closed under uncertainty"
+ },
+ {
+  "record_id": "R02589",
+  "arxiv_id": "2608.17177",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Spec-driven test generation; no recovery or security intervention"
+ },
+ {
+  "record_id": "R02590",
+  "arxiv_id": "2608.17220",
+  "decision": "include",
+  "code": "",
+  "reason": "Deterministic policy verifier gates agent transactions before on-chain execution"
+ },
+ {
+  "record_id": "R02591",
+  "arxiv_id": "2608.17275",
+  "decision": "exclude",
+  "code": "E1",
+  "reason": "Attack-surface survey; not a primary study"
+ },
+ {
+  "record_id": "R02592",
+  "arxiv_id": "2608.17282",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Decentralized reasoning framework; error correction is reasoning-level, not fault recovery"
+ },
+ {
+  "record_id": "R02593",
+  "arxiv_id": "2608.17393",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "RL training framework; no deployment fault recovery or security"
+ },
+ {
+  "record_id": "R02594",
+  "arxiv_id": "2608.17504",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Porting engineering log; V&V targets code, not agent faults"
+ },
+ {
+  "record_id": "R02595",
+  "arxiv_id": "2608.17528",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Agentic RL training infrastructure; no recovery or security intervention"
+ },
+ {
+  "record_id": "R02596",
+  "arxiv_id": "2608.17588",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Safety checks at skill generation time, not runtime gating"
+ },
+ {
+  "record_id": "R02597",
+  "arxiv_id": "2608.17684",
+  "decision": "include",
+  "code": "",
+  "reason": "Audits security drift and attack success of self-evolving agents"
+ },
+ {
+  "record_id": "R02598",
+  "arxiv_id": "2608.17834",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Monitoring and steering interface; no recovery or security mechanism"
+ },
+ {
+  "record_id": "R02599",
+  "arxiv_id": "2608.17994",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "LLM judge abstention method; not a tool-calling agent system"
+ },
+ {
+  "record_id": "R02600",
+  "arxiv_id": "2608.18171",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Looped model architecture study; no recovery or security intervention"
+ }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "record_id": "R03438",
+    "arxiv_id": "2610.31916",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Recovery authorization obligations with conformance evaluation on LangGraph and Temporal agent hosts"
+  },
+  {
+    "record_id": "R03439",
+    "arxiv_id": "2610.31974",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Provenance binding defense with taint tracking blocks tainted MCP tool calls"
+  },
+  {
+    "record_id": "R03440",
+    "arxiv_id": "2610.31985",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Studies benign cooperation bypassing oversight; possible mitigation truncated in abstract"
+  },
+  {
+    "record_id": "R03442",
+    "arxiv_id": "2610.32155",
+    "decision": "include",
+    "code": "INC",
+    "reason": "KnotScryer detects insecure skill compositions via capability-flow analysis; runtime guard"
+  },
+  {
+    "record_id": "R03444",
+    "arxiv_id": "2610.32285",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Benchmark evaluates harness mechanisms including verification, governance, lifecycle components"
+  },
+  {
+    "record_id": "R03446",
+    "arxiv_id": "2610.32531",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Near-target injection attack benchmark; no defense or recovery evaluation"
+  },
+  {
+    "record_id": "R03447",
+    "arxiv_id": "2610.32555",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Fault-injection middleware empirically evaluates agent fault tolerance to MCP tool failures"
+  },
+  {
+    "record_id": "R03450",
+    "arxiv_id": "2610.33108",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Runtime contract evaluator gates tool invocation with block modes and shadow analysis"
+  },
+  {
+    "record_id": "R01353",
+    "arxiv_id": "2604.02478",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Agent-automated V&V for control-system faults; application, no agent recovery mechanism"
+  },
+  {
+    "record_id": "R01354",
+    "arxiv_id": "2604.02547",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Empirical failure-cause analysis of coding agents; no recovery or fail-safe mechanism"
+  },
+  {
+    "record_id": "R01356",
+    "arxiv_id": "2604.02947",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Harmful-behavior benchmark for computer-use agents; no defense or recovery evaluation"
+  },
+  {
+    "record_id": "R01359",
+    "arxiv_id": "2604.03070",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Empirical credential-leakage study of agent skills; attack analysis without defense"
+  },
+  {
+    "record_id": "R01360",
+    "arxiv_id": "2604.03131",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Systematic security evaluation exposing agent vulnerabilities; attack benchmark without defense"
+  },
+  {
+    "record_id": "R01364",
+    "arxiv_id": "2604.03610",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Autonomous program repair application; repairs software, not agent failure recovery"
+  },
+  {
+    "record_id": "R01365",
+    "arxiv_id": "2604.03870",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Uncovers indirect injection vulnerabilities across frameworks; attack study without defense"
+  },
+  {
+    "record_id": "R01367",
+    "arxiv_id": "2604.04035",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Attack plus ARM runtime reference monitor mediating tool invocations against leakage"
+  },
+  {
+    "record_id": "R01368",
+    "arxiv_id": "2604.04131",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Guarded operators, trace verifier, and repair invocation for tool-augmented reasoning"
+  },
+  {
+    "record_id": "R01371",
+    "arxiv_id": "2604.04269",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Position paper proposes verification for trajectory integrity; proposed mechanism truncated"
+  },
+  {
+    "record_id": "R01372",
+    "arxiv_id": "2604.04426",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Network-level guardrails against supply-chain injections with evaluation benchmark"
+  },
+  {
+    "record_id": "R01373",
+    "arxiv_id": "2604.04660",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Persistent runtime with git-backed recovery and normative safety gating"
+  },
+  {
+    "record_id": "R01376",
+    "arxiv_id": "2604.05172",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Safety benchmark measuring agent unsafe actions; snapshot/restore is evaluation infrastructure"
+  },
+  {
+    "record_id": "R01377",
+    "arxiv_id": "2604.05229",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Layered translation method producing enforceable runtime guardrails for agentic AI"
+  },
+  {
+    "record_id": "R01381",
+    "arxiv_id": "2604.05969",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Formal MCP security framework with verification models and defense mechanisms"
+  },
+  {
+    "record_id": "R01389",
+    "arxiv_id": "2604.07223",
+    "decision": "include",
+    "code": "INC",
+    "reason": "TraceSafe-Bench evaluates guardrails on multi-step tool-calling trajectories"
+  },
+  {
+    "record_id": "R01391",
+    "arxiv_id": "2604.07395",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Execution-state monitoring loop surfaces grasp failures for recovery decisions"
+  },
+  {
+    "record_id": "R01392",
+    "arxiv_id": "2604.07536",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Prevents tool poisoning via trusted description generation; defense framework"
+  },
+  {
+    "record_id": "R01393",
+    "arxiv_id": "2604.07551",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Defense-placement taxonomy with coverage analysis of MCP mitigation responsibilities"
+  },
+  {
+    "record_id": "R01398",
+    "arxiv_id": "2604.08059",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Rollback and recovery checks for AI components; tool-calling agent status unclear"
+  },
+  {
+    "record_id": "R02602",
+    "arxiv_id": "2608.18351",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Task-conditioned least-privilege permission control with audited actions for MCP agents"
+  },
+  {
+    "record_id": "R02606",
+    "arxiv_id": "2608.18565",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Verification-gated harness with completion gate and bounded repair for code generation"
+  },
+  {
+    "record_id": "R02611",
+    "arxiv_id": "2608.19303",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Outcome monitors detect silent tool failures and afford recovery; injected-failure evaluation"
+  },
+  {
+    "record_id": "R02613",
+    "arxiv_id": "2608.19741",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Sandbox benchmark measuring policy compliance and collateral effects; no fail-safe mechanism"
+  },
+  {
+    "record_id": "R02615",
+    "arxiv_id": "2608.19861",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Policy compiled into workflow graph with proactive verifier enforcing policy compliance"
+  },
+  {
+    "record_id": "R02621",
+    "arxiv_id": "2608.20481",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Prevents cross-domain resource abuse in MCP; mitigation framework"
+  },
+  {
+    "record_id": "R02624",
+    "arxiv_id": "2608.20571",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Agentic simulation framework with screening/falsification/recovery loop and automatic repair"
+  },
+  {
+    "record_id": "R02627",
+    "arxiv_id": "2608.20658",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Authority-pressure attack benchmark for context disclosure; no defense proposed"
+  },
+  {
+    "record_id": "R02628",
+    "arxiv_id": "2608.21027",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Comparison-only tiny advisors provide constructive runtime intervention and recovery direction"
+  },
+  {
+    "record_id": "R02629",
+    "arxiv_id": "2608.21101",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Progressive multi-tier security monitor across agent control-loop lifecycle"
+  },
+  {
+    "record_id": "R02630",
+    "arxiv_id": "2608.21126",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Contract-governed framework with explicit grants governing task-effect lifecycle"
+  },
+  {
+    "record_id": "R02633",
+    "arxiv_id": "2608.21230",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Memory poisoning attack study; existing screening shown insufficient, no new defense"
+  },
+  {
+    "record_id": "R02636",
+    "arxiv_id": "2608.21500",
+    "decision": "include",
+    "code": "INC",
+    "reason": "On-policy distillation defense training against adaptive prompt injections"
+  },
+  {
+    "record_id": "R02643",
+    "arxiv_id": "2608.22248",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Adaptive ensemble guard defends against indirect prompt injection with reduced over-refusal"
+  },
+  {
+    "record_id": "R02647",
+    "arxiv_id": "2608.22510",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Trace-aware benchmark measuring runtime failures; no recovery or fail-safe evaluation"
+  },
+  {
+    "record_id": "R02649",
+    "arxiv_id": "2608.22657",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Every planned action verified against capabilities and constraints before actuation"
+  },
+  {
+    "record_id": "R02650",
+    "arxiv_id": "2608.22676",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Identifies tool-failure types and appropriate recovery responses for tool agents"
+  },
+  {
+    "record_id": "R00151",
+    "arxiv_id": "2411.13547",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Error-characterization benchmark for tool-use failures; no recovery mechanism evaluated"
+  },
+  {
+    "record_id": "R00155",
+    "arxiv_id": "2411.17636",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Multi-agent manipulation framework with supervisor; failure handling evidence truncated"
+  },
+  {
+    "record_id": "R00157",
+    "arxiv_id": "2412.02776",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Offensive CTF capability demonstration; no defense or recovery evaluation"
+  },
+  {
+    "record_id": "R00162",
+    "arxiv_id": "2412.08445",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Development framework with resumable tapes; checkpointing is infrastructure, not fail-safe"
+  },
+  {
+    "record_id": "R00163",
+    "arxiv_id": "2412.10198",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Adversarial tool injection attack framework; no defense or recovery evaluation"
+  }
+]

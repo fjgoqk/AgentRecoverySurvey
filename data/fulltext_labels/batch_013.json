@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R00332",
+    "arxiv_id": "2506.04625",
+    "decision": "include",
+    "code": "I",
+    "reason": "Tool-calling LLM; EXPLORE error-reflection-correction mechanism; empirical on StableToolBench/RefineToolBench"
+  },
+  {
+    "record_id": "R00338",
+    "arxiv_id": "2506.07564",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Core contribution is IFC security protocol; rollback/WAL secondary, not recovery-centric"
+  },
+  {
+    "record_id": "R00533",
+    "arxiv_id": "2509.18847",
+    "decision": "include",
+    "code": "I",
+    "reason": "Structured reflection repairs erroneous tool calls; RL-trained recovery; empirical benchmarks"
+  },
+  {
+    "record_id": "R02260",
+    "arxiv_id": "2607.13884",
+    "decision": "include",
+    "code": "I",
+    "reason": "Memory graph of correction knowledge guides agent failure recovery; evaluated on ALFWorld/ScienceWorld"
+  },
+  {
+    "record_id": "R02264",
+    "arxiv_id": "2607.14145",
+    "decision": "include",
+    "code": "I",
+    "reason": "Counterfactual anchors recover failed tool-use trajectories; internalized via post-training; empirical"
+  }
+]

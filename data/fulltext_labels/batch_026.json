@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R03171",
+    "arxiv_id": "2610.05241",
+    "decision": "include",
+    "code": null,
+    "reason": "Repairs corrupted persistent agent state before actions; empirical coding-agent evaluation."
+  },
+  {
+    "record_id": "R02154",
+    "arxiv_id": "2606.31392",
+    "decision": "include",
+    "code": null,
+    "reason": "Trains tool agents to reflect and correct after tool failures; GTA/GAIA benchmarks."
+  },
+  {
+    "record_id": "R02157",
+    "arxiv_id": "2607.00334",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Runtime safety governance evaluated on robotic CPS, not tool-calling LLM agents."
+  },
+  {
+    "record_id": "R02167",
+    "arxiv_id": "2607.01767",
+    "decision": "include",
+    "code": null,
+    "reason": "Planning-graph repair localizes and corrects failure cores; empirical agent benchmarks."
+  },
+  {
+    "record_id": "R00627",
+    "arxiv_id": "2510.13727",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Control-theoretic guardrail prevents hazards proactively, not post-failure recovery mechanism."
+  }
+]

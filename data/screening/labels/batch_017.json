@@ -1,0 +1,352 @@
+[
+  {
+    "record_id": "R00801",
+    "arxiv_id": "2512.15790",
+    "decision": "include",
+    "code": "security",
+    "reason": "Attack evaluation on LLM agent memory; adversarial robustness"
+  },
+  {
+    "record_id": "R00802",
+    "arxiv_id": "2512.15813",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Abstract truncated; instability fix unclear whether recovery or verification"
+  },
+  {
+    "record_id": "R00803",
+    "arxiv_id": "2512.16279",
+    "decision": "include",
+    "code": "runtime_verification",
+    "reason": "Runtime machine-checkable safety enforcement for tool-using agents"
+  },
+  {
+    "record_id": "R00804",
+    "arxiv_id": "2512.16301",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Survey of adaptation methods, not original research"
+  },
+  {
+    "record_id": "R00805",
+    "arxiv_id": "2512.16733",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Capability prediction method, no recovery or security intervention"
+  },
+  {
+    "record_id": "R00806",
+    "arxiv_id": "2512.16962",
+    "decision": "include",
+    "code": "security",
+    "reason": "Memory poisoning attack evaluation on LLM agents"
+  },
+  {
+    "record_id": "R00807",
+    "arxiv_id": "2512.17259",
+    "decision": "include",
+    "code": "runtime_verification",
+    "reason": "Runtime attestation and audit verification gates for agent actions"
+  },
+  {
+    "record_id": "R00808",
+    "arxiv_id": "2512.19126",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "RL reward design for tool use, no recovery or security"
+  },
+  {
+    "record_id": "R00809",
+    "arxiv_id": "2512.19769",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Workflow DSL framework, no recovery or security intervention"
+  },
+  {
+    "record_id": "R00810",
+    "arxiv_id": "2512.19799",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Physics research agent benchmark, no recovery or security"
+  },
+  {
+    "record_id": "R00811",
+    "arxiv_id": "2512.20275",
+    "decision": "include",
+    "code": "runtime_verification",
+    "reason": "Deterministic SHACL verification constrains LLM agent planning"
+  },
+  {
+    "record_id": "R00812",
+    "arxiv_id": "2512.20396",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Java bytecode analysis tool, no LLM agent"
+  },
+  {
+    "record_id": "R00813",
+    "arxiv_id": "2512.20469",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Infrastructure paper; security hints truncated, evidence insufficient"
+  },
+  {
+    "record_id": "R00814",
+    "arxiv_id": "2512.20985",
+    "decision": "include",
+    "code": "runtime_verification",
+    "reason": "Blockchain runtime monitoring and policy enforcement of agent actions"
+  },
+  {
+    "record_id": "R00815",
+    "arxiv_id": "2512.20986",
+    "decision": "include",
+    "code": "security",
+    "reason": "Autonomous defense against prompt injection in LLM systems"
+  },
+  {
+    "record_id": "R00816",
+    "arxiv_id": "2512.20996",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Traffic simulation application agent, no recovery or security"
+  },
+  {
+    "record_id": "R00817",
+    "arxiv_id": "2512.21431",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Code testing framework, not a tool-calling agent study"
+  },
+  {
+    "record_id": "R00818",
+    "arxiv_id": "2512.21871",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "LVLM copyright compliance, no tool-calling agents"
+  },
+  {
+    "record_id": "R00819",
+    "arxiv_id": "2512.21907",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Biology analysis benchmark, no recovery or security"
+  },
+  {
+    "record_id": "R00820",
+    "arxiv_id": "2512.22076",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "SMT reverse engineering tool, no LLM agent"
+  },
+  {
+    "record_id": "R00821",
+    "arxiv_id": "2512.22211",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Conceptual risk governance framework, no recovery or security evaluation"
+  },
+  {
+    "record_id": "R00822",
+    "arxiv_id": "2512.22608",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Roleplay investor simulation, agents not tool-calling"
+  },
+  {
+    "record_id": "R00823",
+    "arxiv_id": "2512.23328",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Spatial reasoning benchmark, no recovery or security"
+  },
+  {
+    "record_id": "R00824",
+    "arxiv_id": "2512.23412",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "TIR agent capability system, no recovery or security"
+  },
+  {
+    "record_id": "R00825",
+    "arxiv_id": "2512.23480",
+    "decision": "include",
+    "code": "security",
+    "reason": "Agentic defense and vulnerability mitigation for supply chain security"
+  },
+  {
+    "record_id": "R00826",
+    "arxiv_id": "2512.23557",
+    "decision": "include",
+    "code": "security",
+    "reason": "Multimodal prompt injection defense for agentic systems"
+  },
+  {
+    "record_id": "R00827",
+    "arxiv_id": "2512.23738",
+    "decision": "include",
+    "code": "runtime_verification",
+    "reason": "Runtime guarantees enforcing temporal constraints on agent actions"
+  },
+  {
+    "record_id": "R00828",
+    "arxiv_id": "2512.23747",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Code model training, not a tool-calling agent study"
+  },
+  {
+    "record_id": "R00829",
+    "arxiv_id": "2512.23809",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Federated learning security, not LLM tool-calling agents"
+  },
+  {
+    "record_id": "R00830",
+    "arxiv_id": "2512.23880",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Skill acquisition framework, no recovery or security"
+  },
+  {
+    "record_id": "R00831",
+    "arxiv_id": "2512.24189",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Protocol standardization; security hints truncated, evidence insufficient"
+  },
+  {
+    "record_id": "R00832",
+    "arxiv_id": "2512.24565",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Tool-use capability benchmark, no failure or security evaluation"
+  },
+  {
+    "record_id": "R00833",
+    "arxiv_id": "2512.24661",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Capability self-prediction study, no recovery mechanism"
+  },
+  {
+    "record_id": "R00834",
+    "arxiv_id": "2601.00086",
+    "decision": "include",
+    "code": "tool_failure",
+    "reason": "Rules distilled from tool failure traces improve reliability"
+  },
+  {
+    "record_id": "R00835",
+    "arxiv_id": "2601.00809",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Mentions isolated tool access; truncation prevents confirming execution isolation"
+  },
+  {
+    "record_id": "R00836",
+    "arxiv_id": "2601.01241",
+    "decision": "include",
+    "code": "isolation;security",
+    "reason": "WASM sandboxing and runtime audit of MCP tools"
+  },
+  {
+    "record_id": "R00837",
+    "arxiv_id": "2601.01320",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Vulnerability prediction benchmark, not tool-calling agents"
+  },
+  {
+    "record_id": "R00838",
+    "arxiv_id": "2601.01673",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Reverse engineering framework, no agent recovery or security evaluation"
+  },
+  {
+    "record_id": "R00839",
+    "arxiv_id": "2601.01743",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Survey of agent architectures, not original research"
+  },
+  {
+    "record_id": "R00840",
+    "arxiv_id": "2601.01831",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Epidemiological surveillance application, no recovery or security"
+  },
+  {
+    "record_id": "R00841",
+    "arxiv_id": "2601.01857",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Targets execution failures and robustness; unclear whether recovery mechanism evaluated"
+  },
+  {
+    "record_id": "R00842",
+    "arxiv_id": "2601.02399",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Professional software benchmark, no recovery or security"
+  },
+  {
+    "record_id": "R00843",
+    "arxiv_id": "2601.02577",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Orchestration framework, no recovery or security intervention"
+  },
+  {
+    "record_id": "R00844",
+    "arxiv_id": "2601.02643",
+    "decision": "include",
+    "code": "recovery",
+    "reason": "Query repair recovers from infeasible tool query results"
+  },
+  {
+    "record_id": "R00845",
+    "arxiv_id": "2601.02663",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Planning and tools cost benchmark, no recovery or security"
+  },
+  {
+    "record_id": "R00846",
+    "arxiv_id": "2601.02669",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Fact-checking benchmark, no recovery or security"
+  },
+  {
+    "record_id": "R00847",
+    "arxiv_id": "2601.02749",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Position chapter on agentic AI, not original research"
+  },
+  {
+    "record_id": "R00848",
+    "arxiv_id": "2601.03204",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Context management framework, no fault recovery mechanism"
+  },
+  {
+    "record_id": "R00849",
+    "arxiv_id": "2601.03281",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "UAV safety benchmark, no attack-defense or recovery evaluation"
+  },
+  {
+    "record_id": "R00850",
+    "arxiv_id": "2601.03315",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Failure-mode case study, no recovery mechanism evaluated"
+  }
+]

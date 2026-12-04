@@ -1,0 +1,352 @@
+[
+  {
+    "record_id": "R02201",
+    "arxiv_id": "2607.05975",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Network lifecycle automation; no recovery or security intervention"
+  },
+  {
+    "record_id": "R02202",
+    "arxiv_id": "2607.06008",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Multilingual workflow benchmark; no recovery or security intervention"
+  },
+  {
+    "record_id": "R02203",
+    "arxiv_id": "2607.06140",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Post-training data curation; failures only as training signal"
+  },
+  {
+    "record_id": "R02204",
+    "arxiv_id": "2607.06273",
+    "decision": "include",
+    "code": null,
+    "reason": "Runtime diagnosis and guided recovery for tool-agent trajectory failures"
+  },
+  {
+    "record_id": "R02205",
+    "arxiv_id": "2607.06341",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Proof generation; formal verification is the task, not runtime gate"
+  },
+  {
+    "record_id": "R02206",
+    "arxiv_id": "2607.06624",
+    "decision": "include",
+    "code": null,
+    "reason": "Trajectory benchmark scores agent self-verification and mistake recovery"
+  },
+  {
+    "record_id": "R02207",
+    "arxiv_id": "2607.06815",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Negotiation agents; no tool calling"
+  },
+  {
+    "record_id": "R02208",
+    "arxiv_id": "2607.07368",
+    "decision": "include",
+    "code": null,
+    "reason": "Evaluates monitoring defenses against distributed attacks in multi-agent control"
+  },
+  {
+    "record_id": "R02209",
+    "arxiv_id": "2607.07405",
+    "decision": "include",
+    "code": null,
+    "reason": "Deterministic runtime gates recover silent policy-violation failures"
+  },
+  {
+    "record_id": "R02210",
+    "arxiv_id": "2607.07461",
+    "decision": "include",
+    "code": null,
+    "reason": "Analyzes MCP server taint vulnerabilities; mitigates via security-aware tool descriptions"
+  },
+  {
+    "record_id": "R02211",
+    "arxiv_id": "2607.07474",
+    "decision": "include",
+    "code": null,
+    "reason": "Grades harm severity of compromised tool-agent actions for red-teaming"
+  },
+  {
+    "record_id": "R02212",
+    "arxiv_id": "2607.07740",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Context-extension method; no tool-calling agents"
+  },
+  {
+    "record_id": "R02213",
+    "arxiv_id": "2607.07774",
+    "decision": "include",
+    "code": null,
+    "reason": "Pre-execution judge gates offensive-security agent tool calls by scope"
+  },
+  {
+    "record_id": "R02214",
+    "arxiv_id": "2607.07820",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Failure recovery listed as supported behavior; training focus, abstract truncated"
+  },
+  {
+    "record_id": "R02215",
+    "arxiv_id": "2607.08028",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Validation contracts unclear as runtime gate; auditability engineering focus"
+  },
+  {
+    "record_id": "R02216",
+    "arxiv_id": "2607.08124",
+    "decision": "include",
+    "code": null,
+    "reason": "Test-time harness evolution adapts tool verification and failure recovery"
+  },
+  {
+    "record_id": "R02217",
+    "arxiv_id": "2607.08147",
+    "decision": "include",
+    "code": null,
+    "reason": "Least-privilege defense confines prompt injection in web agents"
+  },
+  {
+    "record_id": "R02218",
+    "arxiv_id": "2607.08288",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Compliance artifact pipeline; no recovery or security intervention"
+  },
+  {
+    "record_id": "R02219",
+    "arxiv_id": "2607.08395",
+    "decision": "include",
+    "code": null,
+    "reason": "Runtime firewall intercepts unsafe semantic flows before privileged execution"
+  },
+  {
+    "record_id": "R02220",
+    "arxiv_id": "2607.08495",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Access-equity position piece; no recovery or security intervention"
+  },
+  {
+    "record_id": "R02221",
+    "arxiv_id": "2607.08652",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Marketplace simulation; agents not tool-calling"
+  },
+  {
+    "record_id": "R02222",
+    "arxiv_id": "2607.08960",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "SOP execution system; no recovery or security intervention"
+  },
+  {
+    "record_id": "R02223",
+    "arxiv_id": "2607.09016",
+    "decision": "include",
+    "code": null,
+    "reason": "Benchmark tests agent adherence to skill fallback recovery logic"
+  },
+  {
+    "record_id": "R02224",
+    "arxiv_id": "2607.09101",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Unit test generation; no recovery or security intervention"
+  },
+  {
+    "record_id": "R02225",
+    "arxiv_id": "2607.09175",
+    "decision": "include",
+    "code": null,
+    "reason": "Scoped validation gates agentic context updates for reliability"
+  },
+  {
+    "record_id": "R02226",
+    "arxiv_id": "2607.09217",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Theorem proving; verification is the task, not runtime gate"
+  },
+  {
+    "record_id": "R02227",
+    "arxiv_id": "2607.09678",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Message-format relay study; no tool calling"
+  },
+  {
+    "record_id": "R02228",
+    "arxiv_id": "2607.09711",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Skill-learning benchmark; no recovery or security focus"
+  },
+  {
+    "record_id": "R02229",
+    "arxiv_id": "2607.09766",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Norm enforcement in multi-agent games; no tool calling"
+  },
+  {
+    "record_id": "R02230",
+    "arxiv_id": "2607.09770",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Verification protocol for adaptive controllers; tool-calling status unclear"
+  },
+  {
+    "record_id": "R02231",
+    "arxiv_id": "2607.10059",
+    "decision": "include",
+    "code": null,
+    "reason": "Benchmark evaluates abstention under tool failures and irreversible actions"
+  },
+  {
+    "record_id": "R02232",
+    "arxiv_id": "2607.10350",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Robotic AgentOS offers isolation and verification; tool-calling status unclear"
+  },
+  {
+    "record_id": "R02233",
+    "arxiv_id": "2607.10490",
+    "decision": "include",
+    "code": null,
+    "reason": "Benchmark evaluates indirect prompt injection defenses for tool-using agents"
+  },
+  {
+    "record_id": "R02234",
+    "arxiv_id": "2607.10508",
+    "decision": "exclude",
+    "code": "E6",
+    "reason": "Vision paper; no empirical outcomes"
+  },
+  {
+    "record_id": "R02235",
+    "arxiv_id": "2607.10555",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Tool-use reranking efficiency; no recovery or security intervention"
+  },
+  {
+    "record_id": "R02236",
+    "arxiv_id": "2607.10569",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Tool-surface ablation; no recovery or security intervention"
+  },
+  {
+    "record_id": "R02237",
+    "arxiv_id": "2607.10712",
+    "decision": "include",
+    "code": null,
+    "reason": "Evaluates indirect data poisoning attacks on autonomous research agents"
+  },
+  {
+    "record_id": "R02238",
+    "arxiv_id": "2607.11086",
+    "decision": "include",
+    "code": null,
+    "reason": "Large-scale security analysis of runtime MCP servers and scanner reliability"
+  },
+  {
+    "record_id": "R02239",
+    "arxiv_id": "2607.11098",
+    "decision": "include",
+    "code": null,
+    "reason": "Fault-injection workbench reproduces, intervenes, mitigates tool failures"
+  },
+  {
+    "record_id": "R02240",
+    "arxiv_id": "2607.11138",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Tool-routing architecture; no recovery or security intervention"
+  },
+  {
+    "record_id": "R02241",
+    "arxiv_id": "2607.11141",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Portfolio evaluation platform; no recovery or security intervention"
+  },
+  {
+    "record_id": "R02242",
+    "arxiv_id": "2607.11149",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Storage footprint benchmark; no recovery or security intervention"
+  },
+  {
+    "record_id": "R02243",
+    "arxiv_id": "2607.11226",
+    "decision": "include",
+    "code": null,
+    "reason": "Validator enforces hard runtime checks at tool gateway; failures compiled"
+  },
+  {
+    "record_id": "R02244",
+    "arxiv_id": "2607.11307",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Proof autoformalization; verification is the task, not runtime gate"
+  },
+  {
+    "record_id": "R02245",
+    "arxiv_id": "2607.11346",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "SOP program runtime; no recovery or security intervention"
+  },
+  {
+    "record_id": "R02246",
+    "arxiv_id": "2607.11390",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Agent repairs IaC findings; not agent execution failure recovery"
+  },
+  {
+    "record_id": "R02247",
+    "arxiv_id": "2607.11399",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Model routing harness; no recovery or security intervention"
+  },
+  {
+    "record_id": "R02248",
+    "arxiv_id": "2607.11751",
+    "decision": "include",
+    "code": null,
+    "reason": "Analyzes distributed backdoors evading per-step runtime monitors"
+  },
+  {
+    "record_id": "R02249",
+    "arxiv_id": "2607.11818",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Error-correction scenarios present; variant details truncated, intervention unclear"
+  },
+  {
+    "record_id": "R02250",
+    "arxiv_id": "2607.12216",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Context-budget measurement; no recovery or security intervention"
+  }
+]

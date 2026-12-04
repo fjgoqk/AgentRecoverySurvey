@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R03648",
+    "arxiv_id": "2611.15006",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "General agent harness runtime and evaluation framework; recovery not core contribution"
+  },
+  {
+    "record_id": "R03112",
+    "arxiv_id": "2610.00328",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Core contribution is contract-guided repair of failed tool calls with empirical evaluation"
+  },
+  {
+    "record_id": "R03127",
+    "arxiv_id": "2610.02038",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Simulator-grounded decision repair and verified revision with multi-site ablation evaluation"
+  },
+  {
+    "record_id": "R03138",
+    "arxiv_id": "2610.02994",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Core contribution is test-time failure detection and recovery with benchmark evaluation"
+  },
+  {
+    "record_id": "R02278",
+    "arxiv_id": "2607.14903",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Multi-agent evidence-guided repair of failed rehosting environments with large-scale evaluation"
+  }
+]

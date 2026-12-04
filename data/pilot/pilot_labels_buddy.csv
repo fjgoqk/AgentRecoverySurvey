@@ -1,0 +1,41 @@
+record_id,arxiv_id,decision,code,reason
+R00003,2303.11366,include,INC,"Agents reflect on failed trials verbally and retry, recovering from failures"
+R00034,2309.15817,include,INC,Sandboxed emulation evaluates and quantifies tool-agent safety risks
+R00054,2403.02691,include,INC,Benchmarks indirect prompt injection attacks on tool-integrated agents
+R00088,2406.13352,include,INC,Dynamic environment evaluates prompt injection attacks and defenses for tool agents
+R00233,2503.18813,include,INC,CaMeL runtime system layer enforces capability policies against prompt injection
+R00493,2509.01245,exclude,E4,Linux scheduler optimization application; no recovery or security intervention
+R01314,2603.26845,include,INC,Sandboxed GIS agent self-corrects execution errors via error-memory module
+R02064,2606.19242,include,INC,Runtime monitor gates tool calls against GDPR compliance predicates
+R02102,2606.23416,include,INC,Detects malicious third-party agent skills; security defense mechanism
+R02656,2608.23282,include,INC,"Runtime policy verification gates agent actions, emits remedial tool calls"
+R03528,2610.41885,include,INC,Evaluates privacy inference attacks from MCP tool-call traces
+R00426,2507.21504,exclude,E1,Survey of LLM agent evaluation; not original research
+R03627,2611.12014,exclude,E4,Scientific reasoning benchmark; no recovery or security intervention
+R00920,2601.13671,exclude,E1,Review/position paper consolidating orchestration architectures and protocols
+R03671,2611.18504,exclude,E4,Quantum circuit synthesis with verifier-guided search; no agent recovery/security
+R02467,2608.05778,exclude,E4,Study of prompt playbook transfer; no recovery or security intervention
+R02551,2608.13574,include,INC,Permission-mediated runtime isolates and authorizes agent tool execution
+R02285,2607.15439,exclude,E4,Replay verification improves game-solving; not recovery or security
+R01728,2605.16821,exclude,E4,Execution verification for task quality; no recovery/security gate
+R03214,2610.09681,exclude,E4,Cost-efficient theorem proving; no recovery or security intervention
+R02351,2607.23999,include,INC,Benchmark evaluates containment of prompt-injection exposure in tool agents
+R02249,2607.11818,exclude,E4,Visual tool-calling capability benchmark; no recovery or security intervention
+R03456,2610.33475,exclude,E1,Discussion paper on cloud LLM serving infrastructure
+R02998,2609.32021,include,INC,Backdoor attack on tool agents plus detection methods
+R03186,2610.06829,exclude,E4,Conformal verification shapes training rewards; not recovery/security gate
+R03152,2610.04286,exclude,E3,XAI threat reasoning framework; not a tool-calling LLM agent
+R02016,2606.13884,include,INC,Risk-aware gating limits agent actions; least-privilege safety mechanism
+R03082,2609.37457,include,INC,Evidence-gated runtime governance blocks unsafe agent actions deterministically
+R03172,2610.05295,include,INC,Mechanistic analysis of indirect prompt injection with attack interventions
+R02408,2608.00801,exclude,E1,Position note on hardware attestation; not original experimental research
+R01812,2605.26396,exclude,E4,Creativity benchmark for multimodal models; no recovery/security intervention
+R00988,2602.02559,exclude,E4,Experience learning for tool expertise; no recovery or security intervention
+R00012,2305.14323,exclude,E4,Tool-augmented reasoning improvement; no recovery or security intervention
+R02521,2608.09946,exclude,E4,Social service navigation benchmark; no recovery or security focus
+R00336,2506.06622,exclude,E4,MCP financial data grounding application; no recovery/security intervention
+R00459,2508.11126,exclude,E1,Survey of agentic programming techniques; not original research
+R01182,2603.09002,include,INC,Threat modeling and quantitative evaluation of multi-agent security frameworks
+R03351,2610.22779,exclude,E4,Meta-evaluation of verifier reliability; no recovery or security intervention
+R00407,2507.14799,include,INC,Adversarial triggers hijack web agents; prompt injection attack evaluation
+R01847,2605.28914,include,INC,Runtime authority control enforces least privilege on agent actions

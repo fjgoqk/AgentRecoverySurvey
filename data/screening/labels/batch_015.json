@@ -1,0 +1,352 @@
+[
+  {
+    "record_id": "R00701",
+    "arxiv_id": "2511.09178",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Perspective paper on reliability challenges; no original system or evaluation"
+  },
+  {
+    "record_id": "R00702",
+    "arxiv_id": "2511.09572",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Synthetic tool environment generation; no recovery, isolation, or security focus"
+  },
+  {
+    "record_id": "R00703",
+    "arxiv_id": "2511.10899",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Characterizes tool-induced reasoning failure; no recovery or defense mechanism"
+  },
+  {
+    "record_id": "R00704",
+    "arxiv_id": "2511.11169",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "VQA confidence calibration via debate; no tool-calling agents"
+  },
+  {
+    "record_id": "R00705",
+    "arxiv_id": "2511.11933",
+    "decision": "include",
+    "code": "",
+    "reason": "Secure tool-mediated data analysis restricts LLM code execution, isolation-style defense"
+  },
+  {
+    "record_id": "R00706",
+    "arxiv_id": "2511.12164",
+    "decision": "include",
+    "code": "",
+    "reason": "Multi-agent LLM fuzzing for smart contract vulnerability discovery, security evaluation"
+  },
+  {
+    "record_id": "R00707",
+    "arxiv_id": "2511.12294",
+    "decision": "include",
+    "code": "",
+    "reason": "Agentic formal verification gate for LLM-generated CUDA kernels"
+  },
+  {
+    "record_id": "R00708",
+    "arxiv_id": "2511.12908",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Sports video MLLM training; no recovery or security intervention"
+  },
+  {
+    "record_id": "R00709",
+    "arxiv_id": "2511.13254",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Model weight souping; no tool-calling agents"
+  },
+  {
+    "record_id": "R00710",
+    "arxiv_id": "2511.14043",
+    "decision": "include",
+    "code": "",
+    "reason": "Governed agent runtime with runtime-enforced role semantics, execution isolation guarantees"
+  },
+  {
+    "record_id": "R00711",
+    "arxiv_id": "2511.14135",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Fairness constraints in MARL; not LLM tool-calling agents"
+  },
+  {
+    "record_id": "R00712",
+    "arxiv_id": "2511.14631",
+    "decision": "include",
+    "code": "",
+    "reason": "VLM-judge checkpoints enable agent recovery from faulty reasoning paths"
+  },
+  {
+    "record_id": "R00713",
+    "arxiv_id": "2511.14903",
+    "decision": "include",
+    "code": "",
+    "reason": "Framework forces reliable external tool use, addressing tool unreliability"
+  },
+  {
+    "record_id": "R00714",
+    "arxiv_id": "2511.15097",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Artifact-centric trust format; tool-calling agent evaluation evidence unclear"
+  },
+  {
+    "record_id": "R00715",
+    "arxiv_id": "2511.15203",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "SoK taxonomy of existing IPI defenses; not original research"
+  },
+  {
+    "record_id": "R00716",
+    "arxiv_id": "2511.15351",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Multimodal reasoning capability orchestration; no recovery or security intervention"
+  },
+  {
+    "record_id": "R00717",
+    "arxiv_id": "2511.15712",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Blockchain payment authentication; LLM tool-calling agent involvement unclear"
+  },
+  {
+    "record_id": "R00718",
+    "arxiv_id": "2511.15718",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Tool-use trajectory dataset for training; no recovery or security"
+  },
+  {
+    "record_id": "R00719",
+    "arxiv_id": "2511.15759",
+    "decision": "include",
+    "code": "",
+    "reason": "Prompt injection benchmark with multi-layered defense evaluation for RAG agents"
+  },
+  {
+    "record_id": "R00720",
+    "arxiv_id": "2511.15998",
+    "decision": "include",
+    "code": "",
+    "reason": "MCP-based covert C2 attack architecture for red-team agents"
+  },
+  {
+    "record_id": "R00721",
+    "arxiv_id": "2511.16005",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "C++ issue resolution agent; no recovery or security intervention"
+  },
+  {
+    "record_id": "R00722",
+    "arxiv_id": "2511.16347",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Indirect environmental jailbreak on embodied VLM agents; tool-calling status unclear"
+  },
+  {
+    "record_id": "R00723",
+    "arxiv_id": "2511.16708",
+    "decision": "include",
+    "code": "",
+    "reason": "Multi-agent verification layer detecting bugs in LLM-generated patches"
+  },
+  {
+    "record_id": "R00724",
+    "arxiv_id": "2511.17330",
+    "decision": "include",
+    "code": "",
+    "reason": "LLM agent performs formal program verification via proof construction"
+  },
+  {
+    "record_id": "R00725",
+    "arxiv_id": "2511.17729",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Multimodal MCP tool-use benchmark; no recovery or security focus"
+  },
+  {
+    "record_id": "R00726",
+    "arxiv_id": "2511.18114",
+    "decision": "include",
+    "code": "",
+    "reason": "Evaluates agent guardrails and steerability against tool misuse risks"
+  },
+  {
+    "record_id": "R00727",
+    "arxiv_id": "2511.18155",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "eBPF runtime protection agent; LLM tool-calling basis unclear"
+  },
+  {
+    "record_id": "R00728",
+    "arxiv_id": "2511.18438",
+    "decision": "include",
+    "code": "",
+    "reason": "LLM agent hive for firmware vulnerability detection, security evaluation"
+  },
+  {
+    "record_id": "R00729",
+    "arxiv_id": "2511.19171",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "LLM text safety benchmark; no tool-calling agents"
+  },
+  {
+    "record_id": "R00730",
+    "arxiv_id": "2511.19483",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "MCP tool matching and orchestration; no recovery or security"
+  },
+  {
+    "record_id": "R00731",
+    "arxiv_id": "2511.19670",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Binary buffer-overflow verification; no LLM agents involved"
+  },
+  {
+    "record_id": "R00732",
+    "arxiv_id": "2511.20490",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Clinical tumor board decision benchmark; no recovery or security"
+  },
+  {
+    "record_id": "R00733",
+    "arxiv_id": "2511.20597",
+    "decision": "include",
+    "code": "",
+    "reason": "Prompt injection benchmark and prevention for browser agents"
+  },
+  {
+    "record_id": "R00734",
+    "arxiv_id": "2511.20920",
+    "decision": "exclude",
+    "code": "E7",
+    "reason": "Governance, risk, and controls mapping; no technical agent evaluation"
+  },
+  {
+    "record_id": "R00735",
+    "arxiv_id": "2511.21033",
+    "decision": "include",
+    "code": "",
+    "reason": "SMT-backed formal verification gates LLM legal reasoning agents"
+  },
+  {
+    "record_id": "R00736",
+    "arxiv_id": "2511.21380",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Empirical study of dataset adaptation agents; no recovery or security"
+  },
+  {
+    "record_id": "R00737",
+    "arxiv_id": "2511.21742",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Educational QA function-calling pipeline; no recovery or security"
+  },
+  {
+    "record_id": "R00738",
+    "arxiv_id": "2511.21990",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Enterprise agentic safety framework; unclear whether interventions evaluated"
+  },
+  {
+    "record_id": "R00739",
+    "arxiv_id": "2512.00016",
+    "decision": "include",
+    "code": "",
+    "reason": "Agentic hardware design with testbench verification of generated components"
+  },
+  {
+    "record_id": "R00740",
+    "arxiv_id": "2512.00136",
+    "decision": "include",
+    "code": "",
+    "reason": "Empirical security vulnerability evaluation of tool-enabled GPT agents"
+  },
+  {
+    "record_id": "R00741",
+    "arxiv_id": "2512.00215",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Reasoning trace error analysis; no tool-calling agents"
+  },
+  {
+    "record_id": "R00742",
+    "arxiv_id": "2512.00332",
+    "decision": "include",
+    "code": "",
+    "reason": "Provenance-aware attack exploiting multi-turn tool-calling agents, security evaluation"
+  },
+  {
+    "record_id": "R00743",
+    "arxiv_id": "2512.00672",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "ML workflow tool-use benchmark; no recovery or security focus"
+  },
+  {
+    "record_id": "R00744",
+    "arxiv_id": "2512.00966",
+    "decision": "include",
+    "code": "",
+    "reason": "IntentGuard defense mitigates indirect prompt injection in agents"
+  },
+  {
+    "record_id": "R00745",
+    "arxiv_id": "2512.02321",
+    "decision": "include",
+    "code": "",
+    "reason": "MCP tool-supply trust attack, covert resource exploitation evaluation"
+  },
+  {
+    "record_id": "R00746",
+    "arxiv_id": "2512.02418",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Financial document alignment LLM framework; no tool-calling agents"
+  },
+  {
+    "record_id": "R00747",
+    "arxiv_id": "2512.02445",
+    "decision": "include",
+    "code": "",
+    "reason": "Safety and refusal degradation evaluation in long-context tool-calling agents"
+  },
+  {
+    "record_id": "R00748",
+    "arxiv_id": "2512.02589",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "In-editor writing assistant system; no recovery or security focus"
+  },
+  {
+    "record_id": "R00749",
+    "arxiv_id": "2512.03278",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Claim verification over databases; no recovery or security intervention"
+  },
+  {
+    "record_id": "R00750",
+    "arxiv_id": "2512.03318",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Social cooperation generalization evaluation; no tool-calling agents"
+  }
+]

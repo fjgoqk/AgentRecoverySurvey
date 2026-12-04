@@ -1,0 +1,16 @@
+[
+  {
+    "record_id": "R02768",
+    "arxiv_id": "2609.01939",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Smart-contract compensation protocol for agent side effects with testnet deployment and empirical evaluation"
+  },
+  {
+    "record_id": "R00003",
+    "arxiv_id": "2303.11366",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Self-reflection enables retry-based recovery after failed tool-agent trials; extensive benchmark evaluation"
+  }
+]

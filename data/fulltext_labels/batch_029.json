@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R01894",
+    "arxiv_id": "2606.01416",
+    "decision": "include",
+    "code": "I1",
+    "reason": "Self-healing orchestrator maps failures to budgeted recovery actions; fault-injection benchmark evaluation."
+  },
+  {
+    "record_id": "R02321",
+    "arxiv_id": "2607.20488",
+    "decision": "include",
+    "code": "I1",
+    "reason": "Telemetry-triggered runtime restructuring with shadow validation; 720-run experiments with live-tool probe."
+  },
+  {
+    "record_id": "R02348",
+    "arxiv_id": "2607.23929",
+    "decision": "include",
+    "code": "I1",
+    "reason": "Transactional gating plus typed cascading repair of derived records and tool side effects; experiments included."
+  },
+  {
+    "record_id": "R00281",
+    "arxiv_id": "2505.12501",
+    "decision": "include",
+    "code": "I1",
+    "reason": "Disruption-aware multi-agent planning with history-aware local compensation; benchmark case studies."
+  },
+  {
+    "record_id": "R02752",
+    "arxiv_id": "2609.00643",
+    "decision": "include",
+    "code": "I1",
+    "reason": "Validity-guided recovery and rollback for online revisions; repository-grounded replay evaluation."
+  }
+]

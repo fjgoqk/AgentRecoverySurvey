@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R03790",
+    "arxiv_id": "2611.31727",
+    "decision": "include",
+    "code": "I",
+    "reason": "Sub-graph recovery primitive resets failed DAG nodes, preserves siblings; 14,434-run benchmark and ablation evaluation."
+  },
+  {
+    "record_id": "R03794",
+    "arxiv_id": "2611.32085",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Guardrail assessing and rewriting risky memories before reuse; prevents corruption, no post-failure execution recovery."
+  },
+  {
+    "record_id": "R03302",
+    "arxiv_id": "2610.18457",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Reference monitor confining and deferring agent effects; holds/refuses effects, no rollback or recovery mechanism."
+  },
+  {
+    "record_id": "R03329",
+    "arxiv_id": "2610.20780",
+    "decision": "include",
+    "code": "I",
+    "reason": "Learned runtime repair amends failing multi-agent executions; verified-repair dataset and extensive benchmark evaluation."
+  },
+  {
+    "record_id": "R03345",
+    "arxiv_id": "2610.22316",
+    "decision": "include",
+    "code": "I",
+    "reason": "RL-trained steering agent corrects goal drift in tool-using agents; empirical gains on QA benchmarks."
+  }
+]

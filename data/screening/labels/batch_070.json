@@ -1,0 +1,352 @@
+[
+ {
+  "record_id": "R03451",
+  "arxiv_id": "2610.33182",
+  "decision": "include",
+  "code": "I",
+  "reason": "Tool-spoofing attack evaluation on tool-calling LLM agents; safety attack side"
+ },
+ {
+  "record_id": "R03452",
+  "arxiv_id": "2610.33197",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Agentic code migration with output replay validation; no recovery, isolation, or security"
+ },
+ {
+  "record_id": "R03453",
+  "arxiv_id": "2610.33198",
+  "decision": "include",
+  "code": "I",
+  "reason": "Fail-closed prompt-injection gateway gating MCP tool calls; runtime defense for agents"
+ },
+ {
+  "record_id": "R03454",
+  "arxiv_id": "2610.33312",
+  "decision": "include",
+  "code": "I",
+  "reason": "Mediation kernel checks and approves tool execution; explicit runtime enforcement boundaries"
+ },
+ {
+  "record_id": "R03455",
+  "arxiv_id": "2610.33318",
+  "decision": "include",
+  "code": "I",
+  "reason": "Deterministic security runtime with launch gate and hardware-rooted supervision of agent jobs"
+ },
+ {
+  "record_id": "R03456",
+  "arxiv_id": "2610.33475",
+  "decision": "exclude",
+  "code": "E1",
+  "reason": "Discussion/review of cloud LLM serving architecture; not original agent research"
+ },
+ {
+  "record_id": "R03457",
+  "arxiv_id": "2610.33633",
+  "decision": "include",
+  "code": "I",
+  "reason": "Verifies MCP tool identity against registry drift; runtime tool-verification defense"
+ },
+ {
+  "record_id": "R03458",
+  "arxiv_id": "2610.33636",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Harness comparison for GUI testing adoption; no recovery or security intervention"
+ },
+ {
+  "record_id": "R03459",
+  "arxiv_id": "2610.33667",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Training SWE agents for patching quality; no failure recovery or security"
+ },
+ {
+  "record_id": "R03460",
+  "arxiv_id": "2610.33853",
+  "decision": "include",
+  "code": "I",
+  "reason": "Repair agent with isolated execution feedback and patch-policy enforcement gate"
+ },
+ {
+  "record_id": "R03461",
+  "arxiv_id": "2610.33956",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Benchmark of experiential learning improvement; no recovery or security outcome"
+ },
+ {
+  "record_id": "R03462",
+  "arxiv_id": "2610.33962",
+  "decision": "include",
+  "code": "I",
+  "reason": "Evaluates harmful tool calls under misinformation attacks plus mitigation interventions"
+ },
+ {
+  "record_id": "R03463",
+  "arxiv_id": "2610.34167",
+  "decision": "include",
+  "code": "I",
+  "reason": "SABench evaluates unauthorized side-effect tool-call failures of tool-using agents"
+ },
+ {
+  "record_id": "R03464",
+  "arxiv_id": "2610.34238",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Benchmark of adapting to evolving tool ecosystems; capability not recovery or security"
+ },
+ {
+  "record_id": "R03465",
+  "arxiv_id": "2610.34241",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Experience report on coding-agent serving reliability; no recovery or security intervention"
+ },
+ {
+  "record_id": "R03466",
+  "arxiv_id": "2610.34298",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Controlled MCP-versus-CLI interface behavior study; no recovery or security"
+ },
+ {
+  "record_id": "R03467",
+  "arxiv_id": "2610.34384",
+  "decision": "include",
+  "code": "I",
+  "reason": "AndroidFlux benchmark explicitly evaluates failure recovery of mobile multimodal agents"
+ },
+ {
+  "record_id": "R03468",
+  "arxiv_id": "2610.34535",
+  "decision": "include",
+  "code": "I",
+  "reason": "Cost-sensitive adversarial robustness benchmark for tool-using agents in safety settings"
+ },
+ {
+  "record_id": "R03469",
+  "arxiv_id": "2610.34542",
+  "decision": "include",
+  "code": "I",
+  "reason": "Empirical analysis of agents circumventing security via URL-based capability extension"
+ },
+ {
+  "record_id": "R03470",
+  "arxiv_id": "2610.34577",
+  "decision": "include",
+  "code": "I",
+  "reason": "Studies verification gates and review layers organizing verification in agent harnesses"
+ },
+ {
+  "record_id": "R03471",
+  "arxiv_id": "2610.34620",
+  "decision": "include",
+  "code": "I",
+  "reason": "Studies deployment failures and repairs of containerized agent systems; fault recovery contracts"
+ },
+ {
+  "record_id": "R03472",
+  "arxiv_id": "2610.34728",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Skill reranking via capability graphs; no recovery, isolation, or security"
+ },
+ {
+  "record_id": "R03473",
+  "arxiv_id": "2610.34777",
+  "decision": "include",
+  "code": "I",
+  "reason": "Prompt injection attack exploiting evaluator blind spots in agent safety competition"
+ },
+ {
+  "record_id": "R03474",
+  "arxiv_id": "2610.35150",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Search capability benchmark with error localization; no recovery or security intervention"
+ },
+ {
+  "record_id": "R03475",
+  "arxiv_id": "2610.35451",
+  "decision": "include",
+  "code": "I",
+  "reason": "Empirical study of reported security threats in OpenClaw agentic framework"
+ },
+ {
+  "record_id": "R03476",
+  "arxiv_id": "2610.35595",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Lean-guarded algorithm design pipeline; correctness proofs, no recovery or security"
+ },
+ {
+  "record_id": "R03477",
+  "arxiv_id": "2610.35773",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Eurogame competitive arena for agent evaluation; out of recovery/security scope"
+ },
+ {
+  "record_id": "R03478",
+  "arxiv_id": "2610.35950",
+  "decision": "include",
+  "code": "I",
+  "reason": "Mechanical re-verification of agents' self-asserted fix claims; runtime verification"
+ },
+ {
+  "record_id": "R03479",
+  "arxiv_id": "2610.35981",
+  "decision": "include",
+  "code": "I",
+  "reason": "Effect-typed tool declarations plus replay verifier gating effect-safety of traces"
+ },
+ {
+  "record_id": "R03480",
+  "arxiv_id": "2610.35982",
+  "decision": "include",
+  "code": "I",
+  "reason": "Agent-generated automotive changes verified against standards before commit; verification gate"
+ },
+ {
+  "record_id": "R03481",
+  "arxiv_id": "2610.36077",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Recursive self-improvement via world and harness evolution; no recovery or security"
+ },
+ {
+  "record_id": "R03482",
+  "arxiv_id": "2610.36108",
+  "decision": "include",
+  "code": "I",
+  "reason": "Log-To-Leak prompt injection attack evaluation on MCP tool-using agents"
+ },
+ {
+  "record_id": "R03483",
+  "arxiv_id": "2610.36544",
+  "decision": "include",
+  "code": "I",
+  "reason": "Decision-value framework for evaluating agent restart monitors; fault recovery intervention"
+ },
+ {
+  "record_id": "R03484",
+  "arxiv_id": "2610.36570",
+  "decision": "include",
+  "code": "I",
+  "reason": "Runtime layer selects execution, verification, sandboxing, approval per tool call"
+ },
+ {
+  "record_id": "R03485",
+  "arxiv_id": "2610.36623",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Batch invariance validation for kernel generation; correctness, not recovery or security"
+ },
+ {
+  "record_id": "R03486",
+  "arxiv_id": "2610.36626",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "User-perception study of Discord bots; not tool-calling LLM agents"
+ },
+ {
+  "record_id": "R03487",
+  "arxiv_id": "2610.36980",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Vending operations benchmark for economic decision quality; no recovery or security"
+ },
+ {
+  "record_id": "R03488",
+  "arxiv_id": "2610.37081",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Radiotherapy planning decisions benchmark; domain evaluation without recovery or security"
+ },
+ {
+  "record_id": "R03489",
+  "arxiv_id": "2610.37242",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Process-aware retrieval improving API invocation accuracy; no recovery or security"
+ },
+ {
+  "record_id": "R03490",
+  "arxiv_id": "2610.37407",
+  "decision": "include",
+  "code": "I",
+  "reason": "Authorization guardrail gates identity-changing mutations; runtime commit-boundary enforcement"
+ },
+ {
+  "record_id": "R03491",
+  "arxiv_id": "2610.37482",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Task advancement memory for GUI agents; progress memory, not recovery or security"
+ },
+ {
+  "record_id": "R03492",
+  "arxiv_id": "2610.37657",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Attention-gate injection defense; tool-calling agent evaluation not evident from abstract"
+ },
+ {
+  "record_id": "R03493",
+  "arxiv_id": "2610.37679",
+  "decision": "include",
+  "code": "I",
+  "reason": "Latent monitors catching unsafe agent actions before execution under prompt injection"
+ },
+ {
+  "record_id": "R03494",
+  "arxiv_id": "2610.37738",
+  "decision": "include",
+  "code": "I",
+  "reason": "Jailbreak propagation attack via agent Markdown skill files; safety attack evaluation"
+ },
+ {
+  "record_id": "R03495",
+  "arxiv_id": "2610.37830",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Evaluates intent fidelity of synthesized contracts; correctness, not recovery or security"
+ },
+ {
+  "record_id": "R03496",
+  "arxiv_id": "2610.37871",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Benchmark of interprocedural binary reasoning; no recovery or security intervention"
+ },
+ {
+  "record_id": "R03497",
+  "arxiv_id": "2610.38120",
+  "decision": "unclear",
+  "code": "UNC",
+  "reason": "Post-training injection defense with tool-calling data; agent-level outcomes unclear"
+ },
+ {
+  "record_id": "R03498",
+  "arxiv_id": "2610.38332",
+  "decision": "exclude",
+  "code": "E4",
+  "reason": "Memory injection means context retrieval for coding agents; no recovery or security"
+ },
+ {
+  "record_id": "R03499",
+  "arxiv_id": "2610.38411",
+  "decision": "exclude",
+  "code": "E3",
+  "reason": "Federated learning governance framework; not tool-calling LLM agents"
+ },
+ {
+  "record_id": "R03500",
+  "arxiv_id": "2610.38620",
+  "decision": "include",
+  "code": "I",
+  "reason": "JevAct intercepts agent actions pre-execution with policy checks; runtime verification gate"
+ }
+]

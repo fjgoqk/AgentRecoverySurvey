@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R01829",
+    "arxiv_id": "2605.27630",
+    "decision": "include",
+    "code": "I",
+    "reason": "Evidence-driven verification and repair of generated tool-executing optimization agents; empirical evaluation on 40 scenarios."
+  },
+  {
+    "record_id": "R01844",
+    "arxiv_id": "2605.28617",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Typed safety, atomicity, capability and IFC guarantees; only compile-error retry, no recovery mechanism."
+  },
+  {
+    "record_id": "R02964",
+    "arxiv_id": "2609.27871",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Core is guardrail verification instrument and formal proofs; repair relation itself not empirically evaluated."
+  },
+  {
+    "record_id": "R02971",
+    "arxiv_id": "2609.29015",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Self-healing over plain LLM task solvers in QA benchmarks; no tool-based environment interaction."
+  },
+  {
+    "record_id": "R00330",
+    "arxiv_id": "2506.03691",
+    "decision": "include",
+    "code": "I",
+    "reason": "Tool-calling LLM agent performs CI/CD failure RCA and automated remediation; benchmark plus industrial deployment."
+  }
+]

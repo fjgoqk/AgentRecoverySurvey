@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R00787",
+    "arxiv_id": "2512.12806",
+    "decision": "include",
+    "code": "I",
+    "reason": "Transactional snapshot-rollback mechanism for coding agents; testbed evaluation of interception and rollback."
+  },
+  {
+    "record_id": "R03287",
+    "arxiv_id": "2610.16725",
+    "decision": "include",
+    "code": "I",
+    "reason": "Trace-driven diagnosis and harness revision to repair agent failures; benchmark evaluation across three environments."
+  },
+  {
+    "record_id": "R03299",
+    "arxiv_id": "2610.17953",
+    "decision": "include",
+    "code": "I",
+    "reason": "Trains tool agents to reflect and recover from noisy tool failures; extensive benchmark evaluation."
+  },
+  {
+    "record_id": "R03716",
+    "arxiv_id": "2611.23353",
+    "decision": "include",
+    "code": "I",
+    "reason": "Ledger and reconciliation recovery mechanisms for agent tool actions; large-scale fault-injection evaluation."
+  },
+  {
+    "record_id": "R01070",
+    "arxiv_id": "2602.14849",
+    "decision": "include",
+    "code": "I",
+    "reason": "Transactional commit/abort with compensation for tool effects; fault-injection recovery evaluation on agent workloads."
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "record_id": "R03409",
+    "arxiv_id": "2610.28989",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Policy guard training and benchmark; guardrail prevention, no recovery"
+  },
+  {
+    "record_id": "R03423",
+    "arxiv_id": "2610.30738",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Replayable security diagnosis and provenance; monitoring, no recovery mechanism"
+  },
+  {
+    "record_id": "R03424",
+    "arxiv_id": "2610.30933",
+    "decision": "include",
+    "code": "INC",
+    "reason": "RL reflection-guided error recovery for long-horizon tool agents; empirical"
+  },
+  {
+    "record_id": "R03425",
+    "arxiv_id": "2610.31062",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Neurosymbolic policy guardrail compilation; enforcement only, no recovery"
+  },
+  {
+    "record_id": "R03427",
+    "arxiv_id": "2610.31130",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Offline verification identifiability theory and benchmark; monitoring, no recovery"
+  },
+  {
+    "record_id": "R03428",
+    "arxiv_id": "2610.31372",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Research-integrity violation detection framework; monitoring-centric, no recovery mechanism"
+  },
+  {
+    "record_id": "R03429",
+    "arxiv_id": "2610.31376",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Petri-net supervisory control prevents unsafe tool execution; no recovery"
+  },
+  {
+    "record_id": "R03430",
+    "arxiv_id": "2610.31461",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Macro-to-micro fallback recovers macro-skill failures in coding agents; runtime system"
+  },
+  {
+    "record_id": "R03432",
+    "arxiv_id": "2610.31650",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Benchmark measuring safety and evidence recovery; evaluation only, no mechanism"
+  },
+  {
+    "record_id": "R03437",
+    "arxiv_id": "2610.31789",
+    "decision": "exclude",
+    "code": "E9",
+    "reason": "Capability-centric learning paradigm; skill refinement loop, not failure recovery"
+  },
+  {
+    "record_id": "R01100",
+    "arxiv_id": "2602.20064",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Information-flow control calculus for prompt injection; isolation, no recovery"
+  },
+  {
+    "record_id": "R02903",
+    "arxiv_id": "2609.19587",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Red-teaming attack on blocking monitors; attack only, no defense"
+  },
+  {
+    "record_id": "R02904",
+    "arxiv_id": "2609.19630",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Authorization decision benchmark for voice commands; evaluation only"
+  },
+  {
+    "record_id": "R02906",
+    "arxiv_id": "2609.20211",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Verification-status laundering attack study; no defense or recovery"
+  },
+  {
+    "record_id": "R02912",
+    "arxiv_id": "2609.22076",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Payment authorization attack benchmark; evaluation only, no mechanism"
+  },
+  {
+    "record_id": "R02913",
+    "arxiv_id": "2609.22178",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Safety-aware post-training for computer-use agents; refusal policy, not recovery"
+  },
+  {
+    "record_id": "R02916",
+    "arxiv_id": "2609.22476",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Governance layer enforcing whitelists and budgets; guardrail, no recovery"
+  },
+  {
+    "record_id": "R02917",
+    "arxiv_id": "2609.22510",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Explosive prompt attack and injection prevention; guardrail, no recovery"
+  },
+  {
+    "record_id": "R02918",
+    "arxiv_id": "2609.22573",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Zero-trust authorization and discovery for MCP; access control, no recovery"
+  },
+  {
+    "record_id": "R02922",
+    "arxiv_id": "2609.22949",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Prompt injection threat model and perimeter defense; guardrail, no recovery"
+  },
+  {
+    "record_id": "R02924",
+    "arxiv_id": "2609.23226",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Position paper arguing system-level security assessment for agent software"
+  },
+  {
+    "record_id": "R02929",
+    "arxiv_id": "2609.23498",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Authorization drift guard at tool boundary; enforcement, no recovery"
+  },
+  {
+    "record_id": "R02935",
+    "arxiv_id": "2609.24077",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Admission control via resource leases; guardrail, no recovery"
+  },
+  {
+    "record_id": "R02936",
+    "arxiv_id": "2609.24130",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Admission control gate for self-modification; guardrail, not failure recovery"
+  },
+  {
+    "record_id": "R02938",
+    "arxiv_id": "2609.24165",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Execution-integrity and motor-safety guard; enforcement, no recovery"
+  },
+  {
+    "record_id": "R02940",
+    "arxiv_id": "2609.24446",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Runtime action validation and policy enforcement; guardrail, no recovery"
+  },
+  {
+    "record_id": "R02942",
+    "arxiv_id": "2609.24755",
+    "decision": "exclude",
+    "code": "E7",
+    "reason": "Conceptual epistemic control framework; no mechanism implementation or evaluation"
+  },
+  {
+    "record_id": "R02946",
+    "arxiv_id": "2609.25443",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Signed action passes and admission gating; authorization, no recovery"
+  },
+  {
+    "record_id": "R02947",
+    "arxiv_id": "2609.25686",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Empirical study of task-state enforcement variants; evaluation, no recovery mechanism"
+  },
+  {
+    "record_id": "R02948",
+    "arxiv_id": "2609.26048",
+    "decision": "exclude",
+    "code": "E9",
+    "reason": "Failure-informed prevention policies improve reliability; prevention, not recovery"
+  },
+  {
+    "record_id": "R02949",
+    "arxiv_id": "2609.26072",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Clean-room regeneration recovery after violations; empirical evaluation evidence unclear"
+  },
+  {
+    "record_id": "R02950",
+    "arxiv_id": "2609.26135",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Compositional value-aligned shielding; guardrail, no recovery mechanism"
+  },
+  {
+    "record_id": "R00852",
+    "arxiv_id": "2601.03624",
+    "decision": "exclude",
+    "code": "E9",
+    "reason": "Design patterns for agentic communities; architectural guidance, not recovery"
+  },
+  {
+    "record_id": "R00857",
+    "arxiv_id": "2601.04688",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Verified tool execution with formal guarantees; prevention, no recovery"
+  },
+  {
+    "record_id": "R00859",
+    "arxiv_id": "2601.04795",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Tool-result parsing defense against injection; prevention, no recovery"
+  },
+  {
+    "record_id": "R00866",
+    "arxiv_id": "2601.05467",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Secure transpilation and sandboxed execution; guardrail, no recovery"
+  },
+  {
+    "record_id": "R00867",
+    "arxiv_id": "2601.05755",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Verify-before-commit against tool stream injection; prevention, no recovery"
+  },
+  {
+    "record_id": "R00868",
+    "arxiv_id": "2601.06112",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Reliability benchmark with fault injection; evaluation only, no mechanism"
+  },
+  {
+    "record_id": "R00887",
+    "arxiv_id": "2601.08012",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Verifiable safe tool use via IFC-style constraints; isolation, no recovery"
+  },
+  {
+    "record_id": "R00888",
+    "arxiv_id": "2601.08196",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Regulatory compliance benchmark via logic-guided fuzzing; evaluation only"
+  },
+  {
+    "record_id": "R00894",
+    "arxiv_id": "2601.09923",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Architectural isolation for computer-use agents; isolation, no recovery"
+  },
+  {
+    "record_id": "R00895",
+    "arxiv_id": "2601.10173",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Safety alignment against prompt injection; model-level guardrail, no recovery"
+  },
+  {
+    "record_id": "R00897",
+    "arxiv_id": "2601.10440",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Learned access-control policies for agent actions; permission enforcement, no recovery"
+  },
+  {
+    "record_id": "R01744",
+    "arxiv_id": "2605.17998",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Verify-gated completion admission control; guardrail case study, no recovery"
+  },
+  {
+    "record_id": "R01747",
+    "arxiv_id": "2605.18414",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "MCP proxy enforces tool access control; guardrail, no recovery"
+  },
+  {
+    "record_id": "R01748",
+    "arxiv_id": "2605.18548",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Benchmark for replanning under disruptions; evaluation only, no mechanism"
+  },
+  {
+    "record_id": "R02055",
+    "arxiv_id": "2606.18037",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Source-aware factuality verification of MCP answers; monitoring, no recovery"
+  },
+  {
+    "record_id": "R02059",
+    "arxiv_id": "2606.18550",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Tool contract integrity for causal gating; guardrail, no recovery"
+  },
+  {
+    "record_id": "R02064",
+    "arxiv_id": "2606.19242",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "GDPR compliance runtime monitoring and enforcement; no recovery mechanism"
+  },
+  {
+    "record_id": "R02066",
+    "arxiv_id": "2606.19386",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Runtime monitor calibration analysis; monitoring only, no recovery"
+  }
+]

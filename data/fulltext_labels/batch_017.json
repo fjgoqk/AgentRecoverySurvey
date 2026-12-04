@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R01134",
+    "arxiv_id": "2603.01548",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Deterministic graph reroute recovers from tool failures; empirical evaluation across 19 scenarios."
+  },
+  {
+    "record_id": "R03666",
+    "arxiv_id": "2611.17880",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Verified planning plus runtime enforcement guardrail; blocked-action guidance secondary, recovery not core."
+  },
+  {
+    "record_id": "R03683",
+    "arxiv_id": "2611.19886",
+    "decision": "include",
+    "code": "INC",
+    "reason": "nrepair repairs risky fallback with calibrated guarded monitor; extensive empirical evaluation."
+  },
+  {
+    "record_id": "R03689",
+    "arxiv_id": "2611.20595",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Detection and enforcement with explicit abstention, not recovery; guardrail-only mechanism."
+  },
+  {
+    "record_id": "R03693",
+    "arxiv_id": "2611.20983",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Adaptive retry with diagnosis feedback recovers failed candidate pools; strong benchmark evaluation."
+  }
+]

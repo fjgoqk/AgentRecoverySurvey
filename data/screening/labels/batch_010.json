@@ -1,0 +1,352 @@
+[
+  {
+    "record_id": "R00451",
+    "arxiv_id": "2508.10143",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Disinformation detection agents, no recovery or security intervention"
+  },
+  {
+    "record_id": "R00452",
+    "arxiv_id": "2508.10414",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "MCP parametric music control, no recovery or security focus"
+  },
+  {
+    "record_id": "R00453",
+    "arxiv_id": "2508.10501",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Medical reasoning agents, safety only as motivation"
+  },
+  {
+    "record_id": "R00454",
+    "arxiv_id": "2508.10760",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Drug design workflow agents, no recovery or security intervention"
+  },
+  {
+    "record_id": "R00455",
+    "arxiv_id": "2508.10769",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Human perception dataset study, no tool-calling agent system"
+  },
+  {
+    "record_id": "R00456",
+    "arxiv_id": "2508.10925",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Model card, secondary technical report not original study"
+  },
+  {
+    "record_id": "R00457",
+    "arxiv_id": "2508.10991",
+    "decision": "include",
+    "code": null,
+    "reason": "Layered defense detecting prompt injection and exfiltration in MCP tool agents"
+  },
+  {
+    "record_id": "R00458",
+    "arxiv_id": "2508.11027",
+    "decision": "include",
+    "code": null,
+    "reason": "Benchmark evaluating agent recovery from external function-call failures"
+  },
+  {
+    "record_id": "R00459",
+    "arxiv_id": "2508.11126",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Survey of agentic programming, secondary literature"
+  },
+  {
+    "record_id": "R00460",
+    "arxiv_id": "2508.12175",
+    "decision": "include",
+    "code": null,
+    "reason": "Real-world prompt injection attacks evaluated on production LLM assistants"
+  },
+  {
+    "record_id": "R00461",
+    "arxiv_id": "2508.12259",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Zero-trust agentic web architecture; runtime isolation evaluation unclear"
+  },
+  {
+    "record_id": "R00462",
+    "arxiv_id": "2508.12412",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "MAS failure detection framework; unclear if recovery or runtime gates evaluated"
+  },
+  {
+    "record_id": "R00463",
+    "arxiv_id": "2508.12538",
+    "decision": "include",
+    "code": null,
+    "reason": "Exploit toolkit benchmarking tool poisoning attacks on MCP agents"
+  },
+  {
+    "record_id": "R00464",
+    "arxiv_id": "2508.12566",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Probes MCP tool-use behavior, no recovery or security outcomes"
+  },
+  {
+    "record_id": "R00465",
+    "arxiv_id": "2508.13201",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Omics agent capability benchmark, no recovery or security evaluation"
+  },
+  {
+    "record_id": "R00466",
+    "arxiv_id": "2508.13220",
+    "decision": "include",
+    "code": null,
+    "reason": "Systematic MCP security benchmark with 17 attack types"
+  },
+  {
+    "record_id": "R00467",
+    "arxiv_id": "2508.13413",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "VR reverse-engineering assistant, no recovery or security intervention"
+  },
+  {
+    "record_id": "R00468",
+    "arxiv_id": "2508.13774",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Evaluates MCP tool correctness, no failure recovery or security"
+  },
+  {
+    "record_id": "R00469",
+    "arxiv_id": "2508.14323",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Retriever reduces unnecessary tool calls, no recovery or security"
+  },
+  {
+    "record_id": "R00470",
+    "arxiv_id": "2508.14635",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Multi-agent rescue coordination planning, no recovery or security intervention"
+  },
+  {
+    "record_id": "R00471",
+    "arxiv_id": "2508.14704",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "MCP tool-use benchmark, no recovery or security evaluation"
+  },
+  {
+    "record_id": "R00472",
+    "arxiv_id": "2508.14880",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Medical deep research agent, no recovery or security intervention"
+  },
+  {
+    "record_id": "R00473",
+    "arxiv_id": "2508.14925",
+    "decision": "include",
+    "code": null,
+    "reason": "Benchmarks tool poisoning attacks on real-world MCP servers"
+  },
+  {
+    "record_id": "R00474",
+    "arxiv_id": "2508.15310",
+    "decision": "include",
+    "code": null,
+    "reason": "Tool dependency graph defense against indirect prompt injection"
+  },
+  {
+    "record_id": "R00475",
+    "arxiv_id": "2508.15754",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Belief revision study on tool evidence, no recovery or security"
+  },
+  {
+    "record_id": "R00476",
+    "arxiv_id": "2508.15760",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "MCP stress-test benchmark, no recovery or security outcomes"
+  },
+  {
+    "record_id": "R00477",
+    "arxiv_id": "2508.18675",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Conceptual vision paper, no empirical recovery or security study"
+  },
+  {
+    "record_id": "R00478",
+    "arxiv_id": "2508.18781",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Animation generation multi-agent system, no recovery or security"
+  },
+  {
+    "record_id": "R00479",
+    "arxiv_id": "2508.19097",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Survey of medical reasoning LLMs, secondary literature"
+  },
+  {
+    "record_id": "R00480",
+    "arxiv_id": "2508.19267",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Layered security protocol proposal; empirical evaluation unclear"
+  },
+  {
+    "record_id": "R00481",
+    "arxiv_id": "2508.19461",
+    "decision": "include",
+    "code": null,
+    "reason": "Red-teaming monitors detecting covert misbehavior in tool-calling agents"
+  },
+  {
+    "record_id": "R00482",
+    "arxiv_id": "2508.19500",
+    "decision": "include",
+    "code": null,
+    "reason": "Red-team chaining authorized MCP tool operations into harmful attacks"
+  },
+  {
+    "record_id": "R00483",
+    "arxiv_id": "2508.20412",
+    "decision": "include",
+    "code": null,
+    "reason": "Decision-level guardrail detecting tool metadata poisoning in MCP agents"
+  },
+  {
+    "record_id": "R00484",
+    "arxiv_id": "2508.20637",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Graph algorithm tool agent, no recovery or security intervention"
+  },
+  {
+    "record_id": "R00485",
+    "arxiv_id": "2508.20816",
+    "decision": "include",
+    "code": null,
+    "reason": "Multi-agent autonomous penetration testing with exploit validation"
+  },
+  {
+    "record_id": "R00486",
+    "arxiv_id": "2508.20890",
+    "decision": "include",
+    "code": null,
+    "reason": "Benchmark and detector for evolving prompt injection attacks"
+  },
+  {
+    "record_id": "R00487",
+    "arxiv_id": "2508.20931",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Input reformulation improves tool-use accuracy, no recovery or security"
+  },
+  {
+    "record_id": "R00488",
+    "arxiv_id": "2508.21669",
+    "decision": "include",
+    "code": null,
+    "reason": "Prompt injection hijacks AI cybersecurity tools, mitigations proposed"
+  },
+  {
+    "record_id": "R00489",
+    "arxiv_id": "2509.00115",
+    "decision": "include",
+    "code": null,
+    "reason": "Adaptive monitoring framework evaluating agentic AI failures and harm"
+  },
+  {
+    "record_id": "R00490",
+    "arxiv_id": "2509.00124",
+    "decision": "include",
+    "code": null,
+    "reason": "Cloaking attack serves poisoned web content to browsing agents"
+  },
+  {
+    "record_id": "R00491",
+    "arxiv_id": "2509.00710",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Legal reasoning framework, verification not runtime recovery or security"
+  },
+  {
+    "record_id": "R00492",
+    "arxiv_id": "2509.00883",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "LLM adviser for parallelization, no agent recovery or security"
+  },
+  {
+    "record_id": "R00493",
+    "arxiv_id": "2509.01245",
+    "decision": "unclear",
+    "code": "UNC",
+    "reason": "Decoupled control plane for scheduler agents; isolation or verification unclear"
+  },
+  {
+    "record_id": "R00494",
+    "arxiv_id": "2509.01398",
+    "decision": "exclude",
+    "code": "E1",
+    "reason": "Position review on scientific verification, secondary literature"
+  },
+  {
+    "record_id": "R00495",
+    "arxiv_id": "2509.01619",
+    "decision": "include",
+    "code": null,
+    "reason": "Reasoning gates throttle and defend against malicious web agents"
+  },
+  {
+    "record_id": "R00496",
+    "arxiv_id": "2509.02113",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Graph dataset for malware analysis, no LLM agents"
+  },
+  {
+    "record_id": "R00497",
+    "arxiv_id": "2509.02751",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Deep research analytics runtime, no recovery or security"
+  },
+  {
+    "record_id": "R00498",
+    "arxiv_id": "2509.02761",
+    "decision": "exclude",
+    "code": "E3",
+    "reason": "Embodied task agents with plan critique, not tool-calling"
+  },
+  {
+    "record_id": "R00499",
+    "arxiv_id": "2509.03312",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Failure attribution framework, no recovery or security intervention"
+  },
+  {
+    "record_id": "R00500",
+    "arxiv_id": "2509.03828",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "MCP-based medical term mapping, no recovery or security"
+  }
+]

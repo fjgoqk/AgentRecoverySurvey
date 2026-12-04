@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R01465",
+    "arxiv_id": "2604.16339",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Conflict detection, consensus resolution, drift monitoring, governance; prevents failures, no post-failure recovery mechanism."
+  },
+  {
+    "record_id": "R02302",
+    "arxiv_id": "2607.17641",
+    "decision": "include",
+    "code": "I",
+    "reason": "Robust stopping policy governs noisy verify-repair loops, prevents repair damage; empirical agent evaluation across benchmarks."
+  },
+  {
+    "record_id": "R03566",
+    "arxiv_id": "2611.04003",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Procedural memory consolidation for task pass rate; recovery strategies incidental, core contribution is memory organization."
+  },
+  {
+    "record_id": "R03582",
+    "arxiv_id": "2611.06924",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Executable fork-safety contract characterizing replay properties; formal specification and validation, not a recovery mechanism."
+  },
+  {
+    "record_id": "R03153",
+    "arxiv_id": "2610.04375",
+    "decision": "include",
+    "code": "I",
+    "reason": "IntAct repairs corrupted tool calls at named hop, recovers 79.2% failures; benchmark and production deployment."
+  }
+]

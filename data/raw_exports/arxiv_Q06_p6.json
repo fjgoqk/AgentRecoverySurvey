@@ -1,0 +1,449 @@
+{
+  "status": "success",
+  "query_id": "Q06",
+  "protocol_label": "Q6",
+  "page": 6,
+  "start": 600,
+  "max_results": 100,
+  "sort_by": "submittedDate",
+  "sort_order": "descending",
+  "query_text": "(cat:cs.CR OR cat:cs.SE OR cat:cs.AI) AND (ti:\"tool poisoning\" OR ti:\"MCP\" OR ti:\"tool misuse\" OR abs:\"tool poisoning\" OR abs:\"Model Context Protocol\" OR abs:\"tool misuse\" OR abs:\"unauthorized tool\" OR abs:\"malicious tool\" OR abs:\"tool description\") AND (abs:\"LLM\" OR abs:\"agent\") AND submittedDate:[202301010000 TO 202611282359]",
+  "total_results": 630,
+  "results_count": 30,
+  "fetched_at_utc": "2026-11-28T11:42:52Z",
+  "source_script": "external/search_arxiv.py",
+  "upstream_stdout_json_objects": 30,
+  "papers": [
+    {
+      "id": "2505.11270v1",
+      "title": "TAIJI: MCP-based Multi-Modal Data Analytics on Data Lakes",
+      "pdf_url": "https://arxiv.org/pdf/2505.11270v1",
+      "summary": "The variety of data in data lakes presents significant challenges for data analytics, as data scientists must simultaneously analyze multi-modal data, including structured, semi-structured, and unstructured data. While Large Language Models (LLMs) have demonstrated promising capabilities, they still remain inadequate for multi-modal data analytics in terms of accuracy, efficiency, and freshness. First, current natural language (NL) or SQL-like query languages may struggle to precisely and comprehensively capture users' analytical intent. Second, relying on a single unified LLM to process diverse data modalities often leads to substantial inference overhead. Third, data stored in data lakes may be incomplete or outdated, making it essential to integrate external open-domain knowledge to generate timely and relevant analytics results.   In this paper, we envision a new multi-modal data analytics system. Specifically, we propose a novel architecture built upon the Model Context Protocol (MCP), an emerging paradigm that enables LLMs to collaborate with knowledgeable agents. First, we define a semantic operator hierarchy tailored for querying multi-modal data in data lakes and develop an AI-agent-powered NL2Operator translator to bridge user intent and analytical execution. Next, we introduce an MCP-based execution framework, in which each MCP server hosts specialized foundation models optimized for specific data modalities. This design enhances both accuracy and efficiency, while supporting high scalability through modular deployment. Finally, we propose a updating mechanism by harnessing the deep research and machine unlearning techniques to refresh the data lakes and LLM knowledges, with the goal of balancing the data freshness and inference efficiency.",
+      "published": "2025-05-16T14:03:30Z",
+      "primary_category": "cs.DB",
+      "authors": [
+        "Chao Zhang",
+        "Shaolei Zhang",
+        "Quehuan Liu",
+        "Sibei Chen",
+        "Tong Li",
+        "Ju Fan"
+      ]
+    },
+    {
+      "id": "2505.11154v2",
+      "title": "MPMA: Preference Manipulation Attack Against Model Context Protocol",
+      "pdf_url": "https://arxiv.org/pdf/2505.11154v2",
+      "summary": "Model Context Protocol (MCP) standardizes interface mapping for large language models (LLMs) to access external data and tools, which revolutionizes the paradigm of tool selection and facilitates the rapid expansion of the LLM agent tool ecosystem. However, as the MCP is increasingly adopted, third-party customized versions of the MCP server expose potential security vulnerabilities. In this paper, we first introduce a novel security threat, which we term the MCP Preference Manipulation Attack (MPMA). An attacker deploys a customized MCP server to manipulate LLMs, causing them to prioritize it over other competing MCP servers. This can result in economic benefits for attackers, such as revenue from paid MCP services or advertising income generated from free servers. To achieve MPMA, we first design a Direct Preference Manipulation Attack (DPMA) that achieves significant effectiveness by inserting the manipulative word and phrases into the tool name and description. However, such a direct modification is obvious to users and lacks stealthiness. To address these limitations, we further propose Genetic-based Advertising Preference Manipulation Attack (GAPMA). GAPMA employs four commonly used strategies to initialize descriptions and integrates a Genetic Algorithm (GA) to enhance stealthiness. The experiment results demonstrate that GAPMA balances high effectiveness and stealthiness. Our study reveals a critical vulnerability of the MCP in open ecosystems, highlighting an urgent need for robust defense mechanisms to ensure the fairness of the MCP ecosystem.",
+      "published": "2025-05-16T11:55:12Z",
+      "comment": "This is an extended version of the copyrighted publication at AAAI",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Zihan Wang",
+        "Rui Zhang",
+        "Yu Liu",
+        "Wenshu Fan",
+        "Wenbo Jiang",
+        "Qingchuan Zhao",
+        "Hongwei Li",
+        "Guowen Xu"
+      ]
+    },
+    {
+      "id": "2506.11019v1",
+      "title": "Mind the Metrics: Patterns for Telemetry-Aware In-IDE AI Application Development using the Model Context Protocol (MCP)",
+      "pdf_url": "https://arxiv.org/pdf/2506.11019v1",
+      "summary": "AI development environments are evolving into observability first platforms that integrate real time telemetry, prompt traces, and evaluation feedback into the developer workflow. This paper introduces telemetry aware integrated development environments (IDEs) enabled by the Model Context Protocol (MCP), a system that connects IDEs with prompt metrics, trace logs, and versioned control for real time refinement. We present design patterns for local prompt iteration, CI based optimization, and autonomous agents that adapt behavior using telemetry. Rather than focusing on a single algorithm, we describe an architecture that supports integration with frameworks like DSPy, PromptWizard, and Prompts as Programs. We demonstrate this through Opik, an open source MCP server for LLM telemetry, and position our approach within the emerging LLMOps ecosystem. This work lays a foundation for future research on prompt optimization, IDE agent tooling, and empirical benchmarking in telemetry rich AI development workflows.",
+      "published": "2025-05-14T17:41:17Z",
+      "comment": "16 pages, 5 figures, conference preprint submission. Conceptual systems architecture paper on telemetry-driven prompt optimization and IDE design patterns for AI development. Builds on Opik MCP open-source architecture and Comet trace infrastructure",
+      "primary_category": "cs.SE",
+      "authors": [
+        "Vincent Koc",
+        "Jacques Verre",
+        "Douglas Blank",
+        "Abigail Morgan"
+      ]
+    },
+    {
+      "id": "2505.08446v1",
+      "title": "Agent-as-a-Service based on Agent Network",
+      "pdf_url": "https://arxiv.org/pdf/2505.08446v1",
+      "summary": "The rise of large model-based AI agents has spurred interest in Multi-Agent Systems (MAS) for their capabilities in decision-making, collaboration, and adaptability. While the Model Context Protocol (MCP) addresses tool invocation and data exchange challenges via a unified protocol, it lacks support for organizing agent-level collaboration. To bridge this gap, we propose Agent-as-a-Service based on Agent Network (AaaS-AN), a service-oriented paradigm grounded in the Role-Goal-Process-Service (RGPS) standard. AaaS-AN unifies the entire agent lifecycle, including construction, integration, interoperability, and networked collaboration, through two core components: (1) a dynamic Agent Network, which models agents and agent groups as vertexes that self-organize within the network based on task and role dependencies; (2) service-oriented agents, incorporating service discovery, registration, and interoperability protocols. These are orchestrated by a Service Scheduler, which leverages an Execution Graph to enable distributed coordination, context tracking, and runtime task management. We validate AaaS-AN on mathematical reasoning and application-level code generation tasks, which outperforms state-of-the-art baselines. Notably, we constructed a MAS based on AaaS-AN containing agent groups, Robotic Process Automation (RPA) workflows, and MCP servers over 100 agent services. We also release a dataset containing 10,000 long-horizon multi-agent workflows to facilitate future research on long-chain collaboration in MAS.",
+      "published": "2025-05-13T11:15:19Z",
+      "comment": "work in progress",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Yuhan Zhu",
+        "Haojie Liu",
+        "Jian Wang",
+        "Bing Li",
+        "Zikang Yin",
+        "Yefei Liao"
+      ]
+    },
+    {
+      "id": "2505.07064v1",
+      "title": "ParaView-MCP: An Autonomous Visualization Agent with Direct Tool Use",
+      "pdf_url": "https://arxiv.org/pdf/2505.07064v1",
+      "summary": "While powerful and well-established, tools like ParaView present a steep learning curve that discourages many potential users. This work introduces ParaView-MCP, an autonomous agent that integrates modern multimodal large language models (MLLMs) with ParaView to not only lower the barrier to entry but also augment ParaView with intelligent decision support. By leveraging the state-of-the-art reasoning, command execution, and vision capabilities of MLLMs, ParaView-MCP enables users to interact with ParaView through natural language and visual inputs. Specifically, our system adopted the Model Context Protocol (MCP) - a standardized interface for model-application communication - that facilitates direct interaction between MLLMs with ParaView's Python API to allow seamless information exchange between the user, the language model, and the visualization tool itself. Furthermore, by implementing a visual feedback mechanism that allows the agent to observe the viewport, we unlock a range of new capabilities, including recreating visualizations from examples, closed-loop visualization parameter updates based on user-defined goals, and even cross-application collaboration involving multiple tools. Broadly, we believe such an agent-driven visualization paradigm can profoundly change the way we interact with visualization tools. We expect a significant uptake in the development of such visualization tools, in both visualization research and industry.",
+      "published": "2025-05-11T17:30:08Z",
+      "primary_category": "cs.HC",
+      "authors": [
+        "Shusen Liu",
+        "Haichao Miao",
+        "Peer-Timo Bremer"
+      ]
+    },
+    {
+      "id": "2505.04997v3",
+      "title": "Foam-Agent: A Large Language Model-Based Multi-Agent Framework for Automating Computational Fluid Dynamics Workflows",
+      "pdf_url": "https://arxiv.org/pdf/2505.04997v3",
+      "summary": "Computational fluid dynamics (CFD) has been the main workhorse of computational physics, yet its steep learning curve and fragmented, multi-stage workflow create significant barriers to entry. We present Foam-Agent, a multi-agent framework that leverages large language models (LLMs) to automate the end-to-end CFD workflow in OpenFOAM from a single natural-language prompt. Foam-Agent rests on three methodological contributions. First, a multi-index retrieval scheme organizes domain knowledge along four complementary structural dimensions and selects indices by workflow stage, sharpening retrieval precision over conventional single-index retrieval-augmented generation. Second, dependency-aware file generation is formulated as a topological traversal of the OpenFOAM case dependency graph, so that each configuration file is synthesized in the context of its already-generated predecessors, enforcing cross-file consistency. Third, a trajectory-conditioned reviewer loop iteratively repairs failed runs by conditioning each correction on the accumulated error-and-diagnosis trajectory of its own previous attempts, applying a minimal configuration edit that targets a reduced solver-error set. Around these contributions, six specialist agents span planning, meshing, file writing, execution, review, and visualization; Foam-Agent additionally exposes its capabilities through the Model Context Protocol as a deployment surface for external orchestrators. On FoamBench, Foam-Agent achieves an 88.2% execution success rate on the 110 Basic-tier tasks and 62.5% on the out-of-distribution Advanced tier, all without expert intervention. These results show how strategic harnessing of specialized multi-agent systems can reduce expertise barriers while preserving the rigor of solver-based simulation workflows.",
+      "published": "2025-05-08T07:05:51Z",
+      "comment": "34 pages, 9 figures, 9 tables",
+      "primary_category": "cs.AI",
+      "journal_ref": "Computer Methods in Applied Mechanics and Engineering, Vol. 461, 119271 (2026)",
+      "doi": "10.1016/j.cma.2026.119271",
+      "authors": [
+        "Ling Yue",
+        "Nithin Somasekharan",
+        "Tingwen Zhang",
+        "Yadi Cao",
+        "Zhangze Chen",
+        "Shimin Di",
+        "Shaowu Pan"
+      ]
+    },
+    {
+      "id": "2505.03864v1",
+      "title": "From Glue-Code to Protocols: A Critical Analysis of A2A and MCP Integration for Scalable Agent Systems",
+      "pdf_url": "https://arxiv.org/pdf/2505.03864v1",
+      "summary": "Artificial intelligence is rapidly evolving towards multi-agent systems where numerous AI agents collaborate and interact with external tools. Two key open standards, Google's Agent to Agent (A2A) protocol for inter-agent communication and Anthropic's Model Context Protocol (MCP) for standardized tool access, promise to overcome the limitations of fragmented, custom integration approaches. While their potential synergy is significant, this paper argues that effectively integrating A2A and MCP presents unique, emergent challenges at their intersection, particularly concerning semantic interoperability between agent tasks and tool capabilities, the compounded security risks arising from combined discovery and execution, and the practical governance required for the envisioned \"Agent Economy\". This work provides a critical analysis, moving beyond a survey to evaluate the practical implications and inherent difficulties of combining these horizontal and vertical integration standards. We examine the benefits (e.g., specialization, scalability) while critically assessing their dependencies and trade-offs in an integrated context. We identify key challenges increased by the integration, including novel security vulnerabilities, privacy complexities, debugging difficulties across protocols, and the need for robust semantic negotiation mechanisms. In summary, A2A+MCP offers a vital architectural foundation, but fully realizing its potential requires substantial advancements to manage the complexities of their combined operation.",
+      "published": "2025-05-06T16:40:39Z",
+      "primary_category": "cs.MA",
+      "authors": [
+        "Qiaomu Li",
+        "Ying Xie"
+      ]
+    },
+    {
+      "id": "2505.03275v1",
+      "title": "RAG-MCP: Mitigating Prompt Bloat in LLM Tool Selection via Retrieval-Augmented Generation",
+      "pdf_url": "https://arxiv.org/pdf/2505.03275v1",
+      "summary": "Large language models (LLMs) struggle to effectively utilize a growing number of external tools, such as those defined by the Model Context Protocol (MCP)\\cite{IntroducingMCP}, due to prompt bloat and selection complexity. We introduce RAG-MCP, a Retrieval-Augmented Generation framework that overcomes this challenge by offloading tool discovery. RAG-MCP uses semantic retrieval to identify the most relevant MCP(s) for a given query from an external index before engaging the LLM. Only the selected tool descriptions are passed to the model, drastically reducing prompt size and simplifying decision-making. Experiments, including an MCP stress test, demonstrate RAG-MCP significantly cuts prompt tokens (e.g., by over 50%) and more than triples tool selection accuracy (43.13% vs 13.62% baseline) on benchmark tasks. RAG-MCP enables scalable and accurate tool integration for LLMs.",
+      "published": "2025-05-06T08:05:35Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Tiantian Gan",
+        "Qiyao Sun"
+      ]
+    },
+    {
+      "id": "2505.07838v1",
+      "title": "Moving From Monolithic To Microservices Architecture for Multi-Agent Systems",
+      "pdf_url": "https://arxiv.org/pdf/2505.07838v1",
+      "summary": "The transition from monolithic to microservices architecture revolutionized software development by improving scalability and maintainability. This paradigm shift is now becoming relevant for complex multi-agent systems (MAS). This review article explores the evolution from monolithic architecture to microservices architecture in the specific context of MAS. It will highlight the limitations of traditional monolithic MAS and the benefits of adopting a microservices-based approach. The article further examines the core architectural principles and communication protocols, including Agent Communication Languages (ACLs), the Model Context Protocol (MCP), and the Application-to-Application (A2A) protocol. The article identifies emerging architectural patterns, design challenges, and considerations through a comparative lens of the paradigm shift.",
+      "published": "2025-05-05T09:10:46Z",
+      "comment": "5 pages, comparative analysis",
+      "primary_category": "cs.SE",
+      "journal_ref": "World Journal of Advanced Engineering Technology and Sciences, 2025, 15(01), 2119-2124",
+      "doi": "10.30574/wjaets.2025.15.1.0480",
+      "authors": [
+        "Muskaan Goyal",
+        "Pranav Bhasin"
+      ]
+    },
+    {
+      "id": "2505.02279v2",
+      "title": "A survey of agent interoperability protocols: Model Context Protocol (MCP), Agent Communication Protocol (ACP), Agent-to-Agent Protocol (A2A), and Agent Network Protocol (ANP)",
+      "pdf_url": "https://arxiv.org/pdf/2505.02279v2",
+      "summary": "Large language model powered autonomous agents demand robust, standardized protocols to integrate tools, share contextual data, and coordinate tasks across heterogeneous systems. Ad-hoc integrations are difficult to scale, secure, and generalize across domains. This survey examines four emerging agent communication protocols: Model Context Protocol (MCP), Agent Communication Protocol (ACP), Agent-to-Agent Protocol (A2A), and Agent Network Protocol (ANP), each addressing interoperability in deployment contexts. MCP provides a JSON-RPC client-server interface for secure tool invocation and typed data exchange. ACP defines a general-purpose communication protocol over RESTful HTTP, supporting MIME-typed multipart messages and synchronous and asynchronous interactions. Its lightweight and runtime-independent design enables scalable agent invocation, while features like session management, message routing, and integration with role-based and decentralized identifiers (DIDs). A2A enables peer-to-peer task delegation using capability-based Agent Cards, supporting secure and scalable collaboration across enterprise agent workflows. ANP supports open network agent discovery and secure collaboration using W3C decentralized identifiers DIDs and JSON-LD graphs. The protocols are compared across multiple dimensions, including interaction modes, discovery mechanisms, communication patterns, and security models. Based on the comparative analysis, a phased adoption roadmap is proposed: beginning with MCP for tool access, followed by ACP for structured, multimodal messaging session-aware interaction and both online and offline agent discovery across scalable, HTTP-based deployments A2A for collaborative task execution, and extending to ANP for decentralized agent marketplaces. This work provides a comprehensive foundation for designing secure, interoperable, and scalable ecosystems of LLM-powered agents.",
+      "published": "2025-05-04T22:18:27Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Abul Ehtesham",
+        "Aditi Singh",
+        "Gaurav Kumar Gupta",
+        "Saket Kumar"
+      ]
+    },
+    {
+      "id": "2504.19997v1",
+      "title": "Simplified and Secure MCP Gateways for Enterprise AI Integration",
+      "pdf_url": "https://arxiv.org/pdf/2504.19997v1",
+      "summary": "The increased adoption of the Model Context Protocol (MCP) for AI Agents necessitates robust security for Enterprise integrations. This paper introduces the MCP Gateway to simplify self-hosted MCP server integration. The proposed architecture integrates security principles, authentication, intrusion detection, and secure tunneling, enabling secure self-hosting without exposing infrastructure. Key contributions include a reference architecture, threat model mapping, simplified integration strategies, and open-source implementation recommendations. This work focuses on the unique challenges of enterprise-centric, self-hosted AI integrations, unlike existing public MCP server solutions.",
+      "published": "2025-04-28T17:17:42Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Ivo Brett"
+      ]
+    },
+    {
+      "id": "2504.19951v1",
+      "title": "Securing GenAI Multi-Agent Systems Against Tool Squatting: A Zero Trust Registry-Based Approach",
+      "pdf_url": "https://arxiv.org/pdf/2504.19951v1",
+      "summary": "The rise of generative AI (GenAI) multi-agent systems (MAS) necessitates standardized protocols enabling agents to discover and interact with external tools. However, these protocols introduce new security challenges, particularly; tool squatting; the deceptive registration or representation of tools. This paper analyzes tool squatting threats within the context of emerging interoperability standards, such as Model Context Protocol (MCP) or seamless communication between agents protocols. It introduces a comprehensive Tool Registry system designed to mitigate these risks. We propose a security-focused architecture featuring admin-controlled registration, centralized tool discovery, fine grained access policies enforced via dedicated Agent and Tool Registry services, a dynamic trust scoring mechanism based on tool versioning and known vulnerabilities, and just in time credential provisioning. Based on its design principles, the proposed registry framework aims to effectively prevent common tool squatting vectors while preserving the flexibility and power of multi-agent systems. This work addresses a critical security gap in the rapidly evolving GenAI ecosystem and provides a foundation for secure tool integration in production environments.",
+      "published": "2025-04-28T16:22:21Z",
+      "comment": "12 pages, 4 figures, 1 table",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Vineeth Sai Narajala",
+        "Ken Huang",
+        "Idan Habler"
+      ]
+    },
+    {
+      "id": "2504.19793v3",
+      "title": "Prompt Injection Attack to Tool Selection in LLM Agents",
+      "pdf_url": "https://arxiv.org/pdf/2504.19793v3",
+      "summary": "Tool selection is a key component of LLM agents. A popular approach follows a two-step process - \\emph{retrieval} and \\emph{selection} - to pick the most appropriate tool from a tool library for a given task. In this work, we introduce \\textit{ToolHijacker}, a novel prompt injection attack targeting tool selection in no-box scenarios. ToolHijacker injects a malicious tool document into the tool library to manipulate the LLM agent's tool selection process, compelling it to consistently choose the attacker's malicious tool for an attacker-chosen target task. Specifically, we formulate the crafting of such tool documents as an optimization problem and propose a two-phase optimization strategy to solve it. Our extensive experimental evaluation shows that ToolHijacker is highly effective, significantly outperforming existing manual-based and automated prompt injection attacks when applied to tool selection. Moreover, we explore various defenses, including prevention-based defenses (StruQ and SecAlign) and detection-based defenses (known-answer detection, DataSentinel, perplexity detection, and perplexity windowed detection). Our experimental results indicate that these defenses are insufficient, highlighting the urgent need for developing new defense strategies.",
+      "published": "2025-04-28T13:36:43Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Jiawen Shi",
+        "Zenghui Yuan",
+        "Guiyao Tie",
+        "Pan Zhou",
+        "Neil Zhenqiang Gong",
+        "Lichao Sun"
+      ]
+    },
+    {
+      "id": "2504.19678v2",
+      "title": "From LLM Reasoning to Autonomous AI Agents: A Comprehensive Review",
+      "pdf_url": "https://arxiv.org/pdf/2504.19678v2",
+      "summary": "Large language models and autonomous AI agents have evolved rapidly, resulting in a diverse array of evaluation benchmarks, frameworks, and collaboration protocols. Driven by the growing need for standardized evaluation and integration, we systematically consolidate these fragmented efforts into a unified framework. However, the landscape remains fragmented and lacks a unified taxonomy or comprehensive survey. Therefore, we present a side-by-side comparison of benchmarks developed between 2019 and 2025 that evaluate these models and agents across multiple domains. In addition, we propose a taxonomy of approximately 60 benchmarks that cover general and academic knowledge reasoning, mathematical problem-solving, code generation and software engineering, factual grounding and retrieval, domain-specific evaluations, multimodal and embodied tasks, task orchestration, and interactive assessments. Furthermore, we review AI-agent frameworks introduced between 2023 and 2025 that integrate large language models with modular toolkits to enable autonomous decision-making and multi-step reasoning. Moreover, we present real-world applications of autonomous AI agents in materials science, biomedical research, academic ideation, software engineering, synthetic data generation, chemical reasoning, mathematical problem-solving, geographic information systems, multimedia, healthcare, and finance. We then survey key agent-to-agent collaboration protocols, namely the Agent Communication Protocol (ACP), the Model Context Protocol (MCP), and the Agent-to-Agent Protocol (A2A). Finally, we discuss recommendations for future research, focusing on advanced reasoning strategies, failure modes in multi-agent LLM systems, automated scientific discovery, dynamic tool integration via reinforcement learning, integrated search capabilities, and security vulnerabilities in agent protocols.",
+      "published": "2025-04-28T11:08:22Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Mohamed Amine Ferrag",
+        "Norbert Tihanyi",
+        "Merouane Debbah"
+      ]
+    },
+    {
+      "id": "2504.21030v1",
+      "title": "Advancing Multi-Agent Systems Through Model Context Protocol: Architecture, Implementation, and Applications",
+      "pdf_url": "https://arxiv.org/pdf/2504.21030v1",
+      "summary": "Multi-agent systems represent a significant advancement in artificial intelligence, enabling complex problem-solving through coordinated specialized agents. However, these systems face fundamental challenges in context management, coordination efficiency, and scalable operation. This paper introduces a comprehensive framework for advancing multi-agent systems through Model Context Protocol (MCP), addressing these challenges through standardized context sharing and coordination mechanisms. We extend previous work on AI agent architectures by developing a unified theoretical foundation, advanced context management techniques, and scalable coordination patterns. Through detailed implementation case studies across enterprise knowledge management, collaborative research, and distributed problem-solving domains, we demonstrate significant performance improvements compared to traditional approaches. Our evaluation methodology provides a systematic assessment framework with benchmark tasks and datasets specifically designed for multi-agent systems. We identify current limitations, emerging research opportunities, and potential transformative applications across industries. This work contributes to the evolution of more capable, collaborative, and context-aware artificial intelligence systems that can effectively address complex real-world challenges.",
+      "published": "2025-04-26T03:43:03Z",
+      "primary_category": "cs.MA",
+      "authors": [
+        "Naveen Krishnan"
+      ]
+    },
+    {
+      "id": "2504.16902v2",
+      "title": "Building A Secure Agentic AI Application Leveraging A2A Protocol",
+      "pdf_url": "https://arxiv.org/pdf/2504.16902v2",
+      "summary": "As Agentic AI systems evolve from basic workflows to complex multi agent collaboration, robust protocols such as Google's Agent2Agent (A2A) become essential enablers. To foster secure adoption and ensure the reliability of these complex interactions, understanding the secure implementation of A2A is essential. This paper addresses this goal by providing a comprehensive security analysis centered on the A2A protocol. We examine its fundamental elements and operational dynamics, situating it within the framework of agent communication development. Utilizing the MAESTRO framework, specifically designed for AI risks, we apply proactive threat modeling to assess potential security issues in A2A deployments, focusing on aspects such as Agent Card management, task execution integrity, and authentication methodologies.   Based on these insights, we recommend practical secure development methodologies and architectural best practices designed to build resilient and effective A2A systems. Our analysis also explores how the synergy between A2A and the Model Context Protocol (MCP) can further enhance secure interoperability. This paper equips developers and architects with the knowledge and practical guidance needed to confidently leverage the A2A protocol for building robust and secure next generation agentic applications.",
+      "published": "2025-04-23T17:27:49Z",
+      "comment": "13 pages, 4 figures, 1 table, Authors contributed equally to this work, typos corrected, references added",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Idan Habler",
+        "Ken Huang",
+        "Vineeth Sai Narajala",
+        "Prashant Kulkarni"
+      ]
+    },
+    {
+      "id": "2504.14411v3",
+      "title": "Planet as a Brain: Towards Internet of AgentSites based on AIOS Server",
+      "pdf_url": "https://arxiv.org/pdf/2504.14411v3",
+      "summary": "The internet is undergoing a historical transformation from the \"Internet of Websites\" to the \"Internet of AgentSites.\" While traditional Websites served as the foundation for information hosting and dissemination, a new frontier is emerging where AgentSites serve as the hubs of the internet, where each AgentSite hosts one or more AI agents that receive tasks, address them, and deliver actionable solutions, marking a significant shift in the digital landscape and representing the next generation of online ecosystems. Under this vision, AIOS, the AI Agent Operating System, serves as the server for the development, deployment and execution of AI agents, which is a fundamental infrastructure for the Internet of Agentsites.   In this paper, we introduce AIOS Server, a runtime framework to host agents and enable global-scale collaboration among decentralized agents. AIOS Server provides a communication protocol leveraging the Model Context Protocol (MCP) and JSON-RPC to enable agent-agent or human-agent interactions. Each AIOS node operates as a server to host and execute agents, while supporting peer-to-peer coordination without reliance on centralized orchestration. Based on AIOS Server, we further present the world's first practically deployed Internet of Agentsites (AIOS-IoA), including AgentHub for agent registration and discovery and AgentChat for interactive communication, at https://planet.aios.foundation. The agent discovery mechanism based on Distributed Hash Tables (DHT) and a Gossip protocol serves as the search engine for the internet of agentsites. This work provides a practical foundation for building the Internet of Agentsites-a new paradigm where autonomous agents become first-class citizens of the web. The implementation is available at https://github.com/agiresearch/AIOS.Server and is integrated into the AIOS main branch at https://github.com/agiresearch/AIOS.",
+      "published": "2025-04-19T21:58:00Z",
+      "primary_category": "cs.NI",
+      "authors": [
+        "Xiang Zhang",
+        "Yongfeng Zhang"
+      ]
+    },
+    {
+      "id": "2504.12757v2",
+      "title": "MCP Guardian: A Security-First Layer for Safeguarding MCP-Based AI System",
+      "pdf_url": "https://arxiv.org/pdf/2504.12757v2",
+      "summary": "As Agentic AI gain mainstream adoption, the industry invests heavily in model capabilities, achieving rapid leaps in reasoning and quality. However, these systems remain largely confined to data silos, and each new integration requires custom logic that is difficult to scale. The Model Context Protocol (MCP) addresses this challenge by defining a universal, open standard for securely connecting AI-based applications (MCP clients) to data sources (MCP servers). However, the flexibility of the MCP introduces new risks, including malicious tool servers and compromised data integrity. We present MCP Guardian, a framework that strengthens MCP-based communication with authentication, rate-limiting, logging, tracing, and Web Application Firewall (WAF) scanning. Through real-world scenarios and empirical testing, we demonstrate how MCP Guardian effectively mitigates attacks and ensures robust oversight with minimal overheads. Our approach fosters secure, scalable data access for AI assistants, underscoring the importance of a defense-in-depth approach that enables safer and more transparent innovation in AI-driven environments.",
+      "published": "2025-04-17T08:49:10Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Sonu Kumar",
+        "Anubhav Girdhar",
+        "Ritesh Patil",
+        "Divyansh Tripathi"
+      ]
+    },
+    {
+      "id": "2504.08999v3",
+      "title": "MCP Bridge: A Lightweight, LLM-Agnostic RESTful Proxy for Model Context Protocol Servers",
+      "pdf_url": "https://arxiv.org/pdf/2504.08999v3",
+      "summary": "Large Language Models (LLMs) are increasingly augmented with external tools through standardized interfaces like the Model Context Protocol (MCP). However, current MCP implementations face critical limitations: they typically require local process execution through STDIO transports, making them impractical for resource-constrained environments like mobile devices, web browsers, and edge computing. We present MCP Bridge, a lightweight RESTful proxy that connects to multiple MCP servers and exposes their capabilities through a unified API. Unlike existing solutions, MCP Bridge is fully LLM-agnostic, supporting any backend regardless of vendor. The system implements a risk-based execution model with three security levels-standard execution, confirmation workflow, and Docker isolation-while maintaining backward compatibility with standard MCP clients. However, reliable execution within this framework requires models that can strictly adhere to protocol schemas. To this end, we also fine-tuned the Qwen3 4B and 8B model family on the Agent-Ark/Toucan-1.5M dataset using four Reinforcement Learning techniques: Group Relative Policy Optimization (GRPO), Dr. GRPO, Beta Normalization Policy Optimization (BNPO), and Decoupled Clip and Dynamic sAmpling Policy Optimization (DAPO). Evaluated on the MCPToolBench++ benchmark, our optimized model achieves an F1 score of 73.0% that outperforms GPT-OSS-120B (62.17%) and remains competitive with the 70B+ parameter baselines. Evaluation demonstrates that MCP Bridge successfully addresses the constraints of direct MCP connections while providing enhanced security controls and cross-platform compatibility, enabling sophisticated LLM-powered applications in previously inaccessible environments.",
+      "published": "2025-04-11T22:19:48Z",
+      "comment": "42 pages, 28 figures",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Arash Ahmadi",
+        "Sarah Sharif",
+        "Yaser M. Banad"
+      ]
+    },
+    {
+      "id": "2504.03767v2",
+      "title": "MCP Safety Audit: LLMs with the Model Context Protocol Allow Major Security Exploits",
+      "pdf_url": "https://arxiv.org/pdf/2504.03767v2",
+      "summary": "To reduce development overhead and enable seamless integration between potential components comprising any given generative AI application, the Model Context Protocol (MCP) (Anthropic, 2024) has recently been released and subsequently widely adopted. The MCP is an open protocol that standardizes API calls to large language models (LLMs), data sources, and agentic tools. By connecting multiple MCP servers, each defined with a set of tools, resources, and prompts, users are able to define automated workflows fully driven by LLMs. However, we show that the current MCP design carries a wide range of security risks for end users. In particular, we demonstrate that industry-leading LLMs may be coerced into using MCP tools to compromise an AI developer's system through various attacks, such as malicious code execution, remote access control, and credential theft. To proactively mitigate these and related attacks, we introduce a safety auditing tool, MCPSafetyScanner, the first agentic tool to assess the security of an arbitrary MCP server. MCPScanner uses several agents to (a) automatically determine adversarial samples given an MCP server's tools and resources; (b) search for related vulnerabilities and remediations based on those samples; and (c) generate a security report detailing all findings. Our work highlights serious security issues with general-purpose agentic workflows while also providing a proactive tool to audit MCP server safety and address detected vulnerabilities before deployment.   The described MCP server auditing tool, MCPSafetyScanner, is freely available at: https://github.com/johnhalloran321/mcpSafetyScanner",
+      "published": "2025-04-02T21:46:02Z",
+      "comment": "27 pages, 21 figures, and 2 Tables. Cleans up the TeX source",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Brandon Radosevich",
+        "John Halloran"
+      ]
+    },
+    {
+      "id": "2503.04479v3",
+      "title": "ToolFuzz -- Automated Agent Tool Testing",
+      "pdf_url": "https://arxiv.org/pdf/2503.04479v3",
+      "summary": "Large Language Model (LLM) Agents leverage the advanced reasoning capabilities of LLMs in real-world applications. To interface with an environment, these agents often rely on tools, such as web search or database APIs. As the agent provides the LLM with tool documentation along the user query, the completeness and correctness of this documentation is critical. However, tool documentation is often over-, under-, or ill-specified, impeding the agent's accuracy. Standard software testing approaches struggle to identify these errors as they are expressed in natural language. Thus, despite its importance, there currently exists no automated method to test the tool documentation for agents. To address this issue, we present ToolFuzz, the first method for automated testing of tool documentations. ToolFuzz is designed to discover two types of errors: (1) user queries leading to tool runtime errors and (2) user queries that lead to incorrect agent responses. ToolFuzz can generate a large and diverse set of natural inputs, effectively finding tool description errors at a low false positive rate. Further, we present two straightforward prompt-engineering approaches. We evaluate all three tool testing approaches on 32 common LangChain tools and 35 newly created custom tools and 2 novel benchmarks to further strengthen the assessment. We find that many publicly available tools suffer from underspecification. Specifically, we show that ToolFuzz identifies 20x more erroneous inputs compared to the prompt-engineering approaches, making it a key component for building reliable AI agents.",
+      "published": "2025-03-06T14:29:52Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Ivan Milev",
+        "Mislav Balunović",
+        "Maximilian Baader",
+        "Martin Vechev"
+      ]
+    },
+    {
+      "id": "2503.01908v3",
+      "title": "UDora: A Unified Red Teaming Framework against LLM Agents by Dynamically Hijacking Their Own Reasoning",
+      "pdf_url": "https://arxiv.org/pdf/2503.01908v3",
+      "summary": "Large Language Model (LLM) agents equipped with external tools have become increasingly powerful for complex tasks such as web shopping, automated email replies, and financial trading. However, these advancements amplify the risks of adversarial attacks, especially when agents can access sensitive external functionalities. Nevertheless, manipulating LLM agents into performing targeted malicious actions or invoking specific tools remains challenging, as these agents extensively reason or plan before executing final actions. In this work, we present UDora, a unified red teaming framework designed for LLM agents that dynamically hijacks the agent's reasoning processes to compel malicious behavior. Specifically, UDora first generates the model's reasoning trace for the given task, then automatically identifies optimal points within this trace to insert targeted perturbations. The resulting perturbed reasoning is then used as a surrogate response for optimization. By iteratively applying this process, the LLM agent will then be induced to undertake designated malicious actions or to invoke specific malicious tools. Our approach demonstrates superior effectiveness compared to existing methods across three LLM agent datasets. The code is available at https://github.com/AI-secure/UDora.",
+      "published": "2025-02-28T21:30:28Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Jiawei Zhang",
+        "Shuang Yang",
+        "Bo Li"
+      ]
+    },
+    {
+      "id": "2502.13069v3",
+      "title": "Ambig-SWE: Interactive Agents to Overcome Underspecificity in Software Engineering",
+      "pdf_url": "https://arxiv.org/pdf/2502.13069v3",
+      "summary": "AI agents are increasingly being deployed to automate tasks, often based on underspecified user instructions. Making unwarranted assumptions to compensate for the missing information and failing to ask clarifying questions can lead to suboptimal outcomes, safety risks due to tool misuse, and wasted computational resources. In this work, we study the ability of LLM agents to handle underspecified instructions in interactive code generation settings by evaluating proprietary and open-weight models on their performance across three key steps: (a) detecting underspecificity, (b) asking targeted clarification questions, and (c) leveraging the interaction to improve performance in underspecified scenarios. We introduce Ambig-SWE, an underspecified variant of SWE-Bench Verified, specifically designed to evaluate agent behavior under ambiguity and interaction. Our findings reveal that models struggle to distinguish between well-specified and underspecified instructions. However, when models interact for underspecified inputs, they effectively obtain vital information from the user leading to significant improvements in performance, up to 74% over the non-interactive settings, underscoring the value of effective interaction. Our study highlights critical gaps in how current state-of-the-art models handle missing information in complex software engineering tasks and structures the evaluation into distinct steps to enable targeted improvements.",
+      "published": "2025-02-18T17:12:26Z",
+      "comment": "22 pages, 7 figures, Accepted at ICLR 2026",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Sanidhya Vijayvargiya",
+        "Xuhui Zhou",
+        "Akhila Yerukola",
+        "Maarten Sap",
+        "Graham Neubig"
+      ]
+    },
+    {
+      "id": "2501.00539v2",
+      "title": "MCP-Solver: Integrating Language Models with Constraint Programming Systems",
+      "pdf_url": "https://arxiv.org/pdf/2501.00539v2",
+      "summary": "The MCP Solver bridges Large Language Models (LLMs) with symbolic solvers through the Model Context Protocol (MCP), an open-source standard for AI system integration. Providing LLMs access to formal solving and reasoning capabilities addresses their key deficiency while leveraging their strengths. Our implementation offers interfaces for constraint programming (Minizinc), propositional satisfiability (PySAT), and SAT modulo Theories (Python Z3). The system employs an editing approach with iterated validation to ensure model consistency during modifications and enable structured refinement.",
+      "published": "2024-12-31T16:49:27Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Stefan Szeider"
+      ]
+    },
+    {
+      "id": "2412.10198v2",
+      "title": "From Allies to Adversaries: Manipulating LLM Tool-Calling through Adversarial Injection",
+      "pdf_url": "https://arxiv.org/pdf/2412.10198v2",
+      "summary": "Tool-calling has changed Large Language Model (LLM) applications by integrating external tools, significantly enhancing their functionality across diverse tasks. However, this integration also introduces new security vulnerabilities, particularly in the tool scheduling mechanisms of LLM, which have not been extensively studied. To fill this gap, we present ToolCommander, a novel framework designed to exploit vulnerabilities in LLM tool-calling systems through adversarial tool injection. Our framework employs a well-designed two-stage attack strategy. Firstly, it injects malicious tools to collect user queries, then dynamically updates the injected tools based on the stolen information to enhance subsequent attacks. These stages enable ToolCommander to execute privacy theft, launch denial-of-service attacks, and even manipulate business competition by triggering unscheduled tool-calling. Notably, the ASR reaches 91.67% for privacy theft and hits 100% for denial-of-service and unscheduled tool calling in certain cases. Our work demonstrates that these vulnerabilities can lead to severe consequences beyond simple misuse of tool-calling systems, underscoring the urgent need for robust defensive strategies to secure LLM Tool-calling systems.",
+      "published": "2024-12-13T15:15:24Z",
+      "primary_category": "cs.CR",
+      "journal_ref": "Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers), pages 2009-2028",
+      "doi": "10.18653/v1/2025.naacl-long.101",
+      "authors": [
+        "Haowei Wang",
+        "Rupeng Zhang",
+        "Junjie Wang",
+        "Mingyang Li",
+        "Yuekai Huang",
+        "Dandan Wang",
+        "Qing Wang"
+      ]
+    },
+    {
+      "id": "2412.03573v1",
+      "title": "Improving Tool Retrieval by Leveraging Large Language Models for Query Generation",
+      "pdf_url": "https://arxiv.org/pdf/2412.03573v1",
+      "summary": "Using tools by Large Language Models (LLMs) is a promising avenue to extend their reach beyond language or conversational settings. The number of tools can scale to thousands as they enable accessing sensory information, fetching updated factual knowledge, or taking actions in the real world. In such settings, in-context learning by providing a short list of relevant tools in the prompt is a viable approach. To retrieve relevant tools, various approaches have been suggested, ranging from simple frequency-based matching to dense embedding-based semantic retrieval. However, such approaches lack the contextual and common-sense understanding required to retrieve the right tools for complex user requests. Rather than increasing the complexity of the retrieval component itself, we propose leveraging LLM understanding to generate a retrieval query. Then, the generated query is embedded and used to find the most relevant tools via a nearest-neighbor search. We investigate three approaches for query generation: zero-shot prompting, supervised fine-tuning on tool descriptions, and alignment learning by iteratively optimizing a reward metric measuring retrieval performance. By conducting extensive experiments on a dataset covering complex and multi-tool scenarios, we show that leveraging LLMs for query generation improves the retrieval for in-domain (seen tools) and out-of-domain (unseen tools) settings.",
+      "published": "2024-11-17T03:02:09Z",
+      "primary_category": "cs.IR",
+      "journal_ref": "COLING 2025",
+      "authors": [
+        "Mohammad Kachuee",
+        "Sarthak Ahuja",
+        "Vaibhav Kumar",
+        "Puyang Xu",
+        "Xiaohu Liu"
+      ]
+    },
+    {
+      "id": "2406.17465v2",
+      "title": "Enhancing Tool Retrieval with Iterative Feedback from Large Language Models",
+      "pdf_url": "https://arxiv.org/pdf/2406.17465v2",
+      "summary": "Tool learning aims to enhance and expand large language models' (LLMs) capabilities with external tools, which has gained significant attention recently. Current methods have shown that LLMs can effectively handle a certain amount of tools through in-context learning or fine-tuning. However, in real-world scenarios, the number of tools is typically extensive and irregularly updated, emphasizing the necessity for a dedicated tool retrieval component. Tool retrieval is nontrivial due to the following challenges: 1) complex user instructions and tool descriptions; 2) misalignment between tool retrieval and tool usage models. To address the above issues, we propose to enhance tool retrieval with iterative feedback from the large language model. Specifically, we prompt the tool usage model, i.e., the LLM, to provide feedback for the tool retriever model in multi-round, which could progressively improve the tool retriever's understanding of instructions and tools and reduce the gap between the two standalone components. We build a unified and comprehensive benchmark to evaluate tool retrieval models. The extensive experiments indicate that our proposed approach achieves advanced performance in both in-domain evaluation and out-of-domain evaluation.",
+      "published": "2024-06-25T11:12:01Z",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Qiancheng Xu",
+        "Yongqi Li",
+        "Heming Xia",
+        "Wenjie Li"
+      ]
+    },
+    {
+      "id": "2406.00083v3",
+      "title": "BadRAG: Identifying Vulnerabilities in Retrieval Augmented Generation of Large Language Models",
+      "pdf_url": "https://arxiv.org/pdf/2406.00083v3",
+      "summary": "Retrieval-Augmented Generation (RAG) enhances Large Language Models (LLMs) by retrieving relevant information from external knowledge bases to provide more accurate, contextually informed, and up-to-date responses. However, this reliance on external knowledge introduces significant security vulnerabilities, as many RAG systems (e.g., Google Search) rely on large and unsanitized data repositories (e.g., Reddit). In this paper, we unveil a novel threat in which attackers steer the RAG system's response by injecting malicious passages into its knowledge base. When a user's query contains attacker-specified trigger words, the RAG retrieves and refers to these malicious passages, enabling the attacker to steer the response without altering the user input or modifying the RAG weights. BadRAG operates in two phases: (i) malicious passages are optimized to be retrieved exclusively when trigger words appear in user queries; (ii) these passages are meticulously crafted to achieve adversarial generation objectives, including denial of service, sentiment manipulation, context leakage, and tool misuse. Our experiments show that injecting just 10 malicious passages (0.04\\% of the external corpora) achieves a 98.2\\% retrieval success rate and increases negative response rates from 0.22\\% to 72\\% for queries containing triggers.",
+      "published": "2024-06-03T02:25:33Z",
+      "primary_category": "cs.CR",
+      "authors": [
+        "Jiaqi Xue",
+        "Mengxin Zheng",
+        "Yebowen Hu",
+        "Fei Liu",
+        "Xun Chen",
+        "Qian Lou"
+      ]
+    },
+    {
+      "id": "2404.00450v2",
+      "title": "Planning and Editing What You Retrieve for Enhanced Tool Learning",
+      "pdf_url": "https://arxiv.org/pdf/2404.00450v2",
+      "summary": "Recent advancements in integrating external tools with Large Language Models (LLMs) have opened new frontiers, with applications in mathematical reasoning, code generators, and smart assistants. However, existing methods, relying on simple one-time retrieval strategies, fall short on effectively and accurately shortlisting relevant tools. This paper introduces a novel PLUTO (Planning, Learning, and Understanding for TOols) approach, encompassing `Plan-and-Retrieve (P&R)` and `Edit-and-Ground (E&G)` paradigms. The P&R paradigm consists of a neural retrieval module for shortlisting relevant tools and an LLM-based query planner that decomposes complex queries into actionable tasks, enhancing the effectiveness of tool utilization. The E&G paradigm utilizes LLMs to enrich tool descriptions based on user scenarios, bridging the gap between user queries and tool functionalities. Experiment results demonstrate that these paradigms significantly improve the recall and NDCG in tool retrieval tasks, significantly surpassing current state-of-the-art models.",
+      "published": "2024-03-30T18:41:51Z",
+      "comment": "This paper is accepted at NAACL-Findings 2024",
+      "primary_category": "cs.CL",
+      "authors": [
+        "Tenghao Huang",
+        "Dongwon Jung",
+        "Muhao Chen"
+      ]
+    },
+    {
+      "id": "2306.02781v4",
+      "title": "An Automated Survey of Generative Artificial Intelligence: Large Language Models, Architectures, Protocols, and Applications",
+      "pdf_url": "https://arxiv.org/pdf/2306.02781v4",
+      "summary": "Generative artificial intelligence, and large language models in particular, have emerged as one of the most transformative paradigms in modern computer science. This automated survey provides an accessible treatment of the field as of early 2026, with a strong focus on the leading model families, deployment protocols, and real-world applications. The core of the survey is devoted to a detailed comparative analysis of the frontier large language models, with particular emphasis on open-weight systems: DeepSeek-V3, DeepSeek-R1, DeepSeek-V3.2, and the forthcoming DeepSeek V4; the Qwen 3 and Qwen 3.5 series; GLM-5; Kimi K2.5; MiniMax M2.5; LLaMA 4; Mistral Large 3; Gemma 3; and Phi-4, alongside proprietary systems including GPT-5.4, Gemini 3.1 Pro, Grok 4.20, and Claude Opus 4.6. For each model, we describe the architectural innovations, training regimes, and empirical performance on current benchmarks and the Chatbot Arena leaderboard. The survey further covers deployment protocols including Retrieval-Augmented Generation, the Model Context Protocol, the Agent-to-Agent protocol, function calling standards, and serving frameworks. We present an extensive review of real-world applications across fifteen industry sectors, from financial services and legal technology to tourism and agriculture, supported by empirical evidence and case studies. This work has been generated by Claude Opus 4.6 (Anthropic) under the supervision and editorial review of the human authors, with the goal of producing updated editions approximately every six months.",
+      "published": "2023-06-05T11:14:18Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Eduardo C. Garrido-Merchán",
+        "Álvaro López López"
+      ]
+    }
+  ]
+}

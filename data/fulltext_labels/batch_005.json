@@ -1,0 +1,37 @@
+[
+  {
+    "record_id": "R01969",
+    "arxiv_id": "2606.08049",
+    "decision": "include",
+    "code": "I",
+    "reason": "Gate-conditioned fallback and bounded repair for drifting web-agent workflows; extensive benchmark and drift evaluation."
+  },
+  {
+    "record_id": "R03438",
+    "arxiv_id": "2610.31916",
+    "decision": "include",
+    "code": "I",
+    "reason": "Retry and reconciliation recovery policies for durable tool-using agents; 336-history conformance study."
+  },
+  {
+    "record_id": "R01368",
+    "arxiv_id": "2604.04131",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Bounded execution framework; repair is one component, recovery contribution not validated."
+  },
+  {
+    "record_id": "R02606",
+    "arxiv_id": "2608.18565",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Verification-gated PLC code-generation harness; repair component, not core recovery contribution."
+  },
+  {
+    "record_id": "R02611",
+    "arxiv_id": "2608.19303",
+    "decision": "include",
+    "code": "I",
+    "reason": "Violation-triggered recovery affordances for silent tool failures; ablations show recovery tools drive gains."
+  }
+]

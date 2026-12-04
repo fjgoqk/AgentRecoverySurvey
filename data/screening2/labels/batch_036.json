@@ -1,0 +1,72 @@
+[
+  {
+    "record_id": "R01335",
+    "arxiv_id": "2604.00392",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Conformance suite replaying synthesized tools acts as verification gate against silent failures"
+  },
+  {
+    "record_id": "R01336",
+    "arxiv_id": "2604.00550",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Agentic workspace infrastructure; no recovery or fail-safe mechanism proposed or evaluated"
+  },
+  {
+    "record_id": "R01338",
+    "arxiv_id": "2604.01194",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Rule-based prompt injection monitor is a runtime defensive monitor for tool-calling agents"
+  },
+  {
+    "record_id": "R01342",
+    "arxiv_id": "2604.01483",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Lean 4 formal-verification guardrails enforce deterministic policy compliance for agentic systems"
+  },
+  {
+    "record_id": "R01343",
+    "arxiv_id": "2604.01508",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Benchmark evaluating tool misuse and recovery quality under fault injection"
+  },
+  {
+    "record_id": "R01346",
+    "arxiv_id": "2604.01647",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Reliability-by-architecture verification mechanisms block erroneous outputs before irreversible actions"
+  },
+  {
+    "record_id": "R01347",
+    "arxiv_id": "2604.01658",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Implements isolated workspaces, evaluator separation, resource management as execution isolation safeguards"
+  },
+  {
+    "record_id": "R01348",
+    "arxiv_id": "2604.01687",
+    "decision": "exclude",
+    "code": "E4",
+    "reason": "Skill generation quality via co-evolutionary verification; no failure recovery or fail-safe mechanism"
+  },
+  {
+    "record_id": "R01349",
+    "arxiv_id": "2604.01738",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Constraint validation gates with guided repair loop for generated engineering artifacts"
+  },
+  {
+    "record_id": "R01350",
+    "arxiv_id": "2604.01905",
+    "decision": "include",
+    "code": "INC",
+    "reason": "Malicious MCP server analysis paired with detection defense; qualifies under attack-with-defense rule"
+  }
+]
